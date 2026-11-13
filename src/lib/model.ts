@@ -1,4 +1,4 @@
-import type { Answer, AppState, Band, Bank, Card, Confidence, Question, Reason, SyllabusMap, TopicStatus } from './types';
+import type { Answer, AppState, Band, Bank, Card, Confidence, Question, Reason, SessionGains, SessionLog, StudyPlan, SyllabusMap, TopicStatus } from './types';
 
 export const DAY = 24 * 60 * 60 * 1000;
 export const REVIEW_INTERVALS_DAYS = [1, 3, 7, 21];
@@ -289,4 +289,155 @@ export function topicPracticeSet(map: SyllabusMap, bank: Bank, topicId: string, 
     out = [...out, ...sameSection];
   }
   return out.slice(0, n);
+}
+
+/* ---------- Sessions, gains, streaks and trends ---------- */
+
+export const SESSION_SIZE: Record<'daily' | 'quick' | 'deep', { reviews: number; total: number }> = {
+  quick: { reviews: 3, total: 5 },
+  daily: { reviews: 10, total: 20 },
+  deep: { reviews: 10, total: 30 }
+};
+
+/** Due cards with confident mistakes first: errors made while "Sure" are corrected especially well. */
+export function prioritisedDueCards(bank: Bank, cards: Record<string, Card>, answers: Answer[], now: number): Card[] {
+  const lastWrongConf: Record<string, string | null> = {};
+  for (const a of answers) if (a.chosen !== null && !a.correct) lastWrongConf[a.qid] = a.confidence;
+  return dueCards(bank, cards, now).sort((a, b) => {
+    const sa = lastWrongConf[a.qid] === 'sure' ? 0 : 1;
+    const sb = lastWrongConf[b.qid] === 'sure' ? 0 : 1;
+    return sa - sb || a.due - b.due;
+  });
+}
+
+export function isConfidentMistake(answers: Answer[], qid: string): boolean {
+  for (let i = answers.length - 1; i >= 0; i--) {
+    const a = answers[i];
+    if (a.qid === qid && a.chosen !== null && !a.correct) return a.confidence === 'sure';
+  }
+  return false;
+}
+
+export function computeGains(
+  map: SyllabusMap,
+  bank: Bank,
+  before: { answers: Answer[]; cards: Record<string, Card> },
+  after: { answers: Answer[]; cards: Record<string, Card> },
+  sessionAnswers: Answer[]
+): SessionGains {
+  const byId = questionIndex(bank);
+  const attempted = sessionAnswers.filter((a) => a.chosen !== null);
+  const correct = attempted.filter((a) => a.correct).length;
+  const wrong = attempted.length - correct;
+  const reviews = sessionAnswers.filter((a) => a.mode === 'review');
+  const statesBefore = topicStates(map, bank, before.answers, before.cards);
+  const statesAfter = topicStates(map, bank, after.answers, after.cards);
+  const graduatedBefore = new Set(Object.values(before.cards).filter((c) => c.graduated).map((c) => c.qid));
+  return {
+    answered: sessionAnswers.length,
+    correct,
+    net: Math.round((correct * 2 - wrong * 0.66) * 100) / 100,
+    cardsCleared: reviews.filter((a) => a.correct).length,
+    cardsGraduated: Object.values(after.cards).filter((c) => c.graduated && !graduatedBefore.has(c.qid)).length,
+    newWeakSpots: sessionAnswers.filter((a) => a.mode !== 'review' && a.chosen !== null && !a.correct).length,
+    topicsNowStrong: map.topics.filter((t) => statesAfter[t.id].status === 'strong' && statesBefore[t.id].status !== 'strong').map((t) => t.name),
+    trapsSpotted: attempted.filter((a) => a.correct && byId[a.qid] && byId[a.qid].pattern !== 'single').length,
+    readinessBefore: weightedAccuracy(bank, before.answers),
+    readinessAfter: weightedAccuracy(bank, after.answers)
+  };
+}
+
+function dayKey(ts: number): string {
+  // Day boundaries in India Standard Time.
+  return new Date(ts + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+/**
+ * Consecutive study days ending today (or yesterday, if nothing yet today).
+ * Forgiving: one missed day per rolling 7 days does not break the streak.
+ */
+export function streak(sessions: SessionLog[], now: number): number {
+  const days = new Set(sessions.map((s) => dayKey(s.ts)));
+  if (days.size === 0) return 0;
+  let t = now;
+  if (!days.has(dayKey(t))) t -= DAY;
+  let count = 0;
+  let lastFreeze = -Infinity;
+  for (let i = 0; i < 400; i++) {
+    const k = dayKey(t - i * DAY);
+    if (days.has(k)) {
+      count++;
+    } else if (i - lastFreeze >= 7 && days.has(dayKey(t - (i + 1) * DAY))) {
+      lastFreeze = i; // forgive a single missed day
+    } else break;
+  }
+  return count;
+}
+
+/** Minutes of answering per day for the last n days, oldest first. */
+export function studyMinutesByDay(answers: Answer[], now: number, n = 14): { day: string; minutes: number }[] {
+  const out: { day: string; minutes: number }[] = [];
+  for (let i = n - 1; i >= 0; i--) {
+    const k = dayKey(now - i * DAY);
+    const ms = answers.filter((a) => dayKey(a.ts) === k).reduce((s, a) => s + Math.min(a.timeMs, 5 * 60 * 1000), 0);
+    out.push({ day: k, minutes: Math.round(ms / 60000) });
+  }
+  return out;
+}
+
+/** Section accuracy this week vs the week before. */
+export function weeklySectionChange(bank: Bank, answers: Answer[], now: number): Record<string, { thisWeek: number | null; lastWeek: number | null }> {
+  const byId = questionIndex(bank);
+  const out: Record<string, { thisWeek: number | null; lastWeek: number | null }> = {};
+  for (const s of bank.sections) {
+    const pick = (from: number, to: number) => {
+      const list = answers.filter((a) => a.chosen !== null && byId[a.qid]?.section === s.id && a.ts > now - from && a.ts <= now - to);
+      return list.length ? list.filter((a) => a.correct).length / list.length : null;
+    };
+    out[s.id] = { thisWeek: pick(7 * DAY, 0), lastWeek: pick(14 * DAY, 7 * DAY) };
+  }
+  return out;
+}
+
+/** Sections that most need work: weight x (1 - accuracy). */
+export function prioritySections(bank: Bank, answers: Answer[], n = 3): { id: string; name: string; need: number; accuracy: number }[] {
+  const stats = sectionStats(bank, answers);
+  return bank.sections
+    .map((s) => ({ id: s.id, name: s.name, need: s.weight * (1 - stats[s.id].accuracy), accuracy: stats[s.id].accuracy }))
+    .sort((a, b) => b.need - a.need)
+    .slice(0, n);
+}
+
+/** Questions of one pattern for a drill: unseen first, then previously wrong. */
+export function patternSet(bank: Bank, answers: Answer[], pattern: string, n = 5): Question[] {
+  const last: Record<string, Answer> = {};
+  for (const a of answers) last[a.qid] = a;
+  return bank.questions
+    .filter((q) => q.pattern === pattern)
+    .sort((a, b) => {
+      const ra = !last[a.id] ? 0 : last[a.id].correct ? 2 : 1;
+      const rb = !last[b.id] ? 0 : last[b.id].correct ? 2 : 1;
+      return ra - rb;
+    })
+    .slice(0, n);
+}
+
+/** A daily calendar reminder (.ics) for the student's chosen time and place. */
+export function reminderIcs(plan: StudyPlan, examDate: string): string {
+  const [hh, mm] = plan.time.split(':').map(Number);
+  const start = new Date();
+  start.setHours(hh, mm, 0, 0);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const fmt = (d: Date) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+  const end = new Date(start.getTime() + plan.minutes * 60000);
+  const until = examDate.replace(/-/g, '') + 'T235900';
+  return [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Prelims Readiness//EN', 'BEGIN:VEVENT',
+    `UID:prelims-${Date.now()}@prelims`, `DTSTART:${fmt(start)}`, `DTEND:${fmt(end)}`,
+    `RRULE:FREQ=DAILY;UNTIL=${until}`,
+    `SUMMARY:Prelims session (${plan.minutes} min)`,
+    plan.place ? `LOCATION:${plan.place.replace(/[,;\n]/g, ' ')}` : '',
+    "DESCRIPTION:Open Prelims Readiness and start today's session.",
+    'END:VEVENT', 'END:VCALENDAR'
+  ].filter(Boolean).join('\r\n');
 }

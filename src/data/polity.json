@@ -5,12 +5,12 @@
     {
       "id": "cf",
       "name": "Constitutional framework",
-      "weight": 0.1
+      "weight": 0.08
     },
     {
       "id": "rd",
       "name": "Rights and duties",
-      "weight": 0.18
+      "weight": 0.16
     },
     {
       "id": "am",
@@ -51,6 +51,11 @@
       "id": "nb",
       "name": "Statutory and other bodies",
       "weight": 0.05
+    },
+    {
+      "id": "el",
+      "name": "Elections",
+      "weight": 0.04
     }
   ],
   "patterns": [
@@ -1125,6 +1130,38 @@
       "card": "NHRC: statutory body under the Protection of Human Rights Act 1993.",
       "source": "Protection of Human Rights Act, 1993",
       "mapTopic": "nhrc"
+    },
+    {
+      "id": "pyq-2024-gs1-001",
+      "section": "el",
+      "topic": "Delimitation",
+      "pattern": "single",
+      "difficulty": 2,
+      "year": 2024,
+      "paper": "UPSC CSE Prelims 2024, GS Paper I",
+      "stem": "How many Delimitation Commissions have been constituted by the Government of India till December 2023?",
+      "options": [
+        {
+          "text": "One",
+          "why": "Delimitation Commissions have been set up more than once."
+        },
+        {
+          "text": "Two",
+          "why": "There have been more than two."
+        },
+        {
+          "text": "Three",
+          "why": "There have been four, not three."
+        },
+        {
+          "text": "Four",
+          "why": "Correct. Delimitation Commissions were set up in 1952, 1963, 1973 and 2002."
+        }
+      ],
+      "answer": 3,
+      "card": "Four Delimitation Commissions: 1952, 1963, 1973, 2002. The freeze on readjusting seats runs until the first Census after 2026 (84th Amendment).",
+      "source": "UPSC CSE Prelims 2024, GS Paper I (official answer: D)",
+      "mapTopic": "del"
     }
   ]
 }

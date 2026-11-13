@@ -1,45 +1,29 @@
 import { useMemo, useState } from 'react';
-import type { Answer, AppState, Band, Confidence, Mode, Profile, Question, Reason } from './lib/types';
-import { bank, syllabusMap } from './lib/bank';
-import {
-  activeCards,
-  confidenceStats,
-  daysUntil,
-  diagnosticSet,
-  dueCards,
-  expectedNetMarks,
-  onCardRecall,
-  onWrongAnswer,
-  patternStats,
-  practiceSet,
-  questionIndex,
-  readiness,
-  sectionStats,
-  setReason,
-  topicPracticeSet
-} from './lib/model';
+import type { Answer, AppState, Band, Confidence, Mode, Profile, Question } from './lib/types';
+import { bank } from './lib/bank';
+import { diagnosticSet, onCardRecall, onWrongAnswer, questionIndex } from './lib/model';
 import { track } from './lib/analytics';
 import { QuestionView } from './components/QuestionView';
 
 export { bank };
-const QIDX = questionIndex(bank);
-const SECTION = Object.fromEntries(bank.sections.map((s) => [s.id, s.name]));
-const PATTERN = Object.fromEntries(bank.patterns.map((p) => [p.id, p.name]));
+export const QIDX = questionIndex(bank);
+export const SECTION = Object.fromEntries(bank.sections.map((s) => [s.id, s.name]));
+export const PATTERN = Object.fromEntries(bank.patterns.map((p) => [p.id, p.name]));
 
 export const BAND_LABEL: Record<Band, string> = {
   building: 'Building',
   within_reach: 'Within reach',
   competitive: 'Competitive'
 };
-const BAND_TEXT: Record<Band, string> = {
+export const BAND_TEXT: Record<Band, string> = {
   building: 'Your estimated Polity accuracy is below 50%. Focus on the weakest sections first.',
   within_reach: 'Your estimated Polity accuracy is 50–65%. A typical cut-off needs about 65% accuracy on the questions you attempt.',
   competitive: 'Your estimated Polity accuracy is 65% or more, the level a typical cut-off needs. Keep revising so it holds.'
 };
 
-type Update = (fn: (s: AppState) => AppState) => void;
+export type Update = (fn: (s: AppState) => AppState) => void;
 
-function pct(x: number | null): string {
+export function pct(x: number | null): string {
   return x === null ? '–' : `${Math.round(x * 100)}%`;
 }
 
@@ -98,12 +82,12 @@ export function Onboarding({ update }: { update: Update }) {
 
 /* ---------------- Runner shared by diagnostic and sessions ---------------- */
 
-interface Item {
+export interface Item {
   q: Question;
   mode: Mode;
 }
 
-function recordAnswer(s: AppState, item: Item, chosen: number | null, confidence: Confidence | null, timeMs: number): AppState {
+export function recordAnswer(s: AppState, item: Item, chosen: number | null, confidence: Confidence | null, timeMs: number): AppState {
   const now = Date.now();
   const correct = chosen === item.q.answer;
   const ans: Answer = { qid: item.q.id, chosen, correct, confidence, mode: item.mode, ts: now, timeMs };
@@ -196,243 +180,3 @@ function DiagnosticSummary({ answers, onDone }: { answers: Answer[]; onDone: () 
   );
 }
 
-/* ---------------- Daily session ---------------- */
-
-export function Session({ state, update, onDone, focus }: { state: AppState; update: Update; onDone: () => void; focus?: { topicId: string; label: string } }) {
-  const items = useMemo<Item[]>(() => {
-    if (focus) return topicPracticeSet(syllabusMap, bank, focus.topicId, 10).map((q) => ({ q, mode: 'practice' as Mode }));
-    const now = Date.now();
-    const due = dueCards(bank, state.cards, now).slice(0, 10).map((c) => ({ q: QIDX[c.qid], mode: 'review' as Mode }));
-    const exclude = new Set(due.map((d) => d.q.id));
-    const practice = practiceSet(bank, state.answers, exclude, 10, now).map((q) => ({ q, mode: 'practice' as Mode }));
-    return [...due, ...practice];
-  }, []);
-  const [i, setI] = useState(0);
-  const [done, setDone] = useState(false);
-  const [startTs] = useState(() => Date.now());
-
-  if (items.length === 0) {
-    return (
-      <section className="screen">
-        <h1>Nothing due right now</h1>
-        <p className="lead">You've practised every available question recently. More subjects and questions are on the way.</p>
-        <button className="primary wide" onClick={onDone}>Back to home</button>
-      </section>
-    );
-  }
-
-  if (done) {
-    const mine = state.answers.filter((a) => a.ts >= startTs);
-    const c = mine.filter((a) => a.correct).length;
-    return (
-      <section className="screen">
-        <h1>Session complete</h1>
-        <div className="tiles">
-          <div className="tile"><span>Correct</span><b>{c} / {mine.length}</b></div>
-          <div className="tile"><span>Weak spots due</span><b>{dueCards(bank, state.cards, Date.now()).length}</b></div>
-        </div>
-        <button className="primary wide" onClick={onDone}>See my readiness</button>
-      </section>
-    );
-  }
-
-  const item = items[i];
-  return (
-    <section className="screen">
-      {focus && <p className="hint">Practising: {focus.label} and linked topics</p>}
-      <div className="progressbar" aria-label={`Item ${i + 1} of ${items.length}`}>
-        <i style={{ width: `${(i / items.length) * 100}%` }} />
-      </div>
-      <QuestionView
-        q={item.q}
-        label={item.mode === 'review' ? 'Weak spot review' : 'Practice'}
-        sectionName={SECTION[item.q.section]}
-        patternName={PATTERN[item.q.pattern]}
-        showFeedback
-        onSubmit={(chosen, conf, t) => update((s) => recordAnswer(s, item, chosen, conf, t))}
-        onReason={(r: Reason) => update((s) => track({ ...s, cards: setReason(s.cards, item.q.id, r) }, 'wrong_reason_tagged', { qid: item.q.id, reason: r }))}
-        onNext={() => {
-          if (i + 1 < items.length) setI(i + 1);
-          else {
-            update((s) => track(s, 'session_completed', { items: items.length, reviews: items.filter((x) => x.mode === 'review').length, focus_topic: focus?.topicId ?? null }));
-            setDone(true);
-          }
-        }}
-        nextLabel={i + 1 < items.length ? 'Next' : 'Finish session'}
-      />
-    </section>
-  );
-}
-
-/* ---------------- Home ---------------- */
-
-export function Home({ state, onStart, go }: { state: AppState; onStart: () => void; go: (t: 'map' | 'weak' | 'progress') => void }) {
-  const now = Date.now();
-  const r = readiness(bank, state.answers);
-  const due = dueCards(bank, state.cards, now).length;
-  const active = activeCards(bank, state.cards).length;
-  const days = state.profile ? daysUntil(state.profile.examDate, now) : 0;
-  return (
-    <section className="screen">
-      <p className="eyebrow">{days} days to Prelims</p>
-      <div className={`band ${r.band ?? 'none'}`}>
-        <span className="bandlabel">Polity readiness</span>
-        {r.band ? (
-          <>
-            <b>{BAND_LABEL[r.band]}</b>
-            <p>{BAND_TEXT[r.band]}</p>
-          </>
-        ) : (
-          <>
-            <b>Not enough answers yet</b>
-            <p>Answer {r.needed} more question{r.needed === 1 ? '' : 's'} to see your band.</p>
-          </>
-        )}
-      </div>
-      <button className="primary wide big" onClick={onStart}>
-        Start today's session
-        <small>{due > 0 ? `${due} weak spot${due === 1 ? '' : 's'} due + ` : ''}10 practice questions · about 15 minutes</small>
-      </button>
-      <div className="tiles">
-        <button className="tile link" onClick={() => go('weak')}><span>Weak spots</span><b>{active}</b></button>
-        <button className="tile link" onClick={() => go('progress')}><span>Questions answered</span><b>{state.answers.filter((a) => a.chosen !== null).length}</b></button>
-      </div>
-      <button className="ghost wide" onClick={() => go('map')}>Open my Polity syllabus map</button>
-      <p className="note">Polity is the first subject. Economy, Environment and Modern History are coming next.</p>
-    </section>
-  );
-}
-
-/* ---------------- Weak spots ---------------- */
-
-const REASON_LABEL: Record<Reason, string> = {
-  didnt_know: "Didn't know",
-  confused: 'Confused two things',
-  misread: 'Misread',
-  guessed: 'Guessed'
-};
-
-export function WeakSpots({ state, onReview }: { state: AppState; onReview: () => void }) {
-  const now = Date.now();
-  const cards = activeCards(bank, state.cards);
-  const due = dueCards(bank, state.cards, now).length;
-  const graduated = Object.values(state.cards).filter((c) => c.graduated).length;
-  const groups = bank.sections
-    .map((s) => ({ s, list: cards.filter((c) => QIDX[c.qid].section === s.id) }))
-    .filter((g) => g.list.length > 0);
-  return (
-    <section className="screen">
-      <h1>My weak spots</h1>
-      <p className="lead">
-        Facts you got wrong come back after 1, 3, 7 and 21 days. Recall one correctly at its 21-day review and it graduates.
-        {graduated > 0 && ` ${graduated} graduated so far.`}
-      </p>
-      {due > 0 && <button className="primary wide" onClick={onReview}>Review {due} due now</button>}
-      {groups.length === 0 && <p className="empty">No weak spots yet. Wrong answers will appear here as short fact cards.</p>}
-      {groups.map(({ s, list }) => (
-        <div key={s.id} className="group">
-          <h2>{s.name}</h2>
-          <ul className="cards">
-            {list.map((c) => {
-              const days = Math.ceil((c.due - now) / 86400000);
-              return (
-                <li key={c.qid}>
-                  <p>{QIDX[c.qid].card}</p>
-                  <span className="meta">
-                    {days <= 0 ? 'Due now' : `Due in ${days} day${days === 1 ? '' : 's'}`} · Missed {c.misses}×
-                    {c.reason && ` · ${REASON_LABEL[c.reason]}`}
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      ))}
-    </section>
-  );
-}
-
-/* ---------------- Progress ---------------- */
-
-export function Progress({ state, onReset }: { state: AppState; onReset: () => void }) {
-  const r = readiness(bank, state.answers);
-  const secs = sectionStats(bank, state.answers);
-  const pats = patternStats(bank, state.answers);
-  const conf = confidenceStats(state.answers);
-  const [confirm, setConfirm] = useState(false);
-  const net = expectedNetMarks(r.accuracy);
-  return (
-    <section className="screen">
-      <h1>My progress</h1>
-      <div className="tiles">
-        <div className="tile"><span>Estimated accuracy</span><b>{pct(r.accuracy)}</b></div>
-        <div className="tile"><span>Net marks per attempted question</span><b>{net.toFixed(2)}</b></div>
-      </div>
-      <p className="hint small">A typical cut-off needs about 1.07 net marks per attempted question (roughly 65% accuracy).</p>
-
-      <h2>By section</h2>
-      <table className="stats">
-        <thead><tr><th>Section</th><th>Answered</th><th>Accuracy</th></tr></thead>
-        <tbody>
-          {bank.sections.map((s) => (
-            <tr key={s.id}>
-              <td>{s.name}</td>
-              <td>{secs[s.id].attempted}</td>
-              <td><Bar v={secs[s.id].raw} /></td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-
-      <h2>By question pattern</h2>
-      <table className="stats">
-        <thead><tr><th>Pattern</th><th>Answered</th><th>Accuracy</th></tr></thead>
-        <tbody>
-          {bank.patterns.map((p) => (
-            <tr key={p.id}>
-              <td>{p.name}</td>
-              <td>{pats[p.id].attempted}</td>
-              <td><Bar v={pats[p.id].raw} /></td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-
-      <h2>How reliable is your confidence?</h2>
-      <ul className="conflist">
-        {(['sure', 'fairly', 'guess'] as const).map((k) => (
-          <li key={k}>
-            <b>{k === 'sure' ? 'Sure' : k === 'fairly' ? 'Fairly sure' : 'Guess'}</b>
-            {conf[k].attempted === 0
-              ? <span>No answers yet</span>
-              : <span>Right {pct(conf[k].raw)} of the time ({conf[k].attempted} answers)</span>}
-          </li>
-        ))}
-      </ul>
-      <p className="hint small">Under Prelims marking, attempting a question pays off on average when your chance of being right is above 25%.</p>
-
-      <div className="danger">
-        {!confirm ? (
-          <button className="ghost" onClick={() => setConfirm(true)}>Reset all my data</button>
-        ) : (
-          <div className="confirm">
-            <p>This deletes your answers, weak spots and progress on this device. Continue?</p>
-            <button className="ghost" onClick={() => setConfirm(false)}>Cancel</button>
-            <button className="primary" onClick={onReset}>Yes, reset</button>
-          </div>
-        )}
-      </div>
-    </section>
-  );
-}
-
-function Bar({ v }: { v: number | null }) {
-  if (v === null) return <span className="muted">–</span>;
-  const cls = v >= 0.65 ? 'good' : v >= 0.5 ? 'mid' : 'low';
-  return (
-    <span className="barwrap">
-      <span className="bar"><i className={cls} style={{ width: `${Math.round(v * 100)}%` }} /></span>
-      <span className="barnum">{pct(v)}</span>
-    </span>
-  );
-}

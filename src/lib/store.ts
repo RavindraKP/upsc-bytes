@@ -20,7 +20,10 @@ export function emptyState(): AppState {
     answers: [],
     cards: {},
     bandHistory: [],
-    events: []
+    events: [],
+    plan: { minutes: 15, time: '07:00', place: '', set: false },
+    sessions: [],
+    lessonsDone: []
   };
 }
 

@@ -184,3 +184,67 @@ describe('syllabus map', () => {
     for (const q of set.slice(1)) expect(q.section === 'cf' || neighbours(smap, 'ca').includes(q.mapTopic)).toBe(true);
   });
 });
+
+import { computeGains, isConfidentMistake, patternSet, prioritisedDueCards, reminderIcs, streak } from './model';
+// @ts-expect-error plain JS module without types
+import { convert, parseCsv } from '../../scripts/import-questions.mjs';
+
+describe('phase 1 logic', () => {
+  const now = Date.UTC(2026, 10, 13, 6, 0, 0);
+  const log = (daysAgo: number) => ({ ts: now - daysAgo * DAY, kind: 'daily' as const, items: 5, correct: 3, durationMs: 1000 });
+
+  it('streak counts consecutive days and forgives one missed day a week', () => {
+    expect(streak([], now)).toBe(0);
+    expect(streak([log(0), log(1), log(2)], now)).toBe(3);
+    expect(streak([log(1), log(2)], now)).toBe(2); // nothing yet today: still alive
+    expect(streak([log(0), log(2), log(3)], now)).toBe(3); // one missed day forgiven
+    expect(streak([log(0), log(3), log(4)], now)).toBe(1); // two missed days break it
+  });
+
+  it('confident mistakes come first among due cards', () => {
+    const [q1, q2] = bank.questions;
+    let cards = onWrongAnswer({}, q1.id, now - 2 * DAY);
+    cards = onWrongAnswer(cards, q2.id, now - 3 * DAY);
+    const answers: Answer[] = [
+      { qid: q2.id, chosen: (q2.answer + 1) % 4, correct: false, confidence: 'guess', mode: 'practice', ts: now - 3 * DAY, timeMs: 1 },
+      { qid: q1.id, chosen: (q1.answer + 1) % 4, correct: false, confidence: 'sure', mode: 'practice', ts: now - 2 * DAY, timeMs: 1 }
+    ];
+    expect(isConfidentMistake(answers, q1.id)).toBe(true);
+    expect(prioritisedDueCards(bank, cards, answers, now)[0].qid).toBe(q1.id);
+  });
+
+  it('session gains count cleared cards, traps and new weak spots', () => {
+    const qs = bank.questions.filter((q) => q.pattern === 'statements').slice(0, 2);
+    const ans = (q: typeof qs[0], ok: boolean, mode: Answer['mode']): Answer => ({ qid: q.id, chosen: ok ? q.answer : (q.answer + 1) % 4, correct: ok, confidence: 'sure', mode, ts: now, timeMs: 1 });
+    const session = [ans(qs[0], true, 'review'), ans(qs[1], false, 'practice')];
+    const g = computeGains(smap, bank, { answers: [], cards: {} }, { answers: session, cards: {} }, session);
+    expect(g.cardsCleared).toBe(1);
+    expect(g.trapsSpotted).toBe(1);
+    expect(g.newWeakSpots).toBe(1);
+    expect(g.net).toBeCloseTo(1.34);
+  });
+
+  it('pattern drills return only that pattern, unseen first', () => {
+    const set = patternSet(bank, [], 'pairs', 5);
+    expect(set.length).toBeGreaterThan(0);
+    for (const q of set) expect(q.pattern).toBe('pairs');
+  });
+
+  it('calendar reminder repeats daily until the exam', () => {
+    const ics = reminderIcs({ minutes: 15, time: '07:30', place: 'Library', set: true }, '2027-05-23');
+    expect(ics).toContain('RRULE:FREQ=DAILY;UNTIL=20270523T235900');
+    expect(ics).toContain('LOCATION:Library');
+  });
+
+  it('the importer reads the template and rejects bad rows', async () => {
+    // @ts-expect-error node types are not installed; vitest runs in node
+    const fs = await import('node:fs');
+    const rows = parseCsv(fs.readFileSync('content/questions-template.csv', 'utf8'));
+    const ok = convert(rows, bank, smap);
+    expect(ok.errors).toEqual([]);
+    expect(ok.questions[0].year).toBe(2024);
+    expect(ok.questions[1].stem).toContain('\n1. First statement.');
+    const bad = convert([rows[0], rows[1].map((c: string, i: number) => (rows[0][i] === 'answer' ? 'e' : c))], bank, smap);
+    expect(bad.errors.join(' ')).toContain('answer must be');
+  });
+});

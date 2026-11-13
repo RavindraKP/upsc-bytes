@@ -1,0 +1,6 @@
+id,section,map_topic,pattern,difficulty,year,paper,stem,option_a,option_b,option_c,option_d,why_a,why_b,why_c,why_d,answer,card,source
+pyq-2024-gs1-001,el,del,single,2,2024,"UPSC CSE Prelims 2024, GS Paper I","How many Delimitation Commissions have been constituted by the Government of India till December 2023?",One,Two,Three,Four,"Delimitation Commissions have been set up more than once.","There have been more than two.","There have been four, not three.","Correct. Delimitation Commissions were set up in 1952, 1963, 1973 and 2002.",d,"Four Delimitation Commissions: 1952, 1963, 1973, 2002.","UPSC CSE Prelims 2024, GS Paper I (official answer: D)"
+example-002,fe,fc,statements,2,,,"Consider the following statements:
+1. First statement.
+2. Second statement.
+Which of the statements given above is/are correct?",1 only,2 only,Both 1 and 2,Neither 1 nor 2,Why (a) is right or wrong,Why (b) is right or wrong,Why (c) is right or wrong,Why (d) is right or wrong,a,The one fact a revision card should hold,Where the fact comes from

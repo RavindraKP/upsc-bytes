@@ -1,0 +1,74 @@
+section_id,section_name,map_topic_id,topic_name,section_has_questions_in_app
+cf,"Constitutional framework",hist,"Historical background",yes
+cf,"Constitutional framework",ca,"Making of the Constitution",yes
+cf,"Constitutional framework",feat,"Salient features",yes
+cf,"Constitutional framework",pre,"Preamble",yes
+cf,"Constitutional framework",terr,"Union and its territory",yes
+cf,"Constitutional framework",cit,"Citizenship",yes
+rd,"Rights and duties",fr,"Fundamental Rights",yes
+rd,"Rights and duties",eq,"Right to equality",yes
+rd,"Rights and duties",res,"Reservation",yes
+rd,"Rights and duties",fre,"Right to freedom",yes
+rd,"Rights and duties",a21,"Article 21: life and liberty",yes
+rd,"Rights and duties",priv,"Right to privacy",yes
+rd,"Rights and duties",cer,"Cultural and educational rights",yes
+rd,"Rights and duties",writ,"Constitutional remedies and writs",yes
+rd,"Rights and duties",dpsp,"Directive Principles",yes
+rd,"Rights and duties",fd,"Fundamental Duties",yes
+rd,"Rights and duties",prop,"Right to property",yes
+am,"Amendment and basic structure",amp,"Amendment procedure",yes
+am,"Amendment and basic structure",bs,"Basic structure doctrine",yes
+am,"Amendment and basic structure",a42,"42nd Amendment, 1976",yes
+am,"Amendment and basic structure",a44,"44th Amendment, 1978",yes
+fe,"Federalism and centre–state relations",fedf,"Federal features",yes
+fe,"Federalism and centre–state relations",leg,"Legislative relations",yes
+fe,"Federalism and centre–state relations",adm,"Administrative relations",yes
+fe,"Federalism and centre–state relations",finr,"Financial relations",yes
+fe,"Federalism and centre–state relations",fc,"Finance Commission",yes
+fe,"Federalism and centre–state relations",gstc,"GST Council",yes
+fe,"Federalism and centre–state relations",isr,"Inter-state relations",yes
+fe,"Federalism and centre–state relations",emg,"Emergency provisions",yes
+ue,"Union executive",pres,"President",yes
+ue,"Union executive",vp,"Vice-President",yes
+ue,"Union executive",pm,"Prime Minister and Council of Ministers",yes
+ue,"Union executive",ag,"Attorney General",yes
+ue,"Union executive",ord,"Ordinance power",yes
+pa,"Parliament",parl,"Composition of Parliament",yes
+pa,"Parliament",lp,"Legislative procedure",yes
+pa,"Parliament",bud,"Budget process",yes
+pa,"Parliament",comm,"Parliamentary committees",yes
+pa,"Parliament",adl,"Anti-defection law",yes
+pa,"Parliament",privp,"Parliamentary privileges",yes
+ju,"Judiciary",sc,"Supreme Court",yes
+ju,"Judiciary",hc,"High Courts",yes
+ju,"Judiciary",jr,"Judicial review",yes
+ju,"Judiciary",coll,"Appointment of judges",yes
+ju,"Judiciary",pil,"Public interest litigation",yes
+sg,"State government",gov,"Governor",no (add the section first)
+sg,"State government",cm,"Chief Minister and state legislature",no (add the section first)
+lg,"Local government",pr,"Panchayati Raj",yes
+lg,"Local government",ulb,"Urban local bodies",yes
+lg,"Local government",pesa,"PESA Act 1996",yes
+cb,"Constitutional bodies",eci,"Election Commission",yes
+cb,"Constitutional bodies",upsc,"Public Service Commissions",yes
+cb,"Constitutional bodies",cag,"Comptroller and Auditor General",yes
+cb,"Constitutional bodies",ncsc,"National Commissions for SCs and STs",yes
+nb,"Statutory and other bodies",niti,"NITI Aayog",yes
+nb,"Statutory and other bodies",nhrc,"National Human Rights Commission",yes
+nb,"Statutory and other bodies",rti,"RTI and Information Commissions",yes
+nb,"Statutory and other bodies",lok,"Lokpal and Lokayuktas",yes
+el,"Elections",rpa,"Representation of the People Acts",yes
+el,"Elections",erf,"Electoral reforms",yes
+el,"Elections",del,"Delimitation",yes
+gv,"Governance",tra,"Transparency and accountability",no (add the section first)
+gv,"Governance",egov,"E-governance",no (add the section first)
+gv,"Governance",civ,"Role of civil services",no (add the section first)
+gv,"Governance",ngo,"Pressure groups and NGOs",no (add the section first)
+gv,"Governance",wel,"Welfare of vulnerable sections",no (add the section first)
+
+pattern_id,pattern_name
+single,"Single fact"
+statements,"Which statements are correct"
+how_many,"How many of the above"
+pairs,"Matched pairs"
+statement_pair,"Statement I and Statement II"

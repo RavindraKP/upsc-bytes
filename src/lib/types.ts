@@ -19,6 +19,8 @@ export interface Question {
   card: string;
   source: string;
   mapTopic: string;
+  year?: number;
+  paper?: string;
 }
 
 export interface Section {
@@ -75,7 +77,10 @@ export interface AppState {
   diagnosticDone: boolean;
   answers: Answer[];
   cards: Record<string, Card>;
-  bandHistory: { ts: number; band: Band; accuracy: number }[];
+  bandHistory: { ts: number; band: Band | null; accuracy: number }[];
+  plan: StudyPlan;
+  sessions: SessionLog[];
+  lessonsDone: string[];
   events: { name: string; ts: number; props?: Record<string, unknown> }[];
 }
 
@@ -96,3 +101,33 @@ export interface SyllabusMap {
 }
 
 export type TopicStatus = 'empty' | 'none' | 'weak' | 'learning' | 'strong';
+
+export type SessionKind = 'daily' | 'quick' | 'deep' | 'topic' | 'pattern';
+
+export interface SessionLog {
+  ts: number;
+  kind: SessionKind;
+  items: number;
+  correct: number;
+  durationMs: number;
+}
+
+export interface StudyPlan {
+  minutes: 5 | 15 | 45;
+  time: string; // HH:MM, when the student intends to study
+  place: string; // where they intend to study
+  set: boolean;
+}
+
+export interface SessionGains {
+  answered: number;
+  correct: number;
+  net: number;
+  cardsCleared: number;
+  cardsGraduated: number;
+  newWeakSpots: number;
+  topicsNowStrong: string[];
+  trapsSpotted: number;
+  readinessBefore: number;
+  readinessAfter: number;
+}

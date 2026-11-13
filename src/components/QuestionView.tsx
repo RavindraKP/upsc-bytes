@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Confidence, Question, Reason } from '../lib/types';
 import { shuffledOrder } from '../lib/model';
+import { CONFIDENT_MISTAKE_LINE, TRAP_NAME, trapLine } from '../lib/examiner';
 
 const LETTERS = ['a', 'b', 'c', 'd', 'e'];
 
@@ -26,7 +27,7 @@ interface Props {
 export function QuestionView({ q, patternName, sectionName, label, showFeedback, onSubmit, onReason, onNext, nextLabel }: Props) {
   const order = useMemo(() => shuffledOrder(q.options.length), [q.id]);
   const [selected, setSelected] = useState<number | null>(null); // original option index
-  const [submitted, setSubmitted] = useState<{ chosen: number | null } | null>(null);
+  const [submitted, setSubmitted] = useState<{ chosen: number | null; confidence: Confidence | null } | null>(null);
   const [reason, setReason] = useState<Reason | null>(null);
   const started = useRef(Date.now());
 
@@ -38,7 +39,7 @@ export function QuestionView({ q, patternName, sectionName, label, showFeedback,
   }, [q.id]);
 
   const submit = (confidence: Confidence | null, chosen: number | null) => {
-    setSubmitted({ chosen });
+    setSubmitted({ chosen, confidence });
     onSubmit(chosen, confidence, Date.now() - started.current);
     if (!showFeedback) onNext();
   };
@@ -49,9 +50,10 @@ export function QuestionView({ q, patternName, sectionName, label, showFeedback,
   return (
     <article className="qcard">
       <div className="qmeta">
-        {label && <span className="pill">{label}</span>}
+        {label && <span className={`pill ${label === 'Confident mistake' ? 'warn' : ''}`}>{label}</span>}
+        {q.year && <span className="pill pyq">PYQ {q.year}</span>}
         <span className="pill quiet">{sectionName}</span>
-        <span className="pill quiet">{patternName}</span>
+        <span className="pill quiet" title={patternName}>{TRAP_NAME[q.pattern] ?? patternName}</span>
       </div>
       <div className="stem">
         {lines.map((l, i) => (
@@ -107,6 +109,12 @@ export function QuestionView({ q, patternName, sectionName, label, showFeedback,
           <p className={`verdict ${isCorrect ? 'ok' : submitted.chosen === null ? 'skip' : 'bad'}`}>
             {isCorrect ? 'Correct (+2 marks)' : submitted.chosen === null ? 'Skipped (0 marks)' : 'Incorrect (−0.66 marks)'}
           </p>
+          {submitted.chosen !== null && trapLine(q.pattern, !!isCorrect) && (
+            <p className={`trapline ${isCorrect ? 'ok' : ''}`}>{trapLine(q.pattern, !!isCorrect)}</p>
+          )}
+          {submitted.chosen !== null && !isCorrect && submitted.confidence === 'sure' && (
+            <p className="confident">{CONFIDENT_MISTAKE_LINE}</p>
+          )}
           <div className="factcard">
             <span className="factlabel">Key fact</span>
             <p>{q.card}</p>
