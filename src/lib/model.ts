@@ -1,4 +1,4 @@
-import type { Answer, AppState, Band, Bank, Card, Confidence, Question, Reason } from './types';
+import type { Answer, AppState, Band, Bank, Card, Confidence, Question, Reason, SyllabusMap, TopicStatus } from './types';
 
 export const DAY = 24 * 60 * 60 * 1000;
 export const REVIEW_INTERVALS_DAYS = [1, 3, 7, 21];
@@ -227,4 +227,66 @@ export function daysUntil(dateIso: string, now: number): number {
 
 export function nextState(state: AppState, patch: Partial<AppState>): AppState {
   return { ...state, ...patch };
+}
+
+/* ---------- Syllabus map ---------- */
+
+export interface TopicState {
+  status: TopicStatus;
+  questions: number;
+  attempted: number;
+  correct: number;
+  accuracy: number | null;
+  activeCards: number;
+}
+
+/** Neighbours of a topic in the syllabus map (undirected links). */
+export function neighbours(map: SyllabusMap, topicId: string): string[] {
+  const out = new Set<string>();
+  for (const [a, b] of map.links) {
+    if (a === topicId) out.add(b);
+    if (b === topicId) out.add(a);
+  }
+  return [...out];
+}
+
+/**
+ * Status of each topic from the student's own answers and weak-spot cards.
+ * Topic-level smoothing is lighter, (c + 1) / (n + 2), because each topic has few questions.
+ */
+export function topicStates(map: SyllabusMap, bank: Bank, answers: Answer[], cards: Record<string, Card>): Record<string, TopicState> {
+  const byId = questionIndex(bank);
+  const out: Record<string, TopicState> = {};
+  for (const t of map.topics) {
+    const qs = bank.questions.filter((q) => q.mapTopic === t.id);
+    const ids = new Set(qs.map((q) => q.id));
+    const att = answers.filter((a) => ids.has(a.qid) && a.chosen !== null);
+    const correct = att.filter((a) => a.correct).length;
+    const activeCards = Object.values(cards).filter((c) => !c.graduated && ids.has(c.qid) && byId[c.qid]).length;
+    const acc = att.length ? (correct + 1) / (att.length + 2) : null;
+    let status: TopicStatus;
+    if (qs.length === 0) status = 'empty';
+    else if (att.length === 0 && activeCards === 0) status = 'none';
+    else if (activeCards > 0 || (acc !== null && acc < 0.5)) status = 'weak';
+    else if (acc !== null && acc >= 0.7) status = 'strong';
+    else status = 'learning';
+    out[t.id] = { status, questions: qs.length, attempted: att.length, correct, accuracy: att.length ? correct / att.length : null, activeCards };
+  }
+  return out;
+}
+
+/** Questions for a topic first, then its linked topics: the graph decides what to practise together. */
+export function topicPracticeSet(map: SyllabusMap, bank: Bank, topicId: string, n = 10, rand: () => number = Math.random): Question[] {
+  const linked = neighbours(map, topicId);
+  const own = bank.questions.filter((q) => q.mapTopic === topicId).sort(() => rand() - 0.5);
+  const near = bank.questions.filter((q) => linked.includes(q.mapTopic)).sort(() => rand() - 0.5);
+  let out = [...own, ...near];
+  // Thin topics are topped up with questions from the same section, so a session is never trivially short.
+  if (out.length < 5) {
+    const section = map.topics.find((t) => t.id === topicId)?.section;
+    const used = new Set(out.map((q) => q.id));
+    const sameSection = bank.questions.filter((q) => q.section === section && !used.has(q.id)).sort(() => rand() - 0.5);
+    out = [...out, ...sameSection];
+  }
+  return out.slice(0, n);
 }

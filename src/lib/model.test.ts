@@ -139,3 +139,48 @@ describe('choosing questions', () => {
     expect(set.filter((q) => q.section === 'rd').length).toBeGreaterThanOrEqual(2);
   });
 });
+
+import mapJson from '../data/polityMap.json';
+import type { SyllabusMap } from './types';
+import { neighbours, topicPracticeSet, topicStates } from './model';
+const smap = mapJson as unknown as SyllabusMap;
+
+describe('syllabus map', () => {
+  it('every question points to a real map topic', () => {
+    const ids = new Set(smap.topics.map((t) => t.id));
+    for (const q of bank.questions) expect(ids.has(q.mapTopic)).toBe(true);
+  });
+  it('every link joins two real topics', () => {
+    const ids = new Set(smap.topics.map((t) => t.id));
+    for (const [a, b] of smap.links) {
+      expect(ids.has(a)).toBe(true);
+      expect(ids.has(b)).toBe(true);
+    }
+  });
+  it('a wrong answer marks its topic as a weak spot', () => {
+    const q = bank.questions[0];
+    const now = 1_000_000_000_000;
+    const answers: Answer[] = [{ qid: q.id, chosen: (q.answer + 1) % 4, correct: false, confidence: 'sure', mode: 'practice', ts: now, timeMs: 1 }];
+    const cards = onWrongAnswer({}, q.id, now);
+    expect(topicStates(smap, bank, answers, cards)[q.mapTopic].status).toBe('weak');
+  });
+  it('topics without questions are marked empty, untouched ones not started', () => {
+    const st = topicStates(smap, bank, [], {});
+    expect(Object.values(st).some((s) => s.status === 'empty')).toBe(true);
+    expect(st['a21'].status === 'empty' || st['a21'].status === 'none').toBe(true);
+    expect(st['priv'].status).toBe('none');
+  });
+  it('topic practice puts the topic first, then its linked topics', () => {
+    const set = topicPracticeSet(smap, bank, 'writ', 10, seeded(5));
+    expect(set[0].mapTopic).toBe('writ');
+    const allowed = new Set(['writ', ...neighbours(smap, 'writ')]);
+    for (const q of set) expect(allowed.has(q.mapTopic) || q.section === 'rd').toBe(true);
+  });
+  it('thin topics are topped up from the same section (up to 5, or all the section has)', () => {
+    const set = topicPracticeSet(smap, bank, 'ca', 10, seeded(9));
+    expect(set[0].mapTopic).toBe('ca');
+    const available = new Set([...bank.questions.filter((q) => q.section === 'cf'), ...bank.questions.filter((q) => neighbours(smap, 'ca').includes(q.mapTopic))].map((q) => q.id)).size;
+    expect(set.length).toBe(Math.min(10, Math.max(available, 1)));
+    for (const q of set.slice(1)) expect(q.section === 'cf' || neighbours(smap, 'ca').includes(q.mapTopic)).toBe(true);
+  });
+});

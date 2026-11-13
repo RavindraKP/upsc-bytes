@@ -2,479 +2,1129 @@
   "subject": "polity",
   "subjectName": "Polity",
   "sections": [
-    { "id": "cf", "name": "Constitutional framework", "weight": 0.10 },
-    { "id": "rd", "name": "Rights and duties", "weight": 0.18 },
-    { "id": "am", "name": "Amendment and basic structure", "weight": 0.06 },
-    { "id": "fe", "name": "Federalism and centre–state relations", "weight": 0.12 },
-    { "id": "ue", "name": "Union executive", "weight": 0.10 },
-    { "id": "pa", "name": "Parliament", "weight": 0.14 },
-    { "id": "ju", "name": "Judiciary", "weight": 0.10 },
-    { "id": "lg", "name": "Local government", "weight": 0.07 },
-    { "id": "cb", "name": "Constitutional bodies", "weight": 0.08 },
-    { "id": "nb", "name": "Statutory and other bodies", "weight": 0.05 }
+    {
+      "id": "cf",
+      "name": "Constitutional framework",
+      "weight": 0.1
+    },
+    {
+      "id": "rd",
+      "name": "Rights and duties",
+      "weight": 0.18
+    },
+    {
+      "id": "am",
+      "name": "Amendment and basic structure",
+      "weight": 0.06
+    },
+    {
+      "id": "fe",
+      "name": "Federalism and centre–state relations",
+      "weight": 0.12
+    },
+    {
+      "id": "ue",
+      "name": "Union executive",
+      "weight": 0.1
+    },
+    {
+      "id": "pa",
+      "name": "Parliament",
+      "weight": 0.14
+    },
+    {
+      "id": "ju",
+      "name": "Judiciary",
+      "weight": 0.1
+    },
+    {
+      "id": "lg",
+      "name": "Local government",
+      "weight": 0.07
+    },
+    {
+      "id": "cb",
+      "name": "Constitutional bodies",
+      "weight": 0.08
+    },
+    {
+      "id": "nb",
+      "name": "Statutory and other bodies",
+      "weight": 0.05
+    }
   ],
   "patterns": [
-    { "id": "single", "name": "Single fact" },
-    { "id": "statements", "name": "Which statements are correct" },
-    { "id": "how_many", "name": "How many of the above" },
-    { "id": "pairs", "name": "Matched pairs" },
-    { "id": "statement_pair", "name": "Statement I and Statement II" }
+    {
+      "id": "single",
+      "name": "Single fact"
+    },
+    {
+      "id": "statements",
+      "name": "Which statements are correct"
+    },
+    {
+      "id": "how_many",
+      "name": "How many of the above"
+    },
+    {
+      "id": "pairs",
+      "name": "Matched pairs"
+    },
+    {
+      "id": "statement_pair",
+      "name": "Statement I and Statement II"
+    }
   ],
   "questions": [
     {
-      "id": "pol-001", "section": "cf", "topic": "Making of the Constitution", "pattern": "single", "difficulty": 1,
+      "id": "pol-001",
+      "section": "cf",
+      "topic": "Making of the Constitution",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "On which date did the Constitution of India come into force?",
       "options": [
-        { "text": "26 November 1949", "why": "This is when the Constituent Assembly adopted the Constitution. A few provisions, such as citizenship, applied from this date." },
-        { "text": "26 January 1950", "why": "Correct. The Constitution as a whole came into force on this date, now celebrated as Republic Day." },
-        { "text": "15 August 1947", "why": "This is Independence Day, under the Indian Independence Act 1947, before the Constitution existed." },
-        { "text": "26 January 1949", "why": "No significant constitutional event falls on this date." }
+        {
+          "text": "26 November 1949",
+          "why": "This is when the Constituent Assembly adopted the Constitution. A few provisions, such as citizenship, applied from this date."
+        },
+        {
+          "text": "26 January 1950",
+          "why": "Correct. The Constitution as a whole came into force on this date, now celebrated as Republic Day."
+        },
+        {
+          "text": "15 August 1947",
+          "why": "This is Independence Day, under the Indian Independence Act 1947, before the Constitution existed."
+        },
+        {
+          "text": "26 January 1949",
+          "why": "No significant constitutional event falls on this date."
+        }
       ],
       "answer": 1,
       "card": "Adopted 26 Nov 1949; in force 26 Jan 1950. Citizenship and a few other provisions applied from 26 Nov 1949.",
-      "source": "Constitution of India, Article 394"
+      "source": "Constitution of India, Article 394",
+      "mapTopic": "ca"
     },
     {
-      "id": "pol-002", "section": "cf", "topic": "Preamble", "pattern": "statements", "difficulty": 2,
+      "id": "pol-002",
+      "section": "cf",
+      "topic": "Preamble",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about the Preamble:\n1. The words 'Socialist' and 'Secular' were added by the 42nd Amendment.\n2. The Preamble has been amended only once.\n3. In the Kesavananda Bharati case, the Supreme Court held that the Preamble is a part of the Constitution.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Leaves out statement 3, which is also correct." },
-        { "text": "1 and 3 only", "why": "Leaves out statement 2. The 1976 amendment is the only one ever made to the Preamble, so statement 2 is correct too." },
-        { "text": "2 and 3 only", "why": "Leaves out statement 1, which is correct: the 42nd Amendment added 'Socialist', 'Secular' and 'Integrity'." },
-        { "text": "1, 2 and 3", "why": "Correct. All three statements are true. Note that the earlier Berubari case (1960) had said the Preamble was not a part of the Constitution." }
+        {
+          "text": "1 and 2 only",
+          "why": "Leaves out statement 3, which is also correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Leaves out statement 2. The 1976 amendment is the only one ever made to the Preamble, so statement 2 is correct too."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Leaves out statement 1, which is correct: the 42nd Amendment added 'Socialist', 'Secular' and 'Integrity'."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Correct. All three statements are true. Note that the earlier Berubari case (1960) had said the Preamble was not a part of the Constitution."
+        }
       ],
       "answer": 3,
       "card": "Preamble amended only once (42nd, 1976: Socialist, Secular, Integrity). Kesavananda (1973): Preamble is part of the Constitution; Berubari (1960) had said it was not.",
-      "source": "Constitution of India, Preamble; Kesavananda Bharati v State of Kerala (1973)"
+      "source": "Constitution of India, Preamble; Kesavananda Bharati v State of Kerala (1973)",
+      "mapTopic": "pre"
     },
     {
-      "id": "pol-003", "section": "cf", "topic": "Union and its territory", "pattern": "single", "difficulty": 2,
+      "id": "pol-003",
+      "section": "cf",
+      "topic": "Union and its territory",
+      "pattern": "single",
+      "difficulty": 2,
       "stem": "Under which Article can Parliament form a new State by separating territory from an existing State?",
       "options": [
-        { "text": "Article 1", "why": "Article 1 declares that India is a Union of States and describes its territory." },
-        { "text": "Article 2", "why": "Article 2 covers admitting or establishing new States that were not part of India, such as Sikkim." },
-        { "text": "Article 3", "why": "Correct. Article 3 lets Parliament form new States and alter the areas, boundaries or names of existing ones." },
-        { "text": "Article 4", "why": "Article 4 says laws made under Articles 2 and 3 are not constitutional amendments under Article 368." }
+        {
+          "text": "Article 1",
+          "why": "Article 1 declares that India is a Union of States and describes its territory."
+        },
+        {
+          "text": "Article 2",
+          "why": "Article 2 covers admitting or establishing new States that were not part of India, such as Sikkim."
+        },
+        {
+          "text": "Article 3",
+          "why": "Correct. Article 3 lets Parliament form new States and alter the areas, boundaries or names of existing ones."
+        },
+        {
+          "text": "Article 4",
+          "why": "Article 4 says laws made under Articles 2 and 3 are not constitutional amendments under Article 368."
+        }
       ],
       "answer": 2,
       "card": "Art 3: form new States / alter boundaries from existing territory. Art 2: admit new States from outside. Art 4: such laws are not Art 368 amendments.",
-      "source": "Constitution of India, Articles 1–4"
+      "source": "Constitution of India, Articles 1–4",
+      "mapTopic": "terr"
     },
     {
-      "id": "pol-004", "section": "cf", "topic": "Citizenship", "pattern": "single", "difficulty": 1,
+      "id": "pol-004",
+      "section": "cf",
+      "topic": "Citizenship",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "Which of the following is NOT a way of acquiring Indian citizenship under the Citizenship Act, 1955?",
       "options": [
-        { "text": "Birth", "why": "Birth is one of the ways listed in the Act." },
-        { "text": "Descent", "why": "Descent is one of the ways listed in the Act." },
-        { "text": "Registration", "why": "Registration is one of the ways listed in the Act." },
-        { "text": "Owning property in India", "why": "Correct. Property ownership is not a way of acquiring citizenship. The Act lists birth, descent, registration, naturalisation and incorporation of territory." }
+        {
+          "text": "Birth",
+          "why": "Birth is one of the ways listed in the Act."
+        },
+        {
+          "text": "Descent",
+          "why": "Descent is one of the ways listed in the Act."
+        },
+        {
+          "text": "Registration",
+          "why": "Registration is one of the ways listed in the Act."
+        },
+        {
+          "text": "Owning property in India",
+          "why": "Correct. Property ownership is not a way of acquiring citizenship. The Act lists birth, descent, registration, naturalisation and incorporation of territory."
+        }
       ],
       "answer": 3,
       "card": "Citizenship Act 1955: birth, descent, registration, naturalisation, incorporation of territory. Not property.",
-      "source": "Citizenship Act, 1955"
+      "source": "Citizenship Act, 1955",
+      "mapTopic": "cit"
     },
     {
-      "id": "pol-005", "section": "rd", "topic": "Right to equality", "pattern": "single", "difficulty": 1,
+      "id": "pol-005",
+      "section": "rd",
+      "topic": "Right to equality",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "Which Article of the Constitution abolishes untouchability?",
       "options": [
-        { "text": "Article 14", "why": "Article 14 guarantees equality before law and equal protection of laws." },
-        { "text": "Article 15", "why": "Article 15 prohibits discrimination on grounds of religion, race, caste, sex or place of birth." },
-        { "text": "Article 17", "why": "Correct. Article 17 abolishes untouchability and forbids its practice in any form." },
-        { "text": "Article 18", "why": "Article 18 abolishes titles, other than military and academic distinctions." }
+        {
+          "text": "Article 14",
+          "why": "Article 14 guarantees equality before law and equal protection of laws."
+        },
+        {
+          "text": "Article 15",
+          "why": "Article 15 prohibits discrimination on grounds of religion, race, caste, sex or place of birth."
+        },
+        {
+          "text": "Article 17",
+          "why": "Correct. Article 17 abolishes untouchability and forbids its practice in any form."
+        },
+        {
+          "text": "Article 18",
+          "why": "Article 18 abolishes titles, other than military and academic distinctions."
+        }
       ],
       "answer": 2,
       "card": "Art 14 equality before law; 15 non-discrimination; 16 public employment; 17 untouchability abolished; 18 titles abolished.",
-      "source": "Constitution of India, Articles 14–18"
+      "source": "Constitution of India, Articles 14–18",
+      "mapTopic": "eq"
     },
     {
-      "id": "pol-006", "section": "rd", "topic": "Right to freedom", "pattern": "how_many", "difficulty": 2,
+      "id": "pol-006",
+      "section": "rd",
+      "topic": "Right to freedom",
+      "pattern": "how_many",
+      "difficulty": 2,
       "stem": "Consider the following:\n1. Freedom of speech and expression\n2. Freedom to move freely throughout India\n3. Freedom to form associations or unions\n4. Right to acquire, hold and dispose of property\nHow many of the above are guaranteed under Article 19 today?",
       "options": [
-        { "text": "Only one", "why": "Three of the four are still in Article 19." },
-        { "text": "Only two", "why": "Three of the four are still in Article 19." },
-        { "text": "Only three", "why": "Correct. The property right in Article 19(1)(f) was deleted by the 44th Amendment in 1978. Article 19 now lists six freedoms." },
-        { "text": "All four", "why": "Item 4 was removed from Article 19 by the 44th Amendment in 1978." }
+        {
+          "text": "Only one",
+          "why": "Three of the four are still in Article 19."
+        },
+        {
+          "text": "Only two",
+          "why": "Three of the four are still in Article 19."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. The property right in Article 19(1)(f) was deleted by the 44th Amendment in 1978. Article 19 now lists six freedoms."
+        },
+        {
+          "text": "All four",
+          "why": "Item 4 was removed from Article 19 by the 44th Amendment in 1978."
+        }
       ],
       "answer": 2,
       "card": "Art 19 now has six freedoms. 19(1)(f) property was deleted by the 44th Amendment (1978).",
-      "source": "Constitution of India, Article 19; 44th Amendment"
+      "source": "Constitution of India, Article 19; 44th Amendment",
+      "mapTopic": "fre"
     },
     {
-      "id": "pol-007", "section": "rd", "topic": "Right to privacy", "pattern": "statements", "difficulty": 2,
+      "id": "pol-007",
+      "section": "rd",
+      "topic": "Right to privacy",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements:\n1. In K.S. Puttaswamy v Union of India (2017), the Supreme Court held the right to privacy to be a fundamental right.\n2. That judgment was delivered by a five-judge bench.\nWhich of the statements given above is/are correct?",
       "options": [
-        { "text": "1 only", "why": "Correct. Privacy was held to be part of Article 21 and Part III. The bench had nine judges, not five." },
-        { "text": "2 only", "why": "Statement 2 is wrong: it was a nine-judge bench." },
-        { "text": "Both 1 and 2", "why": "Statement 2 is wrong: it was a nine-judge bench." },
-        { "text": "Neither 1 nor 2", "why": "Statement 1 is correct." }
+        {
+          "text": "1 only",
+          "why": "Correct. Privacy was held to be part of Article 21 and Part III. The bench had nine judges, not five."
+        },
+        {
+          "text": "2 only",
+          "why": "Statement 2 is wrong: it was a nine-judge bench."
+        },
+        {
+          "text": "Both 1 and 2",
+          "why": "Statement 2 is wrong: it was a nine-judge bench."
+        },
+        {
+          "text": "Neither 1 nor 2",
+          "why": "Statement 1 is correct."
+        }
       ],
       "answer": 0,
       "card": "Puttaswamy (2017): NINE-judge bench; privacy is a fundamental right, mainly under Art 21.",
-      "source": "K.S. Puttaswamy v Union of India (2017)"
+      "source": "K.S. Puttaswamy v Union of India (2017)",
+      "mapTopic": "priv"
     },
     {
-      "id": "pol-008", "section": "rd", "topic": "Constitutional remedies and writs", "pattern": "pairs", "difficulty": 3,
+      "id": "pol-008",
+      "section": "rd",
+      "topic": "Constitutional remedies and writs",
+      "pattern": "pairs",
+      "difficulty": 3,
       "stem": "Consider the following pairs:\nWrit : Purpose\n1. Habeas corpus : To produce a detained person before the court\n2. Mandamus : To command a public authority to perform its legal duty\n3. Quo warranto : To inquire into the legality of a person's claim to a public office\n4. Certiorari : To stop a lower court from continuing with a case still pending\nHow many of the pairs given above are correctly matched?",
       "options": [
-        { "text": "Only one", "why": "Three pairs are correct." },
-        { "text": "Only two", "why": "Three pairs are correct." },
-        { "text": "Only three", "why": "Correct. Pair 4 describes prohibition. Certiorari quashes an order that a lower court or tribunal has already passed." },
-        { "text": "All four", "why": "Pair 4 is wrong: stopping a pending case is prohibition, not certiorari." }
+        {
+          "text": "Only one",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Pair 4 describes prohibition. Certiorari quashes an order that a lower court or tribunal has already passed."
+        },
+        {
+          "text": "All four",
+          "why": "Pair 4 is wrong: stopping a pending case is prohibition, not certiorari."
+        }
       ],
       "answer": 2,
       "card": "Prohibition = stop a pending case (preventive). Certiorari = quash an order already passed (curative).",
-      "source": "Constitution of India, Articles 32 and 226"
+      "source": "Constitution of India, Articles 32 and 226",
+      "mapTopic": "writ"
     },
     {
-      "id": "pol-009", "section": "rd", "topic": "Constitutional remedies and writs", "pattern": "statement_pair", "difficulty": 3,
+      "id": "pol-009",
+      "section": "rd",
+      "topic": "Constitutional remedies and writs",
+      "pattern": "statement_pair",
+      "difficulty": 3,
       "stem": "Statement-I: The writ jurisdiction of a High Court is wider than that of the Supreme Court.\nStatement-II: Under Article 226, a High Court can issue writs for the enforcement of Fundamental Rights and also 'for any other purpose'.\nWhich one of the following is correct?",
       "options": [
-        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Correct. Article 32 lets the Supreme Court issue writs only for Fundamental Rights. Article 226 adds 'any other purpose', which is why High Courts' writ power is wider." },
-        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-II is exactly the reason for Statement-I." },
-        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct: 'for any other purpose' is in Article 226." },
-        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct." }
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Correct. Article 32 lets the Supreme Court issue writs only for Fundamental Rights. Article 226 adds 'any other purpose', which is why High Courts' writ power is wider."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is exactly the reason for Statement-I."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: 'for any other purpose' is in Article 226."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct."
+        }
       ],
       "answer": 0,
       "card": "Art 226 (High Courts): writs for Fundamental Rights AND 'any other purpose'. Art 32 (Supreme Court): only Fundamental Rights. So HC writ power is wider.",
-      "source": "Constitution of India, Articles 32 and 226"
+      "source": "Constitution of India, Articles 32 and 226",
+      "mapTopic": "writ"
     },
     {
-      "id": "pol-010", "section": "rd", "topic": "Directive Principles", "pattern": "single", "difficulty": 1,
+      "id": "pol-010",
+      "section": "rd",
+      "topic": "Directive Principles",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "Which Directive Principle directs the State to organise village panchayats?",
       "options": [
-        { "text": "Article 39A", "why": "Article 39A covers equal justice and free legal aid." },
-        { "text": "Article 40", "why": "Correct. Article 40 directs the State to organise village panchayats as units of self-government, a Gandhian principle." },
-        { "text": "Article 44", "why": "Article 44 covers a uniform civil code." },
-        { "text": "Article 48", "why": "Article 48 covers the organisation of agriculture and animal husbandry." }
+        {
+          "text": "Article 39A",
+          "why": "Article 39A covers equal justice and free legal aid."
+        },
+        {
+          "text": "Article 40",
+          "why": "Correct. Article 40 directs the State to organise village panchayats as units of self-government, a Gandhian principle."
+        },
+        {
+          "text": "Article 44",
+          "why": "Article 44 covers a uniform civil code."
+        },
+        {
+          "text": "Article 48",
+          "why": "Article 48 covers the organisation of agriculture and animal husbandry."
+        }
       ],
       "answer": 1,
       "card": "Art 40: village panchayats (Gandhian DPSP). 39A free legal aid; 44 uniform civil code; 48 agriculture and animal husbandry.",
-      "source": "Constitution of India, Part IV"
+      "source": "Constitution of India, Part IV",
+      "mapTopic": "dpsp"
     },
     {
-      "id": "pol-011", "section": "rd", "topic": "Fundamental Duties", "pattern": "statements", "difficulty": 2,
+      "id": "pol-011",
+      "section": "rd",
+      "topic": "Fundamental Duties",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about Fundamental Duties:\n1. They were added by the 42nd Amendment on the recommendation of the Swaran Singh Committee.\n2. Courts can directly enforce them like Fundamental Rights.\n3. The duty of a parent or guardian to provide opportunities for education to a child aged 6 to 14 was added by the 86th Amendment.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Statement 2 is wrong: Fundamental Duties are not directly enforceable." },
-        { "text": "1 and 3 only", "why": "Correct. Statement 2 is wrong because Fundamental Duties are non-justiciable." },
-        { "text": "2 and 3 only", "why": "Statement 2 is wrong, and statement 1 is correct." },
-        { "text": "1, 2 and 3", "why": "Statement 2 is wrong: Fundamental Duties are not directly enforceable." }
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: Fundamental Duties are not directly enforceable."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. Statement 2 is wrong because Fundamental Duties are non-justiciable."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: Fundamental Duties are not directly enforceable."
+        }
       ],
       "answer": 1,
       "card": "Fundamental Duties (Art 51A): 42nd Amendment 1976, Swaran Singh Committee; non-justiciable; 11th duty (education 6–14) by the 86th Amendment 2002.",
-      "source": "Constitution of India, Article 51A"
+      "source": "Constitution of India, Article 51A",
+      "mapTopic": "fd"
     },
     {
-      "id": "pol-012", "section": "rd", "topic": "Cultural and educational rights", "pattern": "single", "difficulty": 1,
+      "id": "pol-012",
+      "section": "rd",
+      "topic": "Cultural and educational rights",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "Article 30 gives the right to establish and administer educational institutions to:",
       "options": [
-        { "text": "All citizens", "why": "Article 30 is specific to minorities." },
-        { "text": "All minorities, whether based on religion or language", "why": "Correct. Article 30(1) covers both religious and linguistic minorities." },
-        { "text": "Scheduled Castes and Scheduled Tribes", "why": "Article 30 is about minorities, not SCs and STs." },
-        { "text": "Religious minorities only", "why": "Linguistic minorities are also covered." }
+        {
+          "text": "All citizens",
+          "why": "Article 30 is specific to minorities."
+        },
+        {
+          "text": "All minorities, whether based on religion or language",
+          "why": "Correct. Article 30(1) covers both religious and linguistic minorities."
+        },
+        {
+          "text": "Scheduled Castes and Scheduled Tribes",
+          "why": "Article 30 is about minorities, not SCs and STs."
+        },
+        {
+          "text": "Religious minorities only",
+          "why": "Linguistic minorities are also covered."
+        }
       ],
       "answer": 1,
       "card": "Art 30: religious AND linguistic minorities can establish and run educational institutions. Art 29: any section of citizens can conserve its language, script and culture.",
-      "source": "Constitution of India, Articles 29–30"
+      "source": "Constitution of India, Articles 29–30",
+      "mapTopic": "cer"
     },
     {
-      "id": "pol-013", "section": "rd", "topic": "Right to property", "pattern": "single", "difficulty": 1,
+      "id": "pol-013",
+      "section": "rd",
+      "topic": "Right to property",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "What is the current status of the right to property in India?",
       "options": [
-        { "text": "A Fundamental Right under Article 31", "why": "Article 31 was repealed by the 44th Amendment in 1978." },
-        { "text": "A constitutional right under Article 300A", "why": "Correct. The 44th Amendment moved it out of Part III; it is now a constitutional (legal) right under Article 300A." },
-        { "text": "Only a statutory right under ordinary law", "why": "It is protected by the Constitution itself, in Article 300A." },
-        { "text": "A Directive Principle", "why": "It is not in Part IV." }
+        {
+          "text": "A Fundamental Right under Article 31",
+          "why": "Article 31 was repealed by the 44th Amendment in 1978."
+        },
+        {
+          "text": "A constitutional right under Article 300A",
+          "why": "Correct. The 44th Amendment moved it out of Part III; it is now a constitutional (legal) right under Article 300A."
+        },
+        {
+          "text": "Only a statutory right under ordinary law",
+          "why": "It is protected by the Constitution itself, in Article 300A."
+        },
+        {
+          "text": "A Directive Principle",
+          "why": "It is not in Part IV."
+        }
       ],
       "answer": 1,
       "card": "Right to property: no longer a Fundamental Right since the 44th Amendment (1978); now a constitutional right under Art 300A.",
-      "source": "Constitution of India, Article 300A; 44th Amendment"
+      "source": "Constitution of India, Article 300A; 44th Amendment",
+      "mapTopic": "prop"
     },
     {
-      "id": "pol-014", "section": "am", "topic": "Basic structure doctrine", "pattern": "single", "difficulty": 1,
+      "id": "pol-014",
+      "section": "am",
+      "topic": "Basic structure doctrine",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "In which case did the Supreme Court propound the basic structure doctrine?",
       "options": [
-        { "text": "Golaknath case (1967)", "why": "Golaknath held that Parliament could not amend Fundamental Rights. It did not set out the basic structure doctrine." },
-        { "text": "Kesavananda Bharati case (1973)", "why": "Correct. A 13-judge bench held that Parliament can amend any part of the Constitution but not its basic structure." },
-        { "text": "Minerva Mills case (1980)", "why": "Minerva Mills applied the doctrine, for example to strike down parts of the 42nd Amendment." },
-        { "text": "Maneka Gandhi case (1978)", "why": "Maneka Gandhi expanded Article 21 ('procedure established by law' must be fair, just and reasonable)." }
+        {
+          "text": "Golaknath case (1967)",
+          "why": "Golaknath held that Parliament could not amend Fundamental Rights. It did not set out the basic structure doctrine."
+        },
+        {
+          "text": "Kesavananda Bharati case (1973)",
+          "why": "Correct. A 13-judge bench held that Parliament can amend any part of the Constitution but not its basic structure."
+        },
+        {
+          "text": "Minerva Mills case (1980)",
+          "why": "Minerva Mills applied the doctrine, for example to strike down parts of the 42nd Amendment."
+        },
+        {
+          "text": "Maneka Gandhi case (1978)",
+          "why": "Maneka Gandhi expanded Article 21 ('procedure established by law' must be fair, just and reasonable)."
+        }
       ],
       "answer": 1,
       "card": "Basic structure: Kesavananda Bharati (1973), 13 judges. Golaknath (1967) = no amending FRs; Minerva Mills (1980) applied the doctrine.",
-      "source": "Kesavananda Bharati v State of Kerala (1973)"
+      "source": "Kesavananda Bharati v State of Kerala (1973)",
+      "mapTopic": "bs"
     },
     {
-      "id": "pol-015", "section": "am", "topic": "Amendment procedure", "pattern": "statements", "difficulty": 2,
+      "id": "pol-015",
+      "section": "am",
+      "topic": "Amendment procedure",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about amending the Constitution under Article 368:\n1. A Constitution Amendment Bill can be introduced only in the Lok Sabha.\n2. The President must give assent to a Constitution Amendment Bill passed in the required manner.\n3. There is no provision for a joint sitting if the two Houses disagree on such a Bill.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Statement 1 is wrong: it can be introduced in either House." },
-        { "text": "2 and 3 only", "why": "Correct. Either House can introduce it; the President cannot withhold assent (since the 24th Amendment); and there is no joint sitting for amendment bills." },
-        { "text": "1 and 3 only", "why": "Statement 1 is wrong, and statement 2 is correct." },
-        { "text": "1, 2 and 3", "why": "Statement 1 is wrong: it can be introduced in either House." }
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 1 is wrong: it can be introduced in either House."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Correct. Either House can introduce it; the President cannot withhold assent (since the 24th Amendment); and there is no joint sitting for amendment bills."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 1 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 1 is wrong: it can be introduced in either House."
+        }
       ],
       "answer": 1,
       "card": "Art 368 amendment bill: either House; President must assent (24th Amendment); no joint sitting.",
-      "source": "Constitution of India, Article 368"
+      "source": "Constitution of India, Article 368",
+      "mapTopic": "amp"
     },
     {
-      "id": "pol-016", "section": "am", "topic": "44th Amendment", "pattern": "single", "difficulty": 2,
+      "id": "pol-016",
+      "section": "am",
+      "topic": "44th Amendment",
+      "pattern": "single",
+      "difficulty": 2,
       "stem": "Which Amendment replaced 'internal disturbance' with 'armed rebellion' as a ground for proclaiming a national emergency?",
       "options": [
-        { "text": "42nd Amendment", "why": "The 42nd Amendment (1976) was passed during the Emergency and increased central powers." },
-        { "text": "44th Amendment", "why": "Correct. Passed in 1978 after the Emergency, it added safeguards against misuse of Article 352." },
-        { "text": "52nd Amendment", "why": "The 52nd Amendment (1985) added the anti-defection law." },
-        { "text": "61st Amendment", "why": "The 61st Amendment (1989) lowered the voting age from 21 to 18." }
+        {
+          "text": "42nd Amendment",
+          "why": "The 42nd Amendment (1976) was passed during the Emergency and increased central powers."
+        },
+        {
+          "text": "44th Amendment",
+          "why": "Correct. Passed in 1978 after the Emergency, it added safeguards against misuse of Article 352."
+        },
+        {
+          "text": "52nd Amendment",
+          "why": "The 52nd Amendment (1985) added the anti-defection law."
+        },
+        {
+          "text": "61st Amendment",
+          "why": "The 61st Amendment (1989) lowered the voting age from 21 to 18."
+        }
       ],
       "answer": 1,
       "card": "44th Amendment (1978): 'internal disturbance' → 'armed rebellion' for Art 352; removed property from Part III.",
-      "source": "Constitution of India, Article 352; 44th Amendment"
+      "source": "Constitution of India, Article 352; 44th Amendment",
+      "mapTopic": "a44"
     },
     {
-      "id": "pol-017", "section": "fe", "topic": "GST Council", "pattern": "single", "difficulty": 1,
+      "id": "pol-017",
+      "section": "fe",
+      "topic": "GST Council",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "The GST Council is constituted under which Article?",
       "options": [
-        { "text": "Article 246A", "why": "Article 246A gives Parliament and State legislatures the power to make GST laws." },
-        { "text": "Article 269A", "why": "Article 269A covers GST on inter-State supply (IGST)." },
-        { "text": "Article 279A", "why": "Correct. Article 279A, inserted by the 101st Amendment (2016), creates the GST Council." },
-        { "text": "Article 280", "why": "Article 280 covers the Finance Commission." }
+        {
+          "text": "Article 246A",
+          "why": "Article 246A gives Parliament and State legislatures the power to make GST laws."
+        },
+        {
+          "text": "Article 269A",
+          "why": "Article 269A covers GST on inter-State supply (IGST)."
+        },
+        {
+          "text": "Article 279A",
+          "why": "Correct. Article 279A, inserted by the 101st Amendment (2016), creates the GST Council."
+        },
+        {
+          "text": "Article 280",
+          "why": "Article 280 covers the Finance Commission."
+        }
       ],
       "answer": 2,
       "card": "GST Council: Art 279A (101st Amendment, 2016). 246A = power to make GST laws; 269A = inter-State GST.",
-      "source": "Constitution of India, Article 279A"
+      "source": "Constitution of India, Article 279A",
+      "mapTopic": "gstc"
     },
     {
-      "id": "pol-018", "section": "fe", "topic": "Finance Commission", "pattern": "statements", "difficulty": 2,
+      "id": "pol-018",
+      "section": "fe",
+      "topic": "Finance Commission",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about the Finance Commission:\n1. It is constituted by the President every five years or earlier.\n2. Its recommendations are binding on the Union government.\n3. It is provided for under Article 280.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Statement 2 is wrong: its recommendations are advisory." },
-        { "text": "2 and 3 only", "why": "Statement 2 is wrong: its recommendations are advisory." },
-        { "text": "1 and 3 only", "why": "Correct. The Finance Commission's recommendations are advisory, not binding." },
-        { "text": "1, 2 and 3", "why": "Statement 2 is wrong: its recommendations are advisory." }
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: its recommendations are advisory."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong: its recommendations are advisory."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. The Finance Commission's recommendations are advisory, not binding."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: its recommendations are advisory."
+        }
       ],
       "answer": 2,
       "card": "Finance Commission (Art 280): every 5 years or earlier, set up by the President; recommendations are ADVISORY.",
-      "source": "Constitution of India, Article 280"
+      "source": "Constitution of India, Article 280",
+      "mapTopic": "fc"
     },
     {
-      "id": "pol-019", "section": "fe", "topic": "Legislative relations", "pattern": "how_many", "difficulty": 2,
+      "id": "pol-019",
+      "section": "fe",
+      "topic": "Legislative relations",
+      "pattern": "how_many",
+      "difficulty": 2,
       "stem": "Consider the following subjects:\n1. Education\n2. Forests\n3. Police\n4. Marriage and divorce\nHow many of the above are in the Concurrent List?",
       "options": [
-        { "text": "Only one", "why": "Three of the four are in the Concurrent List." },
-        { "text": "Only two", "why": "Three of the four are in the Concurrent List." },
-        { "text": "Only three", "why": "Correct. Police is in the State List. Education and forests moved to the Concurrent List through the 42nd Amendment; marriage and divorce were always there." },
-        { "text": "All four", "why": "Police is a State List subject." }
+        {
+          "text": "Only one",
+          "why": "Three of the four are in the Concurrent List."
+        },
+        {
+          "text": "Only two",
+          "why": "Three of the four are in the Concurrent List."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Police is in the State List. Education and forests moved to the Concurrent List through the 42nd Amendment; marriage and divorce were always there."
+        },
+        {
+          "text": "All four",
+          "why": "Police is a State List subject."
+        }
       ],
       "answer": 2,
       "card": "Concurrent List: education and forests (moved by 42nd Amendment), marriage and divorce. Police and public order: State List.",
-      "source": "Constitution of India, Seventh Schedule"
+      "source": "Constitution of India, Seventh Schedule",
+      "mapTopic": "leg"
     },
     {
-      "id": "pol-020", "section": "fe", "topic": "Emergency provisions", "pattern": "single", "difficulty": 1,
+      "id": "pol-020",
+      "section": "fe",
+      "topic": "Emergency provisions",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "President's rule in a State is imposed under which Article?",
       "options": [
-        { "text": "Article 352", "why": "Article 352 covers a national emergency." },
-        { "text": "Article 356", "why": "Correct. Article 356 applies when constitutional machinery in a State fails." },
-        { "text": "Article 360", "why": "Article 360 covers a financial emergency, never used so far." },
-        { "text": "Article 365", "why": "Article 365 lets the President treat a State's failure to follow Union directions as a breakdown, but the rule itself is imposed under Article 356." }
+        {
+          "text": "Article 352",
+          "why": "Article 352 covers a national emergency."
+        },
+        {
+          "text": "Article 356",
+          "why": "Correct. Article 356 applies when constitutional machinery in a State fails."
+        },
+        {
+          "text": "Article 360",
+          "why": "Article 360 covers a financial emergency, never used so far."
+        },
+        {
+          "text": "Article 365",
+          "why": "Article 365 lets the President treat a State's failure to follow Union directions as a breakdown, but the rule itself is imposed under Article 356."
+        }
       ],
       "answer": 1,
       "card": "Emergencies: 352 national; 356 President's rule in a State; 360 financial (never used). 365 links non-compliance with Union directions to 356.",
-      "source": "Constitution of India, Part XVIII"
+      "source": "Constitution of India, Part XVIII",
+      "mapTopic": "emg"
     },
     {
-      "id": "pol-021", "section": "ue", "topic": "Ordinance power", "pattern": "statements", "difficulty": 2,
+      "id": "pol-021",
+      "section": "ue",
+      "topic": "Ordinance power",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about the President's ordinance power:\n1. The President can promulgate an ordinance when either House of Parliament is not in session.\n2. An ordinance ceases to operate six weeks after Parliament reassembles, unless approved earlier.\n3. An ordinance can be used to amend the Constitution.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Correct. An ordinance cannot amend the Constitution." },
-        { "text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct." },
-        { "text": "1 and 3 only", "why": "Statement 3 is wrong: an ordinance cannot amend the Constitution." },
-        { "text": "1, 2 and 3", "why": "Statement 3 is wrong: an ordinance cannot amend the Constitution." }
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. An ordinance cannot amend the Constitution."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong: an ordinance cannot amend the Constitution."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: an ordinance cannot amend the Constitution."
+        }
       ],
       "answer": 0,
       "card": "Art 123 ordinance: when either House is not in session; lapses 6 weeks after Parliament reassembles; cannot amend the Constitution.",
-      "source": "Constitution of India, Article 123"
+      "source": "Constitution of India, Article 123",
+      "mapTopic": "ord"
     },
     {
-      "id": "pol-022", "section": "ue", "topic": "Vice-President", "pattern": "single", "difficulty": 2,
+      "id": "pol-022",
+      "section": "ue",
+      "topic": "Vice-President",
+      "pattern": "single",
+      "difficulty": 2,
       "stem": "The Vice-President of India is elected by an electoral college consisting of:",
       "options": [
-        { "text": "All members of both Houses of Parliament", "why": "Correct. Both elected and nominated members of the Lok Sabha and Rajya Sabha vote. State legislators do not." },
-        { "text": "Elected members of Parliament and of State Legislative Assemblies", "why": "That describes the President's electoral college, not the Vice-President's." },
-        { "text": "Elected members of Parliament only", "why": "Nominated members of Parliament also vote in the Vice-President's election." },
-        { "text": "Members of the Lok Sabha only", "why": "Members of both Houses vote." }
+        {
+          "text": "All members of both Houses of Parliament",
+          "why": "Correct. Both elected and nominated members of the Lok Sabha and Rajya Sabha vote. State legislators do not."
+        },
+        {
+          "text": "Elected members of Parliament and of State Legislative Assemblies",
+          "why": "That describes the President's electoral college, not the Vice-President's."
+        },
+        {
+          "text": "Elected members of Parliament only",
+          "why": "Nominated members of Parliament also vote in the Vice-President's election."
+        },
+        {
+          "text": "Members of the Lok Sabha only",
+          "why": "Members of both Houses vote."
+        }
       ],
       "answer": 0,
       "card": "Vice-President: ALL MPs of both Houses, including nominated. President: ELECTED MPs + ELECTED MLAs (nominated members excluded).",
-      "source": "Constitution of India, Articles 54 and 66"
+      "source": "Constitution of India, Articles 54 and 66",
+      "mapTopic": "vp"
     },
     {
-      "id": "pol-023", "section": "ue", "topic": "Attorney General", "pattern": "single", "difficulty": 1,
+      "id": "pol-023",
+      "section": "ue",
+      "topic": "Attorney General",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "Who is the highest law officer of the Union government?",
       "options": [
-        { "text": "Solicitor General of India", "why": "The Solicitor General assists the Attorney General and is not a constitutional office." },
-        { "text": "Attorney General of India", "why": "Correct. The Attorney General is appointed by the President under Article 76." },
-        { "text": "Comptroller and Auditor General", "why": "The CAG audits government accounts; it is not a law officer." },
-        { "text": "Union Law Minister", "why": "The Law Minister is a member of the government, not its law officer." }
+        {
+          "text": "Solicitor General of India",
+          "why": "The Solicitor General assists the Attorney General and is not a constitutional office."
+        },
+        {
+          "text": "Attorney General of India",
+          "why": "Correct. The Attorney General is appointed by the President under Article 76."
+        },
+        {
+          "text": "Comptroller and Auditor General",
+          "why": "The CAG audits government accounts; it is not a law officer."
+        },
+        {
+          "text": "Union Law Minister",
+          "why": "The Law Minister is a member of the government, not its law officer."
+        }
       ],
       "answer": 1,
       "card": "Attorney General (Art 76): highest law officer of the Union; can speak in Parliament but cannot vote.",
-      "source": "Constitution of India, Article 76"
+      "source": "Constitution of India, Article 76",
+      "mapTopic": "ag"
     },
     {
-      "id": "pol-024", "section": "pa", "topic": "Legislative procedure", "pattern": "statements", "difficulty": 2,
+      "id": "pol-024",
+      "section": "pa",
+      "topic": "Legislative procedure",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about Money Bills:\n1. A Money Bill can be introduced only in the Lok Sabha.\n2. The Rajya Sabha can hold a Money Bill for at most 14 days.\n3. Under the Constitution, the Speaker's decision on whether a Bill is a Money Bill is final.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Statement 3 is also correct under Article 110(3)." },
-        { "text": "2 and 3 only", "why": "Statement 1 is also correct." },
-        { "text": "1 and 3 only", "why": "Statement 2 is also correct: 14 days is the limit." },
-        { "text": "1, 2 and 3", "why": "Correct. All three statements reflect Articles 109 and 110." }
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 3 is also correct under Article 110(3)."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 1 is also correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 2 is also correct: 14 days is the limit."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Correct. All three statements reflect Articles 109 and 110."
+        }
       ],
       "answer": 3,
       "card": "Money Bill: only in Lok Sabha; Rajya Sabha can hold it for 14 days, only recommend; Speaker's certificate is final (Art 110(3)); no joint sitting.",
-      "source": "Constitution of India, Articles 109–110"
+      "source": "Constitution of India, Articles 109–110",
+      "mapTopic": "lp"
     },
     {
-      "id": "pol-025", "section": "pa", "topic": "Legislative procedure", "pattern": "single", "difficulty": 1,
+      "id": "pol-025",
+      "section": "pa",
+      "topic": "Legislative procedure",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "A joint sitting of both Houses of Parliament is provided for under which Article?",
       "options": [
-        { "text": "Article 107", "why": "Article 107 covers the introduction and passing of Bills in general." },
-        { "text": "Article 108", "why": "Correct. A joint sitting resolves deadlocks on ordinary Bills. It is not available for Money Bills or Constitution Amendment Bills." },
-        { "text": "Article 110", "why": "Article 110 defines a Money Bill." },
-        { "text": "Article 112", "why": "Article 112 covers the annual financial statement (the Budget)." }
+        {
+          "text": "Article 107",
+          "why": "Article 107 covers the introduction and passing of Bills in general."
+        },
+        {
+          "text": "Article 108",
+          "why": "Correct. A joint sitting resolves deadlocks on ordinary Bills. It is not available for Money Bills or Constitution Amendment Bills."
+        },
+        {
+          "text": "Article 110",
+          "why": "Article 110 defines a Money Bill."
+        },
+        {
+          "text": "Article 112",
+          "why": "Article 112 covers the annual financial statement (the Budget)."
+        }
       ],
       "answer": 1,
       "card": "Joint sitting: Art 108; presided by the Speaker; not for Money Bills or Constitution Amendment Bills.",
-      "source": "Constitution of India, Article 108"
+      "source": "Constitution of India, Article 108",
+      "mapTopic": "lp"
     },
     {
-      "id": "pol-026", "section": "pa", "topic": "Anti-defection law", "pattern": "single", "difficulty": 1,
+      "id": "pol-026",
+      "section": "pa",
+      "topic": "Anti-defection law",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "The Tenth Schedule (anti-defection law) was added by which Amendment?",
       "options": [
-        { "text": "42nd Amendment", "why": "The 42nd Amendment (1976) is known as the mini-constitution." },
-        { "text": "44th Amendment", "why": "The 44th Amendment (1978) restored post-Emergency safeguards." },
-        { "text": "52nd Amendment", "why": "Correct. The 52nd Amendment (1985) added the Tenth Schedule." },
-        { "text": "61st Amendment", "why": "The 61st Amendment (1989) lowered the voting age." }
+        {
+          "text": "42nd Amendment",
+          "why": "The 42nd Amendment (1976) is known as the mini-constitution."
+        },
+        {
+          "text": "44th Amendment",
+          "why": "The 44th Amendment (1978) restored post-Emergency safeguards."
+        },
+        {
+          "text": "52nd Amendment",
+          "why": "Correct. The 52nd Amendment (1985) added the Tenth Schedule."
+        },
+        {
+          "text": "61st Amendment",
+          "why": "The 61st Amendment (1989) lowered the voting age."
+        }
       ],
       "answer": 2,
       "card": "Anti-defection: Tenth Schedule, 52nd Amendment (1985); 91st Amendment (2003) removed the split exception.",
-      "source": "Constitution of India, Tenth Schedule"
+      "source": "Constitution of India, Tenth Schedule",
+      "mapTopic": "adl"
     },
     {
-      "id": "pol-027", "section": "pa", "topic": "Composition of Parliament", "pattern": "single", "difficulty": 1,
+      "id": "pol-027",
+      "section": "pa",
+      "topic": "Composition of Parliament",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "How many members can the President nominate to the Rajya Sabha?",
       "options": [
-        { "text": "2", "why": "Two was the number of Anglo-Indian nominees to the Lok Sabha, a provision that has since ended." },
-        { "text": "10", "why": "The number is 12." },
-        { "text": "12", "why": "Correct. Under Article 80, the President nominates 12 members with special knowledge of literature, science, art and social service." },
-        { "text": "14", "why": "The number is 12." }
+        {
+          "text": "2",
+          "why": "Two was the number of Anglo-Indian nominees to the Lok Sabha, a provision that has since ended."
+        },
+        {
+          "text": "10",
+          "why": "The number is 12."
+        },
+        {
+          "text": "12",
+          "why": "Correct. Under Article 80, the President nominates 12 members with special knowledge of literature, science, art and social service."
+        },
+        {
+          "text": "14",
+          "why": "The number is 12."
+        }
       ],
       "answer": 2,
       "card": "Rajya Sabha: President nominates 12 (literature, science, art, social service), Art 80.",
-      "source": "Constitution of India, Article 80"
+      "source": "Constitution of India, Article 80",
+      "mapTopic": "parl"
     },
     {
-      "id": "pol-028", "section": "ju", "topic": "Appointment of judges", "pattern": "statements", "difficulty": 2,
+      "id": "pol-028",
+      "section": "ju",
+      "topic": "Appointment of judges",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements:\n1. The collegium system for appointing judges came from the Judges cases decided by the Supreme Court.\n2. The Supreme Court upheld the 99th Amendment, which created the National Judicial Appointments Commission.\nWhich of the statements given above is/are correct?",
       "options": [
-        { "text": "1 only", "why": "Correct. In 2015 the Supreme Court struck down the 99th Amendment and the NJAC, so the collegium system continues." },
-        { "text": "2 only", "why": "Statement 2 is wrong: the NJAC was struck down." },
-        { "text": "Both 1 and 2", "why": "Statement 2 is wrong: the NJAC was struck down." },
-        { "text": "Neither 1 nor 2", "why": "Statement 1 is correct." }
+        {
+          "text": "1 only",
+          "why": "Correct. In 2015 the Supreme Court struck down the 99th Amendment and the NJAC, so the collegium system continues."
+        },
+        {
+          "text": "2 only",
+          "why": "Statement 2 is wrong: the NJAC was struck down."
+        },
+        {
+          "text": "Both 1 and 2",
+          "why": "Statement 2 is wrong: the NJAC was struck down."
+        },
+        {
+          "text": "Neither 1 nor 2",
+          "why": "Statement 1 is correct."
+        }
       ],
       "answer": 0,
       "card": "Collegium: from the Judges cases. NJAC (99th Amendment) was STRUCK DOWN in 2015.",
-      "source": "Supreme Court Advocates-on-Record Association v Union of India (2015)"
+      "source": "Supreme Court Advocates-on-Record Association v Union of India (2015)",
+      "mapTopic": "coll"
     },
     {
-      "id": "pol-029", "section": "lg", "topic": "Panchayati Raj", "pattern": "statements", "difficulty": 2,
+      "id": "pol-029",
+      "section": "lg",
+      "topic": "Panchayati Raj",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about the 73rd Amendment:\n1. It added Part IX and the Eleventh Schedule to the Constitution.\n2. It provides that not less than one-third of seats in panchayats are reserved for women.\n3. It applies automatically to the Fifth Schedule areas.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Correct. Part IX did not apply automatically to Fifth Schedule areas; the PESA Act 1996 extended it there with changes." },
-        { "text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct." },
-        { "text": "1 and 3 only", "why": "Statement 3 is wrong, and statement 2 is correct." },
-        { "text": "1, 2 and 3", "why": "Statement 3 is wrong: the PESA Act 1996 was needed to extend it to scheduled areas." }
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. Part IX did not apply automatically to Fifth Schedule areas; the PESA Act 1996 extended it there with changes."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: the PESA Act 1996 was needed to extend it to scheduled areas."
+        }
       ],
       "answer": 0,
       "card": "73rd Amendment: Part IX + Eleventh Schedule; at least one-third seats for women; Fifth Schedule areas covered through PESA 1996.",
-      "source": "Constitution of India, Part IX; PESA Act 1996"
+      "source": "Constitution of India, Part IX; PESA Act 1996",
+      "mapTopic": "pr"
     },
     {
-      "id": "pol-030", "section": "lg", "topic": "Urban local bodies", "pattern": "single", "difficulty": 1,
+      "id": "pol-030",
+      "section": "lg",
+      "topic": "Urban local bodies",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "The 74th Amendment Act, 1992 deals with:",
       "options": [
-        { "text": "Panchayats", "why": "Panchayats are covered by the 73rd Amendment." },
-        { "text": "Municipalities", "why": "Correct. It added Part IXA and the Twelfth Schedule." },
-        { "text": "Cooperative societies", "why": "Cooperative societies were added by the 97th Amendment (2011)." },
-        { "text": "Scheduled areas", "why": "Scheduled areas are governed by the Fifth and Sixth Schedules." }
+        {
+          "text": "Panchayats",
+          "why": "Panchayats are covered by the 73rd Amendment."
+        },
+        {
+          "text": "Municipalities",
+          "why": "Correct. It added Part IXA and the Twelfth Schedule."
+        },
+        {
+          "text": "Cooperative societies",
+          "why": "Cooperative societies were added by the 97th Amendment (2011)."
+        },
+        {
+          "text": "Scheduled areas",
+          "why": "Scheduled areas are governed by the Fifth and Sixth Schedules."
+        }
       ],
       "answer": 1,
       "card": "74th Amendment: municipalities, Part IXA, Twelfth Schedule. 73rd: panchayats, Part IX, Eleventh Schedule.",
-      "source": "Constitution of India, Part IXA"
+      "source": "Constitution of India, Part IXA",
+      "mapTopic": "ulb"
     },
     {
-      "id": "pol-031", "section": "cb", "topic": "Election Commission", "pattern": "single", "difficulty": 1,
+      "id": "pol-031",
+      "section": "cb",
+      "topic": "Election Commission",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "The Election Commission of India is provided for under which Article?",
       "options": [
-        { "text": "Article 148", "why": "Article 148 covers the Comptroller and Auditor General." },
-        { "text": "Article 280", "why": "Article 280 covers the Finance Commission." },
-        { "text": "Article 315", "why": "Article 315 covers Public Service Commissions." },
-        { "text": "Article 324", "why": "Correct. Article 324 vests superintendence, direction and control of elections in the Election Commission." }
+        {
+          "text": "Article 148",
+          "why": "Article 148 covers the Comptroller and Auditor General."
+        },
+        {
+          "text": "Article 280",
+          "why": "Article 280 covers the Finance Commission."
+        },
+        {
+          "text": "Article 315",
+          "why": "Article 315 covers Public Service Commissions."
+        },
+        {
+          "text": "Article 324",
+          "why": "Correct. Article 324 vests superintendence, direction and control of elections in the Election Commission."
+        }
       ],
       "answer": 3,
       "card": "Art 324 Election Commission; 148 CAG; 280 Finance Commission; 315 Public Service Commissions.",
-      "source": "Constitution of India, Article 324"
+      "source": "Constitution of India, Article 324",
+      "mapTopic": "eci"
     },
     {
-      "id": "pol-032", "section": "cb", "topic": "Comptroller and Auditor General", "pattern": "statements", "difficulty": 2,
+      "id": "pol-032",
+      "section": "cb",
+      "topic": "Comptroller and Auditor General",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements about the Comptroller and Auditor General (CAG):\n1. The CAG is appointed by the President.\n2. The CAG's reports on Union accounts are submitted to the President, who has them laid before Parliament.\n3. The CAG holds office at the pleasure of the President.\nWhich of the statements given above are correct?",
       "options": [
-        { "text": "1 and 2 only", "why": "Correct. The CAG can be removed only in the manner of a Supreme Court judge, not at the President's pleasure." },
-        { "text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct." },
-        { "text": "1 and 3 only", "why": "Statement 3 is wrong, and statement 2 is correct." },
-        { "text": "1, 2 and 3", "why": "Statement 3 is wrong: removal is like a Supreme Court judge." }
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. The CAG can be removed only in the manner of a Supreme Court judge, not at the President's pleasure."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: removal is like a Supreme Court judge."
+        }
       ],
       "answer": 0,
       "card": "CAG (Art 148–151): appointed by the President; removed only like an SC judge; Union reports go to the President, then Parliament.",
-      "source": "Constitution of India, Articles 148–151"
+      "source": "Constitution of India, Articles 148–151",
+      "mapTopic": "cag"
     },
     {
-      "id": "pol-033", "section": "nb", "topic": "NITI Aayog", "pattern": "single", "difficulty": 1,
+      "id": "pol-033",
+      "section": "nb",
+      "topic": "NITI Aayog",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "NITI Aayog was set up through:",
       "options": [
-        { "text": "A Constitutional Amendment", "why": "NITI Aayog is not a constitutional body." },
-        { "text": "An Act of Parliament", "why": "NITI Aayog is not a statutory body." },
-        { "text": "A resolution of the Union Cabinet", "why": "Correct. It was created by an executive resolution in January 2015, replacing the Planning Commission." },
-        { "text": "A Presidential ordinance", "why": "No ordinance was used." }
+        {
+          "text": "A Constitutional Amendment",
+          "why": "NITI Aayog is not a constitutional body."
+        },
+        {
+          "text": "An Act of Parliament",
+          "why": "NITI Aayog is not a statutory body."
+        },
+        {
+          "text": "A resolution of the Union Cabinet",
+          "why": "Correct. It was created by an executive resolution in January 2015, replacing the Planning Commission."
+        },
+        {
+          "text": "A Presidential ordinance",
+          "why": "No ordinance was used."
+        }
       ],
       "answer": 2,
       "card": "NITI Aayog: executive (Cabinet) resolution, January 2015; neither constitutional nor statutory.",
-      "source": "Government of India resolution, 1 January 2015"
+      "source": "Government of India resolution, 1 January 2015",
+      "mapTopic": "niti"
     },
     {
-      "id": "pol-034", "section": "nb", "topic": "Lokpal and Lokayuktas", "pattern": "statements", "difficulty": 2,
+      "id": "pol-034",
+      "section": "nb",
+      "topic": "Lokpal and Lokayuktas",
+      "pattern": "statements",
+      "difficulty": 2,
       "stem": "Consider the following statements:\n1. The Lokpal was established under the Lokpal and Lokayuktas Act, 2013.\n2. The Prime Minister is completely outside the jurisdiction of the Lokpal.\nWhich of the statements given above is/are correct?",
       "options": [
-        { "text": "1 only", "why": "Correct. The Prime Minister is covered, with exceptions (such as international relations and national security) and special safeguards for inquiry." },
-        { "text": "2 only", "why": "Statement 2 is wrong: the Prime Minister is covered, with exceptions." },
-        { "text": "Both 1 and 2", "why": "Statement 2 is wrong." },
-        { "text": "Neither 1 nor 2", "why": "Statement 1 is correct." }
+        {
+          "text": "1 only",
+          "why": "Correct. The Prime Minister is covered, with exceptions (such as international relations and national security) and special safeguards for inquiry."
+        },
+        {
+          "text": "2 only",
+          "why": "Statement 2 is wrong: the Prime Minister is covered, with exceptions."
+        },
+        {
+          "text": "Both 1 and 2",
+          "why": "Statement 2 is wrong."
+        },
+        {
+          "text": "Neither 1 nor 2",
+          "why": "Statement 1 is correct."
+        }
       ],
       "answer": 0,
       "card": "Lokpal (Act of 2013): PM IS covered, except matters like international relations, security, public order, atomic energy and space; inquiry needs special approval.",
-      "source": "Lokpal and Lokayuktas Act, 2013"
+      "source": "Lokpal and Lokayuktas Act, 2013",
+      "mapTopic": "lok"
     },
     {
-      "id": "pol-035", "section": "nb", "topic": "National Human Rights Commission", "pattern": "single", "difficulty": 1,
+      "id": "pol-035",
+      "section": "nb",
+      "topic": "National Human Rights Commission",
+      "pattern": "single",
+      "difficulty": 1,
       "stem": "The National Human Rights Commission is a:",
       "options": [
-        { "text": "Constitutional body", "why": "It is not mentioned in the Constitution." },
-        { "text": "Statutory body under the Protection of Human Rights Act, 1993", "why": "Correct. It was set up under this Act in 1993." },
-        { "text": "Executive body set up by a Cabinet resolution", "why": "It was created by an Act of Parliament." },
-        { "text": "Body set up by a Supreme Court order", "why": "It was created by an Act of Parliament." }
+        {
+          "text": "Constitutional body",
+          "why": "It is not mentioned in the Constitution."
+        },
+        {
+          "text": "Statutory body under the Protection of Human Rights Act, 1993",
+          "why": "Correct. It was set up under this Act in 1993."
+        },
+        {
+          "text": "Executive body set up by a Cabinet resolution",
+          "why": "It was created by an Act of Parliament."
+        },
+        {
+          "text": "Body set up by a Supreme Court order",
+          "why": "It was created by an Act of Parliament."
+        }
       ],
       "answer": 1,
       "card": "NHRC: statutory body under the Protection of Human Rights Act 1993.",
-      "source": "Protection of Human Rights Act, 1993"
+      "source": "Protection of Human Rights Act, 1993",
+      "mapTopic": "nhrc"
     }
   ]
 }

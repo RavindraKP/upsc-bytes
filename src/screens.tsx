@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
-import bankJson from './data/polity.json';
-import type { Answer, AppState, Band, Bank, Confidence, Mode, Profile, Question, Reason } from './lib/types';
+import type { Answer, AppState, Band, Confidence, Mode, Profile, Question, Reason } from './lib/types';
+import { bank, syllabusMap } from './lib/bank';
 import {
   activeCards,
   confidenceStats,
@@ -15,12 +15,13 @@ import {
   questionIndex,
   readiness,
   sectionStats,
-  setReason
+  setReason,
+  topicPracticeSet
 } from './lib/model';
 import { track } from './lib/analytics';
 import { QuestionView } from './components/QuestionView';
 
-export const bank = bankJson as Bank;
+export { bank };
 const QIDX = questionIndex(bank);
 const SECTION = Object.fromEntries(bank.sections.map((s) => [s.id, s.name]));
 const PATTERN = Object.fromEntries(bank.patterns.map((p) => [p.id, p.name]));
@@ -197,8 +198,9 @@ function DiagnosticSummary({ answers, onDone }: { answers: Answer[]; onDone: () 
 
 /* ---------------- Daily session ---------------- */
 
-export function Session({ state, update, onDone }: { state: AppState; update: Update; onDone: () => void }) {
+export function Session({ state, update, onDone, focus }: { state: AppState; update: Update; onDone: () => void; focus?: { topicId: string; label: string } }) {
   const items = useMemo<Item[]>(() => {
+    if (focus) return topicPracticeSet(syllabusMap, bank, focus.topicId, 10).map((q) => ({ q, mode: 'practice' as Mode }));
     const now = Date.now();
     const due = dueCards(bank, state.cards, now).slice(0, 10).map((c) => ({ q: QIDX[c.qid], mode: 'review' as Mode }));
     const exclude = new Set(due.map((d) => d.q.id));
@@ -237,6 +239,7 @@ export function Session({ state, update, onDone }: { state: AppState; update: Up
   const item = items[i];
   return (
     <section className="screen">
+      {focus && <p className="hint">Practising: {focus.label} and linked topics</p>}
       <div className="progressbar" aria-label={`Item ${i + 1} of ${items.length}`}>
         <i style={{ width: `${(i / items.length) * 100}%` }} />
       </div>
@@ -251,7 +254,7 @@ export function Session({ state, update, onDone }: { state: AppState; update: Up
         onNext={() => {
           if (i + 1 < items.length) setI(i + 1);
           else {
-            update((s) => track(s, 'session_completed', { items: items.length, reviews: items.filter((x) => x.mode === 'review').length }));
+            update((s) => track(s, 'session_completed', { items: items.length, reviews: items.filter((x) => x.mode === 'review').length, focus_topic: focus?.topicId ?? null }));
             setDone(true);
           }
         }}
@@ -263,7 +266,7 @@ export function Session({ state, update, onDone }: { state: AppState; update: Up
 
 /* ---------------- Home ---------------- */
 
-export function Home({ state, onStart, go }: { state: AppState; onStart: () => void; go: (t: 'weak' | 'progress') => void }) {
+export function Home({ state, onStart, go }: { state: AppState; onStart: () => void; go: (t: 'map' | 'weak' | 'progress') => void }) {
   const now = Date.now();
   const r = readiness(bank, state.answers);
   const due = dueCards(bank, state.cards, now).length;
@@ -294,6 +297,7 @@ export function Home({ state, onStart, go }: { state: AppState; onStart: () => v
         <button className="tile link" onClick={() => go('weak')}><span>Weak spots</span><b>{active}</b></button>
         <button className="tile link" onClick={() => go('progress')}><span>Questions answered</span><b>{state.answers.filter((a) => a.chosen !== null).length}</b></button>
       </div>
+      <button className="ghost wide" onClick={() => go('map')}>Open my Polity syllabus map</button>
       <p className="note">Polity is the first subject. Economy, Environment and Modern History are coming next.</p>
     </section>
   );

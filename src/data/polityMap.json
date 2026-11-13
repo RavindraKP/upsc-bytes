@@ -1,0 +1,738 @@
+{
+ "sections": [
+  {
+   "id": "cf",
+   "name": "Constitutional framework"
+  },
+  {
+   "id": "rd",
+   "name": "Rights and duties"
+  },
+  {
+   "id": "am",
+   "name": "Amendment and basic structure"
+  },
+  {
+   "id": "fe",
+   "name": "Federalism and centre–state relations"
+  },
+  {
+   "id": "ue",
+   "name": "Union executive"
+  },
+  {
+   "id": "pa",
+   "name": "Parliament"
+  },
+  {
+   "id": "ju",
+   "name": "Judiciary"
+  },
+  {
+   "id": "sg",
+   "name": "State government"
+  },
+  {
+   "id": "lg",
+   "name": "Local government"
+  },
+  {
+   "id": "cb",
+   "name": "Constitutional bodies"
+  },
+  {
+   "id": "nb",
+   "name": "Statutory and other bodies"
+  },
+  {
+   "id": "el",
+   "name": "Elections"
+  },
+  {
+   "id": "gv",
+   "name": "Governance"
+  }
+ ],
+ "topics": [
+  {
+   "id": "hist",
+   "section": "cf",
+   "name": "Historical background",
+   "ref": "Regulating Act 1773 to Indian Independence Act 1947",
+   "desc": "Acts that shaped British India's administration and fed into the Constitution, especially the Government of India Act 1935."
+  },
+  {
+   "id": "ca",
+   "section": "cf",
+   "name": "Making of the Constitution",
+   "ref": "Constituent Assembly, 1946–1949",
+   "desc": "Composition, committees and working of the Constituent Assembly. Adopted on 26 November 1949; in force from 26 January 1950."
+  },
+  {
+   "id": "feat",
+   "section": "cf",
+   "name": "Salient features",
+   "ref": "Parts and Schedules",
+   "desc": "A long written constitution, parliamentary government, federal structure with a unitary bias, and an independent judiciary."
+  },
+  {
+   "id": "pre",
+   "section": "cf",
+   "name": "Preamble",
+   "ref": "Preamble; 42nd Amendment",
+   "desc": "Sovereign, socialist, secular, democratic republic. 'Socialist', 'secular' and 'integrity' were added in 1976."
+  },
+  {
+   "id": "terr",
+   "section": "cf",
+   "name": "Union and its territory",
+   "ref": "Articles 1–4",
+   "desc": "India as a Union of States, and Parliament's power to form new states and alter boundaries."
+  },
+  {
+   "id": "cit",
+   "section": "cf",
+   "name": "Citizenship",
+   "ref": "Articles 5–11; Citizenship Act 1955",
+   "desc": "Citizenship at the commencement of the Constitution, and its acquisition and loss under law."
+  },
+  {
+   "id": "fr",
+   "section": "rd",
+   "name": "Fundamental Rights",
+   "ref": "Part III, Articles 12–35",
+   "desc": "Justiciable rights against the State, subject to reasonable restrictions."
+  },
+  {
+   "id": "eq",
+   "section": "rd",
+   "name": "Right to equality",
+   "ref": "Articles 14–18",
+   "desc": "Equality before law, non-discrimination, equal opportunity in public employment, and abolition of untouchability and titles."
+  },
+  {
+   "id": "res",
+   "section": "rd",
+   "name": "Reservation",
+   "ref": "Articles 15(4), 16(4); 103rd Amendment",
+   "desc": "Special provisions for backward classes, SCs and STs. A 10% quota for economically weaker sections was added in 2019."
+  },
+  {
+   "id": "fre",
+   "section": "rd",
+   "name": "Right to freedom",
+   "ref": "Articles 19–22",
+   "desc": "The six freedoms of Article 19, protection in respect of conviction, life and liberty, and safeguards on arrest."
+  },
+  {
+   "id": "a21",
+   "section": "rd",
+   "name": "Article 21: life and liberty",
+   "ref": "Article 21",
+   "desc": "No person shall be deprived of life or personal liberty except by procedure established by law. Courts have read many rights into it."
+  },
+  {
+   "id": "priv",
+   "section": "rd",
+   "name": "Right to privacy",
+   "ref": "K.S. Puttaswamy v Union of India, 2017",
+   "desc": "A nine-judge bench held privacy to be a fundamental right under Article 21."
+  },
+  {
+   "id": "cer",
+   "section": "rd",
+   "name": "Cultural and educational rights",
+   "ref": "Articles 29–30",
+   "desc": "Protection of the language, script and culture of minorities, and their right to run educational institutions."
+  },
+  {
+   "id": "writ",
+   "section": "rd",
+   "name": "Constitutional remedies and writs",
+   "ref": "Articles 32 and 226",
+   "desc": "Habeas corpus, mandamus, prohibition, certiorari and quo warranto."
+  },
+  {
+   "id": "dpsp",
+   "section": "rd",
+   "name": "Directive Principles",
+   "ref": "Part IV, Articles 36–51",
+   "desc": "Non-justiciable principles for governance, often grouped as socialist, Gandhian and liberal-intellectual."
+  },
+  {
+   "id": "fd",
+   "section": "rd",
+   "name": "Fundamental Duties",
+   "ref": "Article 51A",
+   "desc": "Added in 1976 on the Swaran Singh Committee's advice; the eleventh duty was added in 2002."
+  },
+  {
+   "id": "prop",
+   "section": "rd",
+   "name": "Right to property",
+   "ref": "Article 300A; 44th Amendment",
+   "desc": "Removed from Fundamental Rights in 1978. It is now a constitutional right."
+  },
+  {
+   "id": "amp",
+   "section": "am",
+   "name": "Amendment procedure",
+   "ref": "Article 368",
+   "desc": "Amendment by simple majority, special majority, or special majority with ratification by half the states."
+  },
+  {
+   "id": "bs",
+   "section": "am",
+   "name": "Basic structure doctrine",
+   "ref": "Kesavananda Bharati, 1973",
+   "desc": "Parliament can amend the Constitution but cannot destroy its basic structure."
+  },
+  {
+   "id": "a42",
+   "section": "am",
+   "name": "42nd Amendment, 1976",
+   "ref": "The 'mini-constitution'",
+   "desc": "Changed the Preamble, added Fundamental Duties, and curbed judicial review during the Emergency."
+  },
+  {
+   "id": "a44",
+   "section": "am",
+   "name": "44th Amendment, 1978",
+   "ref": "Post-Emergency safeguards",
+   "desc": "Replaced 'internal disturbance' with 'armed rebellion' and moved the right to property out of Part III."
+  },
+  {
+   "id": "fedf",
+   "section": "fe",
+   "name": "Federal features",
+   "ref": "Seventh Schedule; Article 1",
+   "desc": "Dual polity, division of powers and a written constitution, alongside strong unitary features."
+  },
+  {
+   "id": "leg",
+   "section": "fe",
+   "name": "Legislative relations",
+   "ref": "Articles 245–255; Seventh Schedule",
+   "desc": "Union, State and Concurrent Lists, and when Parliament can legislate on State subjects."
+  },
+  {
+   "id": "adm",
+   "section": "fe",
+   "name": "Administrative relations",
+   "ref": "Articles 256–263",
+   "desc": "Union directions to states, all-India services and cooperation between governments."
+  },
+  {
+   "id": "finr",
+   "section": "fe",
+   "name": "Financial relations",
+   "ref": "Articles 268–293",
+   "desc": "Distribution of taxes, grants-in-aid and borrowing powers."
+  },
+  {
+   "id": "fc",
+   "section": "fe",
+   "name": "Finance Commission",
+   "ref": "Article 280",
+   "desc": "Recommends how central taxes are shared between the Union and the states, every five years."
+  },
+  {
+   "id": "gstc",
+   "section": "fe",
+   "name": "GST Council",
+   "ref": "Article 279A; 101st Amendment",
+   "desc": "A joint Union–state forum that recommends GST rates and rules."
+  },
+  {
+   "id": "isr",
+   "section": "fe",
+   "name": "Inter-state relations",
+   "ref": "Articles 261–263",
+   "desc": "Inter-state water disputes and the Inter-State Council."
+  },
+  {
+   "id": "emg",
+   "section": "fe",
+   "name": "Emergency provisions",
+   "ref": "Articles 352, 356, 360",
+   "desc": "National emergency, President's rule in states, and financial emergency."
+  },
+  {
+   "id": "pres",
+   "section": "ue",
+   "name": "President",
+   "ref": "Articles 52–62",
+   "desc": "Election by an electoral college, powers, impeachment, and role as constitutional head."
+  },
+  {
+   "id": "vp",
+   "section": "ue",
+   "name": "Vice-President",
+   "ref": "Articles 63–71",
+   "desc": "Ex officio Chairman of the Rajya Sabha; election and removal."
+  },
+  {
+   "id": "pm",
+   "section": "ue",
+   "name": "Prime Minister and Council of Ministers",
+   "ref": "Articles 74–75",
+   "desc": "The real executive, collectively responsible to the Lok Sabha."
+  },
+  {
+   "id": "ag",
+   "section": "ue",
+   "name": "Attorney General",
+   "ref": "Article 76",
+   "desc": "The highest law officer of the Union government."
+  },
+  {
+   "id": "ord",
+   "section": "ue",
+   "name": "Ordinance power",
+   "ref": "Article 123",
+   "desc": "The President can make law when Parliament is not in session. An ordinance lapses six weeks after Parliament reassembles unless approved."
+  },
+  {
+   "id": "parl",
+   "section": "pa",
+   "name": "Composition of Parliament",
+   "ref": "Articles 79–88",
+   "desc": "The President, Lok Sabha and Rajya Sabha; qualifications and duration of the Houses."
+  },
+  {
+   "id": "lp",
+   "section": "pa",
+   "name": "Legislative procedure",
+   "ref": "Articles 107–111",
+   "desc": "Ordinary, money and financial bills, and joint sittings under Article 108."
+  },
+  {
+   "id": "bud",
+   "section": "pa",
+   "name": "Budget process",
+   "ref": "Articles 112–117",
+   "desc": "Annual financial statement, appropriation bill and finance bill."
+  },
+  {
+   "id": "comm",
+   "section": "pa",
+   "name": "Parliamentary committees",
+   "ref": "PAC, Estimates, DRSCs",
+   "desc": "Financial and departmental committees that scrutinise the executive."
+  },
+  {
+   "id": "adl",
+   "section": "pa",
+   "name": "Anti-defection law",
+   "ref": "Tenth Schedule; 52nd Amendment, 1985",
+   "desc": "Disqualification of members for defection, decided by the Speaker or Chairman."
+  },
+  {
+   "id": "privp",
+   "section": "pa",
+   "name": "Parliamentary privileges",
+   "ref": "Article 105",
+   "desc": "Freedom of speech in Parliament and immunity from court proceedings for it."
+  },
+  {
+   "id": "sc",
+   "section": "ju",
+   "name": "Supreme Court",
+   "ref": "Articles 124–147",
+   "desc": "Composition, jurisdiction and powers of the apex court."
+  },
+  {
+   "id": "hc",
+   "section": "ju",
+   "name": "High Courts",
+   "ref": "Articles 214–231",
+   "desc": "State-level courts with wide writ jurisdiction under Article 226."
+  },
+  {
+   "id": "jr",
+   "section": "ju",
+   "name": "Judicial review",
+   "ref": "Articles 13, 32, 226",
+   "desc": "Courts can strike down laws and executive actions that violate the Constitution."
+  },
+  {
+   "id": "coll",
+   "section": "ju",
+   "name": "Appointment of judges",
+   "ref": "Collegium system; NJAC struck down in 2015",
+   "desc": "The collegium system came from the Judges cases. The 99th Amendment creating the NJAC was held unconstitutional."
+  },
+  {
+   "id": "pil",
+   "section": "ju",
+   "name": "Public interest litigation",
+   "ref": "Judicial activism",
+   "desc": "Relaxed rules of standing let anyone approach the courts on behalf of the public."
+  },
+  {
+   "id": "gov",
+   "section": "sg",
+   "name": "Governor",
+   "ref": "Articles 153–162",
+   "desc": "Appointment, discretionary powers, and role in President's rule."
+  },
+  {
+   "id": "cm",
+   "section": "sg",
+   "name": "Chief Minister and state legislature",
+   "ref": "Articles 163–212",
+   "desc": "The state executive, legislative assemblies and councils."
+  },
+  {
+   "id": "pr",
+   "section": "lg",
+   "name": "Panchayati Raj",
+   "ref": "Part IX; 73rd Amendment, 1992",
+   "desc": "Three-tier rural local government, with reservations and a State Finance Commission."
+  },
+  {
+   "id": "ulb",
+   "section": "lg",
+   "name": "Urban local bodies",
+   "ref": "Part IXA; 74th Amendment, 1992",
+   "desc": "Municipalities, ward committees and metropolitan planning committees."
+  },
+  {
+   "id": "pesa",
+   "section": "lg",
+   "name": "PESA Act 1996",
+   "ref": "Fifth Schedule areas",
+   "desc": "Extends Panchayati Raj to scheduled areas and gives gram sabhas special powers."
+  },
+  {
+   "id": "eci",
+   "section": "cb",
+   "name": "Election Commission",
+   "ref": "Article 324",
+   "desc": "Superintends elections to Parliament, state legislatures, and the offices of President and Vice-President."
+  },
+  {
+   "id": "upsc",
+   "section": "cb",
+   "name": "Public Service Commissions",
+   "ref": "Articles 315–323",
+   "desc": "The UPSC and state commissions: independence and functions."
+  },
+  {
+   "id": "cag",
+   "section": "cb",
+   "name": "Comptroller and Auditor General",
+   "ref": "Articles 148–151",
+   "desc": "Audits Union and state accounts. Reports go to Parliament and state legislatures."
+  },
+  {
+   "id": "ncsc",
+   "section": "cb",
+   "name": "National Commissions for SCs and STs",
+   "ref": "Articles 338, 338A",
+   "desc": "Investigate and monitor safeguards for Scheduled Castes and Tribes."
+  },
+  {
+   "id": "niti",
+   "section": "nb",
+   "name": "NITI Aayog",
+   "ref": "Executive resolution, 2015",
+   "desc": "Policy think tank that replaced the Planning Commission."
+  },
+  {
+   "id": "nhrc",
+   "section": "nb",
+   "name": "National Human Rights Commission",
+   "ref": "Protection of Human Rights Act 1993",
+   "desc": "Inquires into violations of human rights."
+  },
+  {
+   "id": "rti",
+   "section": "nb",
+   "name": "RTI and Information Commissions",
+   "ref": "Right to Information Act 2005",
+   "desc": "Citizens' right to information from public authorities."
+  },
+  {
+   "id": "lok",
+   "section": "nb",
+   "name": "Lokpal and Lokayuktas",
+   "ref": "Lokpal and Lokayuktas Act 2013",
+   "desc": "Anti-corruption ombudsman for public servants."
+  },
+  {
+   "id": "rpa",
+   "section": "el",
+   "name": "Representation of the People Acts",
+   "ref": "RPA 1950 and 1951",
+   "desc": "Electoral rolls, conduct of elections, disqualifications and election disputes."
+  },
+  {
+   "id": "erf",
+   "section": "el",
+   "name": "Electoral reforms",
+   "ref": "Campaign finance, criminal candidates, EVMs",
+   "desc": "Reforms to election funding, the entry of candidates with criminal cases, and voting technology."
+  },
+  {
+   "id": "del",
+   "section": "el",
+   "name": "Delimitation",
+   "ref": "Articles 82, 170",
+   "desc": "Readjustment of constituencies after each census."
+  },
+  {
+   "id": "tra",
+   "section": "gv",
+   "name": "Transparency and accountability",
+   "ref": "GS Paper II",
+   "desc": "Mechanisms such as RTI, social audit and citizen charters."
+  },
+  {
+   "id": "egov",
+   "section": "gv",
+   "name": "E-governance",
+   "ref": "GS Paper II",
+   "desc": "Digital delivery of public services: applications, models and limits."
+  },
+  {
+   "id": "civ",
+   "section": "gv",
+   "name": "Role of civil services",
+   "ref": "GS Paper II",
+   "desc": "The role of civil services in a democracy, and reforms to them."
+  },
+  {
+   "id": "ngo",
+   "section": "gv",
+   "name": "Pressure groups and NGOs",
+   "ref": "GS Paper II",
+   "desc": "The role of self-help groups, NGOs, donors and associations in development."
+  },
+  {
+   "id": "wel",
+   "section": "gv",
+   "name": "Welfare of vulnerable sections",
+   "ref": "GS Paper II",
+   "desc": "Schemes, laws and bodies for vulnerable groups, and how well they work."
+  }
+ ],
+ "links": [
+  [
+   "a21",
+   "priv"
+  ],
+  [
+   "a21",
+   "fre"
+  ],
+  [
+   "a21",
+   "writ"
+  ],
+  [
+   "fr",
+   "writ"
+  ],
+  [
+   "writ",
+   "jr"
+  ],
+  [
+   "jr",
+   "bs"
+  ],
+  [
+   "bs",
+   "amp"
+  ],
+  [
+   "bs",
+   "a42"
+  ],
+  [
+   "a42",
+   "pre"
+  ],
+  [
+   "a42",
+   "fd"
+  ],
+  [
+   "a42",
+   "dpsp"
+  ],
+  [
+   "a44",
+   "emg"
+  ],
+  [
+   "a44",
+   "prop"
+  ],
+  [
+   "eq",
+   "res"
+  ],
+  [
+   "fd",
+   "dpsp"
+  ],
+  [
+   "dpsp",
+   "pr"
+  ],
+  [
+   "pr",
+   "ulb"
+  ],
+  [
+   "pr",
+   "pesa"
+  ],
+  [
+   "gstc",
+   "finr"
+  ],
+  [
+   "fc",
+   "finr"
+  ],
+  [
+   "emg",
+   "gov"
+  ],
+  [
+   "emg",
+   "pres"
+  ],
+  [
+   "ord",
+   "pres"
+  ],
+  [
+   "pm",
+   "pres"
+  ],
+  [
+   "vp",
+   "parl"
+  ],
+  [
+   "adl",
+   "erf"
+  ],
+  [
+   "eci",
+   "erf"
+  ],
+  [
+   "eci",
+   "rpa"
+  ],
+  [
+   "del",
+   "parl"
+  ],
+  [
+   "cag",
+   "comm"
+  ],
+  [
+   "rti",
+   "tra"
+  ],
+  [
+   "rti",
+   "fre"
+  ],
+  [
+   "lok",
+   "tra"
+  ],
+  [
+   "coll",
+   "sc"
+  ],
+  [
+   "coll",
+   "bs"
+  ],
+  [
+   "pil",
+   "jr"
+  ],
+  [
+   "pil",
+   "a21"
+  ],
+  [
+   "hc",
+   "writ"
+  ],
+  [
+   "nhrc",
+   "a21"
+  ],
+  [
+   "ncsc",
+   "res"
+  ],
+  [
+   "upsc",
+   "civ"
+  ],
+  [
+   "egov",
+   "tra"
+  ],
+  [
+   "wel",
+   "ncsc"
+  ],
+  [
+   "niti",
+   "fedf"
+  ],
+  [
+   "leg",
+   "fedf"
+  ],
+  [
+   "isr",
+   "fedf"
+  ],
+  [
+   "gov",
+   "cm"
+  ],
+  [
+   "terr",
+   "fedf"
+  ],
+  [
+   "ca",
+   "feat"
+  ],
+  [
+   "hist",
+   "ca"
+  ],
+  [
+   "pre",
+   "feat"
+  ],
+  [
+   "ord",
+   "lp"
+  ],
+  [
+   "lp",
+   "bud"
+  ],
+  [
+   "comm",
+   "bud"
+  ]
+ ]
+}

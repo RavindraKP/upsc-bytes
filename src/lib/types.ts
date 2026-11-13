@@ -18,6 +18,7 @@ export interface Question {
   answer: number;
   card: string;
   source: string;
+  mapTopic: string;
 }
 
 export interface Section {
@@ -79,3 +80,19 @@ export interface AppState {
 }
 
 export type Band = 'building' | 'within_reach' | 'competitive';
+
+export interface MapTopic {
+  id: string;
+  section: string;
+  name: string;
+  ref: string;
+  desc: string;
+}
+
+export interface SyllabusMap {
+  sections: { id: string; name: string }[];
+  topics: MapTopic[];
+  links: [string, string][];
+}
+
+export type TopicStatus = 'empty' | 'none' | 'weak' | 'learning' | 'strong';

@@ -168,3 +168,28 @@ h2 { font-size: 17px; margin: 10px 0 0; }
 .tabs button { flex: 1; max-width: 213px; background: transparent; border: 0; padding: 10px 4px; color: var(--muted); border-radius: 8px; }
 .tabs button.on { color: var(--accent); font-weight: 700; background: var(--accent-soft); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Syllabus map */
+.ghost.wide { width: 100%; }
+.mapsummary { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+.mapsummary span { display: inline-flex; align-items: center; gap: 6px; }
+.mapsummary b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: none; }
+.dot.hollow { border: 1.5px dashed var(--muted); background: transparent; }
+.mapbox { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.cy { width: 100%; height: 380px; }
+.fitbtn { position: absolute; top: 8px; right: 8px; padding: 4px 10px; font-size: 13px; background: var(--surface); }
+.topicpanel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.topicpanel h2 { margin: 0; font-size: 20px; }
+.topicpanel p { margin: 0; }
+.topicpanel .ref { font-size: 13px; font-weight: 600; color: var(--accent); }
+.topicpanel .status { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); }
+.topicpanel .chips .chip { display: inline-flex; align-items: center; gap: 6px; }
+.topicpanel .primary { margin-top: 6px; }
+.syllabus h3 { font-size: 14px; margin: 10px 0 6px; color: var(--muted); }
+.syllabus ul { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.syllitem { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 10px 12px; color: var(--ink); }
+.syllabus li:last-child .syllitem { border-bottom: 0; }
+.syllitem span { flex: 1; }
+.syllitem small { color: var(--muted); font-size: 12px; }
+.syllitem.on { background: var(--accent-soft); }
