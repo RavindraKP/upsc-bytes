@@ -11,6 +11,7 @@
     "import": "node scripts/import-questions.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "@types/cytoscape": "^3.21.8",
     "cytoscape": "^3.26.0",
     "react": "18.3.1",
