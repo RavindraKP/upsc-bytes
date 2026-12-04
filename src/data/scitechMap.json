@@ -461,7 +461,7 @@
       "ref": "NCERT Class X Science, 'Electricity' and 'Magnetic Effects of Electric Current'",
       "desc": "Current, resistance, power and electromagnetism in household and industrial uses.",
       "facts": [
-        "Household supply in India is AC at 220 V and 50 Hz.",
+        "Household supply in India is AC at about 230 V (NCERT gives 220 V) and 50 Hz.",
         "Fuses and circuit breakers protect circuits from overload.",
         "Electric motors turn electrical energy into mechanical energy."
       ]
