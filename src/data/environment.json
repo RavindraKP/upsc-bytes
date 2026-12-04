@@ -560,19 +560,19 @@
    "topic": "Montreux Record",
    "pattern": "statement_pair",
    "difficulty": 2,
-   "stem": "Statement-I: Chilika Lake was once placed on the Montreux Record but has since been removed from it.\nStatement-II: Chilika Lake is the largest brackish water lagoon in Asia.\nWhich one of the following is correct in respect of the above statements?",
+   "stem": "Statement-I: Chilika Lake was once placed on the Montreux Record but has since been removed from it.\nStatement-II: Chilika Lake is a brackish water lagoon separated from the Bay of Bengal by a sandy ridge.\nWhich one of the following is correct in respect of the above statements?",
    "options": [
     {
      "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
-     "why": "Statement-II does not explain Statement-I. Chilika was removed in 2002 after restoration work, including a new mouth to the sea that improved water exchange and salinity, not because of its size."
+     "why": "Statement-II does not explain Statement-I. Chilika was removed in 2002 after restoration work, including a new mouth to the sea that improved water exchange and salinity, not because of the lagoon's physical setting."
     },
     {
      "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
-     "why": "Correct. Both are true. Chilika was added to the Montreux Record in 1993 and removed in 2002 after restoration; its size has nothing to do with that."
+     "why": "Correct. Both are true. Chilika was added to the Montreux Record in 1993 and removed in 2002 after restoration; its sandy-ridge setting has nothing to do with that."
     },
     {
      "text": "Statement-I is correct, but Statement-II is incorrect",
-     "why": "Statement-II is correct: Chilika is Asia's largest brackish water lagoon."
+     "why": "Statement-II is correct: Chilika is a brackish lagoon cut off from the Bay of Bengal by a sandy ridge."
     },
     {
      "text": "Statement-I is incorrect, but Statement-II is correct",

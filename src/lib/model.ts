@@ -1,9 +1,9 @@
 import type {
-  Answer, AppState, Band, Card, Catalog, Confidence, Question, Reason, SessionGains, SessionKind, SessionLog,
+  Answer, AppState, Band, Card, Catalog, Confidence, MockDraft, Question, Reason, SessionGains, SessionKind, SessionLog,
   StudyPlan, Subject, SyllabusMap, TopicStatus
 } from './types';
 import { BAND_COMPETITIVE, BAND_WITHIN_REACH, DAY, allocate, seeded, shuffle } from './util';
-import { FAIR_MODES, checkpointDue, checkpointSet, overallReadiness } from './readiness';
+import { checkpointDue, isFairAnswer, checkpointSet, overallReadiness } from './readiness';
 
 export { BAND_COMPETITIVE, BAND_WITHIN_REACH, DAY, seeded };
 
@@ -94,23 +94,59 @@ export function confidenceStats(answers: Answer[]): Record<Confidence, Stat> {
   };
 }
 
+/* ---------- Rapid answers (L4) ---------- */
+
+/** Below this response time an answer is rapid: 3 s for short items, 5 to 10 s for long statement items by length. */
+export function rapidThresholdMs(q: Pick<Question, 'pattern' | 'stem' | 'options'>): number {
+  const chars = q.stem.length + q.options.reduce((n, o) => n + o.text.length, 0);
+  if (q.pattern === 'single' && chars < 400) return 3000;
+  return Math.round(5000 + Math.min(5000, Math.max(0, chars - 200) * 10));
+}
+
+export function isRapid(responseMs: number, q: Pick<Question, 'pattern' | 'stem' | 'options'>): boolean {
+  return responseMs < rapidThresholdMs(q);
+}
+
+/** Returns the answer with `rapid` set from its response time. Rapid answers are not fair evidence. */
+export function markRapid(answer: Answer, q: Pick<Question, 'pattern' | 'stem' | 'options'> | undefined): Answer {
+  return q && answer.chosen !== null ? { ...answer, rapid: isRapid(answer.timeMs, q) } : answer;
+}
+
 /* ---------- Weak-spot cards ---------- */
 
+/** Start (00:00 local time) of the calendar day `days` after the day of `ts`. */
+export function startOfLocalDay(ts: number, days = 0): number {
+  const d = new Date(ts);
+  d.setHours(0, 0, 0, 0);
+  d.setDate(d.getDate() + days);
+  return d.getTime();
+}
+
+/** L1: a card is due at the start of the local day, N days after the mistake. */
+export function dueAfterDays(now: number, days: number): number {
+  return startOfLocalDay(now, days);
+}
+
 export function onWrongAnswer(cards: Record<string, Card>, qid: string, now: number): Record<string, Card> {
+  const due = dueAfterDays(now, REVIEW_INTERVALS_DAYS[0]);
   const existing = cards[qid];
   const card: Card = existing
-    ? { ...existing, step: 0, due: now + DAY, misses: existing.misses + 1, graduated: false }
-    : { qid, step: 0, due: now + DAY, misses: 1, reason: null, created: now, graduated: false };
+    ? { ...existing, step: 0, due, misses: existing.misses + 1, graduated: false }
+    : { qid, step: 0, due, misses: 1, reason: null, created: now, graduated: false };
   return { ...cards, [qid]: card };
 }
 
-export function onCardRecall(cards: Record<string, Card>, qid: string, correct: boolean, now: number): Record<string, Card> {
+/**
+ * Records a recall. With `opts.early` (L8, "Revise early") the cards are returned unchanged:
+ * an early review never moves a card date.
+ */
+export function onCardRecall(cards: Record<string, Card>, qid: string, correct: boolean, now: number, opts: { early?: boolean } = {}): Record<string, Card> {
   const c = cards[qid];
-  if (!c) return cards;
-  if (!correct) return { ...cards, [qid]: { ...c, step: 0, due: now + DAY, misses: c.misses + 1 } };
+  if (!c || opts.early) return cards;
+  if (!correct) return { ...cards, [qid]: { ...c, step: 0, due: dueAfterDays(now, REVIEW_INTERVALS_DAYS[0]), misses: c.misses + 1 } };
   const next = c.step + 1;
   if (next >= REVIEW_INTERVALS_DAYS.length) return { ...cards, [qid]: { ...c, graduated: true } };
-  return { ...cards, [qid]: { ...c, step: next, due: now + REVIEW_INTERVALS_DAYS[next] * DAY } };
+  return { ...cards, [qid]: { ...c, step: next, due: dueAfterDays(now, REVIEW_INTERVALS_DAYS[next]) } };
 }
 
 export function setReason(cards: Record<string, Card>, qid: string, reason: Reason): Record<string, Card> {
@@ -151,6 +187,29 @@ export function prioritisedDueCards(catalog: Catalog, cards: Record<string, Card
     const sb = lastWrongConf[b.qid] === 'sure' ? 0 : 1;
     return sa - sb || a.due - b.due;
   });
+}
+
+/** L3: at most this many cards are offered for revision in one day. */
+export const DAILY_REVISION_CAP = 15;
+
+export interface RevisionQueue {
+  cards: Card[]; // today's cards, confident mistakes first, at most DAILY_REVISION_CAP
+  total: number; // all cards due
+  later: number; // due cards that move to tomorrow; never shown as "overdue"
+}
+
+export function revisionQueue(catalog: Catalog, cards: Record<string, Card>, answers: Answer[], now: number, subject?: string, cap = DAILY_REVISION_CAP): RevisionQueue {
+  const all = prioritisedDueCards(catalog, cards, answers, now, subject);
+  return { cards: all.slice(0, cap), total: all.length, later: Math.max(0, all.length - cap) };
+}
+
+/** L8: "Revise early". Active cards not yet due, soonest first. Run them in mode `review` with `onCardRecall(..., { early: true })`. */
+export function reviseEarlySet(catalog: Catalog, state: Pick<AppState, 'cards'>, n = DAILY_REVISION_CAP, subject?: string, now: number = Date.now()): Question[] {
+  return activeCards(catalog, state.cards, subject)
+    .filter((c) => c.due > now)
+    .sort((a, b) => a.due - b.due)
+    .slice(0, n)
+    .map((c) => catalog.byId[c.qid]);
 }
 
 export function isConfidentMistake(answers: Answer[], qid: string): boolean {
@@ -244,7 +303,7 @@ export function practiceSet(catalog: Catalog, state: AppState, kind: SessionKind
     case 'revise':
       return prioritisedDueCards(catalog, state.cards, state.answers, now, subject)
         .map((c) => catalog.byId[c.qid])
-        .slice(0, opts.n ?? 15);
+        .slice(0, opts.n ?? DAILY_REVISION_CAP);
     case 'topic': {
       const s = subjects.find((x) => x.map && x.map.topics.some((t) => t.id === topic)) ?? subjects[0];
       return s?.map && topic ? topicPracticeSet(s, topic, opts.n ?? 10, rand) : [];
@@ -254,7 +313,7 @@ export function practiceSet(catalog: Catalog, state: AppState, kind: SessionKind
     default: {
       const size = SESSION_SIZE[kind];
       const total = opts.n ?? size.total;
-      const reviews = prioritisedDueCards(catalog, state.cards, state.answers, now, subject)
+      const reviews = revisionQueue(catalog, state.cards, state.answers, now, subject).cards
         .slice(0, Math.min(size.reviews, total))
         .map((c) => catalog.byId[c.qid]);
       const taken = new Set(reviews.map((q) => q.id));
@@ -354,12 +413,13 @@ export function topicStates(subject: Subject, answers: Answer[], cards: Record<s
     const att = answers.filter((a) => ids.has(a.qid) && a.chosen !== null);
     const correct = att.filter((a) => a.correct).length;
     const active = Object.values(cards).filter((c) => !c.graduated && ids.has(c.qid)).length;
+    const distinct = new Set(att.map((a) => a.qid)).size;
     const acc = att.length ? (correct + 1) / (att.length + 2) : null;
     let status: TopicStatus;
     if (ids.size === 0) status = 'empty';
     else if (att.length === 0 && active === 0) status = 'none';
     else if (active > 0 || (acc !== null && acc < 0.5)) status = 'weak';
-    else if (acc !== null && acc >= 0.7) status = 'strong';
+    else if (acc !== null && distinct >= 3 && correct / att.length >= 0.7) status = 'strong';
     else status = 'learning';
     out[t.id] = { status, questions: ids.size, attempted: att.length, correct, accuracy: att.length ? correct / att.length : null, activeCards: active };
   }
@@ -457,6 +517,66 @@ export function studyMinutesByDay(answers: Answer[], now: number, n = 14): { day
   return out;
 }
 
+export interface DaysStudied {
+  count: number;
+  days: boolean[]; // Monday to Sunday
+  todayIndex: number; // 0 = Monday
+}
+
+/**
+ * L5: days from Monday to Sunday (device local time) with a session of at least 3 answers or card reviews.
+ * A day counts when a logged session has 3 or more items, or 3 or more answers (reviews included) were given that day.
+ * `cards` is accepted for the contract; card reviews are recorded as review-mode answers.
+ */
+export function daysStudiedThisWeek(sessions: SessionLog[], answers: Answer[], _cards: Record<string, Card>, now: number): DaysStudied {
+  const today = new Date(now);
+  const todayIndex = (today.getDay() + 6) % 7;
+  const monday = startOfLocalDay(now, -todayIndex);
+  const days = Array.from({ length: 7 }, () => false);
+  const idx = (ts: number) => {
+    if (ts < monday) return -1;
+    const i = Math.round((startOfLocalDay(ts) - monday) / DAY);
+    return i >= 0 && i < 7 ? i : -1;
+  };
+  const per: number[] = Array.from({ length: 7 }, () => 0);
+  for (const a of answers) {
+    const i = idx(a.ts);
+    if (i >= 0) per[i]++;
+  }
+  per.forEach((n, i) => { if (n >= 3) days[i] = true; });
+  for (const s of sessions) {
+    const i = idx(s.ts);
+    if (i >= 0 && s.items >= 3) days[i] = true;
+  }
+  return { count: days.filter(Boolean).length, days, todayIndex };
+}
+
+/* ---------- Mock draft persistence (L7) ---------- */
+
+export function startMockDraft(qids: string[], now: number, durationMs: number): MockDraft {
+  return { startedAt: now, endsAt: now + durationMs, qids, answers: {}, flags: [], paused: false, remainingMs: null, index: 0 };
+}
+
+export function mockTimeLeftMs(d: MockDraft, now: number): number {
+  return Math.max(0, d.paused ? d.remainingMs ?? 0 : d.endsAt - now);
+}
+
+export function pauseMockDraft(d: MockDraft, now: number): MockDraft {
+  return d.paused ? d : { ...d, paused: true, remainingMs: Math.max(0, d.endsAt - now) };
+}
+
+export function resumeMockDraft(d: MockDraft, now: number): MockDraft {
+  return d.paused ? { ...d, paused: false, endsAt: now + (d.remainingMs ?? 0), remainingMs: null } : d;
+}
+
+/** Pure state updaters: store the draft after every change; clear it on submit or discard. */
+export function saveMockDraft(state: AppState, draft: MockDraft): AppState {
+  return { ...state, mockDraft: draft };
+}
+export function clearMockDraft(state: AppState): AppState {
+  return { ...state, mockDraft: null };
+}
+
 export interface PrioritySection {
   subject: string;
   subjectName: string;
@@ -488,21 +608,26 @@ export interface NextAction {
   title: string;
   reason: string;
   minutes: number;
+  learn?: boolean; // L9: the hero opens the Learn tab
 }
 
 /** The one thing the home screen leads with, by rule in order. */
 export function nextBestAction(state: AppState, catalog: Catalog, now: number): NextAction {
-  const hasFair = state.answers.some((a) => a.chosen !== null && FAIR_MODES.has(a.mode));
+  const hasFair = state.answers.some(isFairAnswer);
   const focus = state.focusSubjects.filter((id) => catalog.live.some((s) => s.id === id));
   const pool = focus.length ? focus : catalog.live.map((s) => s.id);
-  if (!hasFair && state.startPath !== 'learn') {
+  if (!hasFair && state.startPath === 'learn') {
+    const first = catalog.live.filter((s) => pool.includes(s.id)).sort((a, b) => b.weight - a.weight)[0];
+    return { kind: 'topic', subject: first?.id, title: 'Pick a topic to learn', reason: 'Read the key facts first. Questions come when you are ready.', minutes: 10, learn: true };
+  }
+  if (!hasFair) {
     const first = catalog.live.filter((s) => pool.includes(s.id)).sort((a, b) => b.weight - a.weight)[0];
     return { kind: 'check', subject: first?.id, title: 'Take your first check', reason: 'A short check shows where you stand today.', minutes: 12 };
   }
   if (checkpointDue(state, now)) {
     return { kind: 'checkpoint', title: 'Take your checkpoint', reason: 'It has been two weeks, so fresh questions will show your real progress.', minutes: 15 };
   }
-  const due = dueCards(catalog, state.cards, now).length;
+  const due = Math.min(DAILY_REVISION_CAP, dueCards(catalog, state.cards, now).length);
   if (due >= 5) {
     return { kind: 'revise', title: 'Review your weak spots', reason: `${due} mistakes are due for review today.`, minutes: Math.min(15, Math.max(5, Math.round(due * 0.75))) };
   }

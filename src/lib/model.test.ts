@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   DAY, activeCards, bandFor, diagnosticSet, dueCards, expectedNetMarks, isConfidentMistake, mockSet, nextBestAction,
   onCardRecall, onWrongAnswer, practiceSet, prioritisedDueCards, prioritySections, reminderIcs, sectionStats, seeded,
-  smoothed, streak, subjectStats, topicStates, computeGains
+  smoothed, streak, subjectStats, topicStates, computeGains, startOfLocalDay
 } from './model';
 import { emptyState } from './store';
 import { answer, mulberry32, synthCatalog } from './testkit';
@@ -26,16 +26,16 @@ describe('marking and bands', () => {
 describe('weak-spot cards', () => {
   it('wrong creates a card due tomorrow; repeat raises misses', () => {
     let c = onWrongAnswer({}, 'a', NOW);
-    expect(c.a.due).toBe(NOW + DAY);
+    expect(c.a.due).toBe(startOfLocalDay(NOW, 1));
     c = onWrongAnswer(c, 'a', NOW);
     expect(c.a.misses).toBe(2);
   });
   it('graduates after recalls at 1, 3, 7 and 21 days; wrong recall resets', () => {
     let c = onWrongAnswer({}, 'a', NOW);
     c = onCardRecall(c, 'a', true, NOW);
-    expect(c.a.due).toBe(NOW + 3 * DAY);
+    expect(c.a.due).toBe(startOfLocalDay(NOW, 3));
     c = onCardRecall(c, 'a', true, NOW);
-    expect(c.a.due).toBe(NOW + 7 * DAY);
+    expect(c.a.due).toBe(startOfLocalDay(NOW, 7));
     c = onCardRecall(c, 'a', false, NOW);
     expect(c.a.step).toBe(0);
     for (let i = 0; i < 4; i++) c = onCardRecall(c, 'a', true, NOW);
@@ -125,7 +125,7 @@ describe('next best action', () => {
   it('follows the rules in order', () => {
     const s = emptyState();
     expect(nextBestAction(s, cat, NOW).kind).toBe('check');
-    expect(nextBestAction({ ...s, startPath: 'learn' }, cat, NOW).kind).toBe('daily');
+    expect(nextBestAction({ ...s, startPath: 'learn' }, cat, NOW).kind).toBe('topic');
     const fresh = [answer(qs[0].id, 'polity', true, NOW - DAY)];
     expect(nextBestAction({ ...s, answers: fresh }, cat, NOW).kind).toBe('daily');
     expect(nextBestAction({ ...s, answers: [answer(qs[0].id, 'polity', true, NOW - 20 * DAY)] }, cat, NOW).kind).toBe('checkpoint');

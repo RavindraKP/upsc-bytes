@@ -85,6 +85,7 @@ export interface Answer {
   mode: Mode;
   ts: number;
   timeMs: number;
+  rapid?: boolean; // answered faster than the rapid threshold; excluded from fair evidence (L4)
 }
 
 export interface Card {
@@ -159,6 +160,7 @@ export interface AppState {
   interest: string | null;
   savePromptDismissed: boolean;
   events: LearningEvent[];
+  mockDraft?: MockDraft | null; // an unfinished mock, so a refresh never loses it (L7)
   updatedAt: number;
 }
 
@@ -209,4 +211,16 @@ export interface SessionGains {
   trapsSpotted: number;
   readinessBefore: number;
   readinessAfter: number;
+}
+
+/** An unfinished mock paper (L7). Times are epoch ms; remainingMs is the time left while paused. */
+export interface MockDraft {
+  startedAt: number;
+  endsAt: number;
+  qids: string[];
+  answers: Record<string, { chosen: number | null; confidence: Confidence | null; changes: number; eliminated: number[] }>;
+  flags: string[];
+  paused: boolean;
+  remainingMs: number | null;
+  index: number;
 }

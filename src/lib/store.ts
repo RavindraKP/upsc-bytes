@@ -34,6 +34,7 @@ export function emptyState(): AppState {
     interest: null,
     savePromptDismissed: false,
     events: [],
+    mockDraft: null,
     updatedAt: 0
   };
 }

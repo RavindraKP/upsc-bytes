@@ -561,7 +561,7 @@
         { "text": "Only one", "why": "Three of the four border the Caspian Sea." },
         { "text": "Only two", "why": "Three of the four border the Caspian Sea." },
         { "text": "Only three", "why": "Correct. Uzbekistan has no Caspian coast; it is a double-landlocked country. The Caspian is bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan." },
-        { "text": "All four", "why": "Uzbekistan does not touch the Caspian. Its western part lies on the shrinking Aral Sea." }
+        { "text": "All four", "why": "Uzbekistan does not touch the Caspian. Its north-western part lies on the shrinking Aral Sea." }
       ],
       "answer": 2,
       "card": "Caspian Sea littoral states: Russia, Kazakhstan, Turkmenistan, Iran, Azerbaijan. Uzbekistan is double-landlocked and shares the Aral Sea with Kazakhstan.",

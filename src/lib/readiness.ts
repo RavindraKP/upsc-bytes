@@ -25,6 +25,11 @@ export const MAX_SE = 0.24 / (2 * Z80 * SLOPE_AT_HALF);
 export const MIN_COVERAGE = 0.15;
 export const FAIR_MODES: ReadonlySet<string> = new Set(['diagnostic', 'practice', 'checkpoint', 'mock']);
 
+/** A fair answer: answered, in a fair mode, and not rapid (L4). */
+export function isFairAnswer(a: Pick<Answer, 'chosen' | 'mode' | 'rapid'>): boolean {
+  return a.chosen !== null && FAIR_MODES.has(a.mode) && a.rapid !== true;
+}
+
 const sigmoid = (x: number) => 1 / (1 + Math.exp(-x));
 const clamp = (x: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, x));
 
@@ -58,7 +63,7 @@ export function fairItems(catalog: Catalog, answers: Answer[], until = Infinity)
   for (const a of sorted) {
     if (seen.has(a.qid)) continue;
     seen.add(a.qid);
-    if (a.chosen === null || !FAIR_MODES.has(a.mode)) continue;
+    if (!isFairAnswer(a)) continue;
     const q = catalog.byId[a.qid];
     if (!q) continue;
     out.push({ qid: a.qid, subject: q.subject, correct: a.correct, difficulty: q.difficulty, ts: a.ts });
@@ -253,7 +258,7 @@ export function likeWithLike(catalog: Catalog, answers: Answer[], now: number): 
 
 /** True when the student has fair evidence and 14 days have passed since the last checkpoint (or first answer). */
 export function checkpointDue(state: Pick<AppState, 'answers' | 'checkpoints'>, now: number): boolean {
-  const fair = state.answers.filter((a) => a.chosen !== null && FAIR_MODES.has(a.mode));
+  const fair = state.answers.filter(isFairAnswer);
   if (fair.length === 0) return false;
   const last = state.checkpoints.length ? Math.max(...state.checkpoints.map((c) => c.ts)) : Math.min(...fair.map((a) => a.ts));
   return now - last >= 14 * DAY;

@@ -70,3 +70,43 @@ export function track(
   const events = [...state.events, ev];
   return { ...state, events: events.length > MAX_LOCAL_EVENTS ? events.slice(-MAX_LOCAL_EVENTS) : events };
 }
+
+let sessionId = '';
+let sessionSeq = 0;
+const num = (v: unknown) => (typeof v === 'number' ? v : 0);
+
+/**
+ * L6: `track` plus session_id, seq (per session, starting at 1), offline, app_version and content_version
+ * in the event context. Use this from the app; `track` stays for plain calls.
+ */
+export function trackEvent(
+  state: AppState,
+  verb: Verb | string,
+  object: string,
+  result?: Record<string, unknown>,
+  context?: Record<string, unknown>,
+  meta: { appVersion?: string; contentVersion?: string; sessionId?: string; offline?: boolean } = {}
+): AppState {
+  if (!sessionId) {
+    sessionId = newId();
+    sessionSeq = state.events.reduce((m, e) => Math.max(m, num(e.context?.seq)), 0);
+  }
+  const sid = meta.sessionId ?? sessionId;
+  sessionSeq += 1;
+  const env = import.meta.env as Record<string, string | undefined>;
+  const offline = meta.offline ?? (typeof navigator !== 'undefined' && navigator.onLine === false);
+  return track(state, verb, object, result, {
+    ...context,
+    session_id: sid,
+    seq: sessionSeq,
+    offline,
+    app_version: meta.appVersion ?? env.VITE_APP_VERSION ?? 'dev',
+    content_version: meta.contentVersion ?? env.VITE_CONTENT_VERSION ?? '1'
+  });
+}
+
+/** Test helper: start a new event session. */
+export function resetEventSession(): void {
+  sessionId = '';
+  sessionSeq = 0;
+}
