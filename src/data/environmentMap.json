@@ -1,0 +1,758 @@
+{
+ "sections": [
+  {
+   "id": "eco",
+   "name": "Ecology and ecosystems"
+  },
+  {
+   "id": "bio",
+   "name": "Biodiversity and conservation"
+  },
+  {
+   "id": "spa",
+   "name": "Species of India and IUCN"
+  },
+  {
+   "id": "pa",
+   "name": "Protected areas and wetlands"
+  },
+  {
+   "id": "law",
+   "name": "Environmental laws"
+  },
+  {
+   "id": "inst",
+   "name": "Environmental institutions"
+  },
+  {
+   "id": "cc",
+   "name": "Climate change and international conventions"
+  },
+  {
+   "id": "pol",
+   "name": "Pollution"
+  }
+ ],
+ "topics": [
+  {
+   "id": "food",
+   "section": "eco",
+   "name": "Food chains, food webs and energy flow",
+   "ref": "NCERT Class XII Biology, chapter 'Ecosystem'",
+   "desc": "How energy enters through producers and moves along trophic levels; the base for questions on food chains and the 10 per cent rule.",
+   "facts": [
+    "Only about 10 per cent of energy passes from one trophic level to the next (Lindeman's rule).",
+    "Energy flows one way; nutrients cycle.",
+    "On land, more energy flows through the detritus food chain than the grazing chain; in water, the grazing chain dominates."
+   ]
+  },
+  {
+   "id": "pyr",
+   "section": "eco",
+   "name": "Ecological pyramids",
+   "ref": "NCERT Class XII Biology, chapter 'Ecosystem'",
+   "desc": "Pyramids of number, biomass and energy, and when each can be inverted; a frequent concept question.",
+   "facts": [
+    "The energy pyramid is always upright.",
+    "The number pyramid is inverted for a single tree with many insects.",
+    "The biomass pyramid is inverted in open water, where phytoplankton biomass is small but renews fast."
+   ]
+  },
+  {
+   "id": "prod",
+   "section": "eco",
+   "name": "Productivity and decomposition",
+   "ref": "NCERT Class XII Biology, chapter 'Ecosystem'",
+   "desc": "Gross and net primary productivity, where productivity is high or low, and what controls decomposition.",
+   "facts": [
+    "Net primary productivity = gross primary productivity minus respiration losses.",
+    "Productivity per unit area is high in estuaries, coral reefs and tropical rainforests, and low in open oceans and deserts.",
+    "Decomposition is faster in warm, moist conditions and slower when litter is rich in lignin or chitin, or oxygen is short."
+   ]
+  },
+  {
+   "id": "biogeo",
+   "section": "eco",
+   "name": "Biogeochemical cycles",
+   "ref": "NCERT Class XII Biology, chapter 'Ecosystem'; NCERT Class XI Biology (2006 edition), 'Mineral Nutrition'",
+   "desc": "Carbon, nitrogen and phosphorus cycles and the organisms that drive them; tested through organism-function matching.",
+   "facts": [
+    "Carbon and nitrogen cycles are gaseous, with the atmosphere as a major reservoir.",
+    "The phosphorus cycle is sedimentary: its reservoir is rock and it has no significant gaseous phase.",
+    "Nitrogen fixers include Rhizobium, Azotobacter, Frankia and cyanobacteria such as Anabaena and Nostoc."
+   ]
+  },
+  {
+   "id": "succ",
+   "section": "eco",
+   "name": "Ecological succession",
+   "ref": "NCERT Class XII Biology, chapter 'Ecosystem'",
+   "desc": "How communities change over time towards a climax; primary versus secondary succession.",
+   "facts": [
+    "Primary succession starts on bare surfaces without soil; secondary succession starts where soil remains.",
+    "Lichens pioneer on rock; phytoplankton pioneer in water.",
+    "Both hydrarch and xerarch succession move towards a mesic (medium moisture) climax."
+   ]
+  },
+  {
+   "id": "pop",
+   "section": "eco",
+   "name": "Population attributes and species interactions",
+   "ref": "NCERT Class XII Biology, chapter 'Organisms and Populations'",
+   "desc": "Population growth and the types of interaction between species, often tested through examples.",
+   "facts": [
+    "Mutualism (+,+), competition (-,-), predation and parasitism (+,-), commensalism (+,0), amensalism (-,0).",
+    "Lichens (fungus with alga) and mycorrhiza (fungus with plant roots) are examples of mutualism.",
+    "Logistic growth levels off at the carrying capacity (K) of the environment."
+   ]
+  },
+  {
+   "id": "coast",
+   "section": "eco",
+   "name": "Mangroves, coral reefs and coastal ecosystems",
+   "ref": "NCERT Class XI Geography, India: Physical Environment, 'Natural Vegetation'; Forest Survey of India, State of Forest Report",
+   "desc": "Highly productive coastal ecosystems, their location in India and the threats they face, such as coral bleaching.",
+   "facts": [
+    "Corals live in symbiosis with algae called zooxanthellae; heat stress makes corals expel them, causing bleaching.",
+    "Mangroves grow in saline tidal zones and shield coasts from storm surges; the Sundarbans is the world's largest mangrove forest.",
+    "Reef-building corals need warm, clear, shallow and well-lit seawater."
+   ]
+  },
+  {
+   "id": "bdiv",
+   "section": "bio",
+   "name": "Levels and patterns of biodiversity",
+   "ref": "NCERT Class XII Biology, chapter 'Biodiversity and Conservation'",
+   "desc": "Genetic, species and ecosystem diversity, global patterns and India's share of world biodiversity.",
+   "facts": [
+    "Three levels: genetic, species and ecosystem diversity.",
+    "Species diversity generally falls from the tropics towards the poles.",
+    "India has about 2.4 per cent of the world's land area but about 8 per cent of recorded species."
+   ]
+  },
+  {
+   "id": "hot",
+   "section": "bio",
+   "name": "Biodiversity hotspots and megadiversity",
+   "ref": "Conservation International, hotspot criteria; Myers et al. (2000)",
+   "desc": "What makes a region a hotspot and which ones cover India.",
+   "facts": [
+    "Criteria: at least 1,500 endemic vascular plants and at least 70 per cent of original habitat lost.",
+    "India falls in four hotspots: Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland.",
+    "India is one of the 17 megadiverse countries."
+   ]
+  },
+  {
+   "id": "cons",
+   "section": "bio",
+   "name": "In situ and ex situ conservation",
+   "ref": "NCERT Class XII Biology, chapter 'Biodiversity and Conservation'",
+   "desc": "Conserving species in their natural homes or outside them; a staple classification question.",
+   "facts": [
+    "In situ: national parks, sanctuaries, biosphere reserves, sacred groves.",
+    "Ex situ: zoos, botanical gardens, seed banks, cryopreservation.",
+    "Sacred groves are community-protected forest patches, for example in the Khasi and Jaintia hills of Meghalaya."
+   ]
+  },
+  {
+   "id": "br",
+   "section": "bio",
+   "name": "Biosphere reserves",
+   "ref": "UNESCO Man and the Biosphere Programme; MoEFCC Biosphere Reserves scheme",
+   "desc": "Zoning and status of biosphere reserves in India and their link to the UNESCO network.",
+   "facts": [
+    "Zones: core, buffer and transition.",
+    "Nilgiri (1986) was India's first biosphere reserve.",
+    "India notifies biosphere reserves itself; only some are on UNESCO's World Network."
+   ]
+  },
+  {
+   "id": "loss",
+   "section": "bio",
+   "name": "Causes of biodiversity loss and invasive species",
+   "ref": "NCERT Class XII Biology, chapter 'Biodiversity and Conservation'",
+   "desc": "Main drivers of species loss, including invasive alien species, now regulated by law.",
+   "facts": [
+    "Main causes: habitat loss and fragmentation, over-exploitation, invasive alien species and co-extinctions.",
+    "Lantana, water hyacinth and Parthenium are invasive plants that harm native ecosystems in India.",
+    "The 2022 Wild Life Act amendment lets the Centre regulate or ban the import and trade of invasive alien species."
+   ]
+  },
+  {
+   "id": "iucn",
+   "section": "spa",
+   "name": "IUCN Red List categories",
+   "ref": "IUCN Red List Categories and Criteria, Version 3.1",
+   "desc": "The categories and criteria IUCN uses to assess extinction risk.",
+   "facts": [
+    "Nine categories: EX, EW, CR, EN, VU, NT, LC, DD, NE.",
+    "Only CR, EN and VU count as threatened.",
+    "Species are assessed against five criteria (A to E), such as population decline and range size."
+   ]
+  },
+  {
+   "id": "iucnsp",
+   "section": "spa",
+   "name": "Threatened species of India",
+   "ref": "IUCN Red List (iucnredlist.org)",
+   "desc": "IUCN status of well-known Indian species; statuses change after reassessment, so check before the exam.",
+   "facts": [
+    "Critically Endangered: Great Indian Bustard, gharial, white-rumped vulture.",
+    "Endangered: tiger, Asian elephant, Ganges river dolphin, red panda.",
+    "Vulnerable: snow leopard, one-horned rhinoceros, olive ridley."
+   ]
+  },
+  {
+   "id": "endemic",
+   "section": "spa",
+   "name": "Endemic species of India",
+   "ref": "IUCN Red List range data; Zoological Survey of India",
+   "desc": "Species found naturally only in India, concentrated in the Western Ghats, North-East and islands.",
+   "facts": [
+    "Endemic means found naturally in only one region.",
+    "Western Ghats endemics include the Nilgiri tahr, lion-tailed macaque and purple frog.",
+    "The Narcondam hornbill is found only on Narcondam Island in the Andamans."
+   ]
+  },
+  {
+   "id": "flag",
+   "section": "spa",
+   "name": "Flagship species and their habitats",
+   "ref": "Wildlife Institute of India, ENVIS Centre on Wildlife and Protected Areas",
+   "desc": "Matching species with the protected areas or regions where they live; a common pairs question.",
+   "facts": [
+    "Hangul: Dachigam (J&K). Sangai: Keibul Lamjao (Manipur).",
+    "Asiatic lion: Gir (Gujarat). Indian wild ass: Little Rann of Kachchh.",
+    "Great Indian Bustard: Desert National Park (Rajasthan). Pygmy hog: Manas (Assam)."
+   ]
+  },
+  {
+   "id": "marine",
+   "section": "spa",
+   "name": "Marine and aquatic species",
+   "ref": "IUCN Red List; MoEFCC",
+   "desc": "River dolphins, sea turtles, dugongs and other aquatic species of India.",
+   "facts": [
+    "The Ganges river dolphin is India's national aquatic animal (declared 2009).",
+    "Olive ridleys nest en masse (arribada) in Odisha at Gahirmatha, Rushikulya and the Devi river mouth.",
+    "Dugongs in India live in the Gulf of Mannar, Palk Bay, Gulf of Kachchh and Andaman and Nicobar Islands."
+   ]
+  },
+  {
+   "id": "recov",
+   "section": "spa",
+   "name": "Species recovery programmes",
+   "ref": "NTCA; MoEFCC, Action Plan for Vulture Conservation 2020-2025",
+   "desc": "Government programmes to save flagship and critically endangered species.",
+   "facts": [
+    "Project Tiger began in 1973; Project Elephant in 1992.",
+    "Veterinary use of diclofenac, which killed vultures, was banned in 2006.",
+    "Conservation breeding of the Great Indian Bustard is under way in Rajasthan."
+   ]
+  },
+  {
+   "id": "pacat",
+   "section": "pa",
+   "name": "Protected area categories under the Wild Life Act",
+   "ref": "Wild Life (Protection) Act, 1972, Chapter IV",
+   "desc": "The four legal categories of protected areas and how they differ; often tested on rights and grazing.",
+   "facts": [
+    "Four categories: national parks, wildlife sanctuaries, conservation reserves and community reserves.",
+    "National parks allow no grazing and no private rights; sanctuaries allow some regulated uses.",
+    "Conservation and community reserves were added by the 2002 amendment.",
+    "Eco-sensitive zones around protected areas are notified under the Environment (Protection) Act, 1986."
+   ]
+  },
+  {
+   "id": "np",
+   "section": "pa",
+   "name": "National parks and tiger reserves",
+   "ref": "Wildlife Institute of India, ENVIS; NTCA",
+   "desc": "Location and key species of important national parks and tiger reserves.",
+   "facts": [
+    "Keibul Lamjao, on Loktak lake in Manipur, is a floating national park.",
+    "Namdapha (Arunachal Pradesh) has tiger, leopard, clouded leopard and snow leopard.",
+    "Tiger reserves are notified by States on NTCA's advice under Section 38V of the Wild Life Act."
+   ]
+  },
+  {
+   "id": "ramsar",
+   "section": "pa",
+   "name": "Ramsar Convention and wetlands of India",
+   "ref": "Ramsar Convention Secretariat (ramsar.org); MoEFCC",
+   "desc": "The wetland convention, the Montreux Record and India's Ramsar sites.",
+   "facts": [
+    "Signed at Ramsar, Iran, on 2 February 1971; it is outside the UN system.",
+    "Chilika and Keoladeo became India's first Ramsar sites in 1981.",
+    "The Montreux Record flags threatened sites; Chilika was added in 1993 and removed in 2002."
+   ]
+  },
+  {
+   "id": "whs",
+   "section": "pa",
+   "name": "Natural World Heritage Sites of India",
+   "ref": "UNESCO World Heritage List",
+   "desc": "India's natural and mixed World Heritage Sites.",
+   "facts": [
+    "Kaziranga, Keoladeo, Manas and Sundarbans national parks are natural World Heritage Sites.",
+    "The Western Ghats were inscribed in 2012.",
+    "Khangchendzonga National Park (2016) is a mixed natural and cultural site."
+   ]
+  },
+  {
+   "id": "wpa",
+   "section": "law",
+   "name": "Wild Life (Protection) Act, 1972",
+   "ref": "Wild Life (Protection) Act, 1972, as amended in 2022",
+   "desc": "India's main wildlife law: schedules, hunting ban, protected areas and the 2022 changes for CITES.",
+   "facts": [
+    "The 2022 amendment cut six schedules to four: two for animals, one for plants, one for CITES specimens.",
+    "The vermin schedule was removed, and the Centre can now regulate invasive alien species.",
+    "The 2022 amendment came into force on 1 April 2023."
+   ]
+  },
+  {
+   "id": "epa",
+   "section": "law",
+   "name": "Environment (Protection) Act, 1986 and EIA",
+   "ref": "Environment (Protection) Act, 1986; EIA Notification, 2006",
+   "desc": "The umbrella environment law and the impact assessment system built on it.",
+   "facts": [
+    "An umbrella law passed after the Bhopal gas tragedy, under Article 253.",
+    "Section 3 lets the Centre set standards and create authorities, such as the Central Ground Water Authority.",
+    "Environmental Impact Assessment is required through notifications under this Act; the main one dates from 2006."
+   ]
+  },
+  {
+   "id": "forest",
+   "section": "law",
+   "name": "Forest laws and forest rights",
+   "ref": "Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980; Forest Rights Act, 2006",
+   "desc": "Laws on diverting forest land and recognising forest dwellers' rights.",
+   "facts": [
+    "The Forest (Conservation) Act, 1980 was renamed the Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 in 2023.",
+    "The Forest Rights Act, 2006 recognises individual and community rights; the Gram Sabha starts the claims process.",
+    "Forests moved from the State List to the Concurrent List through the 42nd Amendment, 1976."
+   ]
+  },
+  {
+   "id": "pollaws",
+   "section": "law",
+   "name": "Water and Air Acts",
+   "ref": "Water (Prevention and Control of Pollution) Act, 1974; Air (Prevention and Control of Pollution) Act, 1981",
+   "desc": "India's first pollution laws, which created the pollution control boards.",
+   "facts": [
+    "The Water Act, 1974 created the central and state pollution control boards.",
+    "The Air Act, 1981 gave the same boards powers over air pollution.",
+    "The Water Act was passed under Article 252 on State resolutions; the Air Act under Article 253."
+   ]
+  },
+  {
+   "id": "bda",
+   "section": "law",
+   "name": "Biological Diversity Act, 2002",
+   "ref": "Biological Diversity Act, 2002 (amended 2023)",
+   "desc": "India's law giving effect to the CBD: access to biological resources and benefit sharing.",
+   "facts": [
+    "Three tiers: National Biodiversity Authority (Chennai), State Biodiversity Boards, Biodiversity Management Committees.",
+    "Biodiversity Management Committees prepare People's Biodiversity Registers.",
+    "The Act was amended in 2023."
+   ]
+  },
+  {
+   "id": "ngt",
+   "section": "law",
+   "name": "National Green Tribunal",
+   "ref": "National Green Tribunal Act, 2010",
+   "desc": "The specialised environmental tribunal and the laws it can hear cases under.",
+   "facts": [
+    "Set up under the NGT Act, 2010; principal bench in New Delhi.",
+    "Hears civil cases under seven Acts in Schedule I; the Wild Life Act and Forest Rights Act are not among them.",
+    "Appeals from the NGT lie to the Supreme Court."
+   ]
+  },
+  {
+   "id": "bodies",
+   "section": "inst",
+   "name": "Statutory environmental bodies",
+   "ref": "Respective parent Acts",
+   "desc": "Which law set up which national environmental body; a common scope-swap trap.",
+   "facts": [
+    "The CPCB was first set up in 1974 under the Water Act.",
+    "National Biodiversity Authority: Biological Diversity Act, 2002. Central Ground Water Authority: Environment (Protection) Act, Section 3(3).",
+    "The NGT is a statutory tribunal, not a constitutional body."
+   ]
+  },
+  {
+   "id": "wlinst",
+   "section": "inst",
+   "name": "Wildlife institutions",
+   "ref": "Wild Life (Protection) Act, 1972, Sections 5A, 38L and 38Y",
+   "desc": "Bodies that run wildlife policy and enforcement in India.",
+   "facts": [
+    "The National Board for Wild Life is chaired by the Prime Minister.",
+    "The NTCA (chaired by the Union Environment Minister) and the Wildlife Crime Control Bureau came through the 2006 amendment.",
+    "The Wildlife Institute of India, Dehradun, is an autonomous institute of the Environment Ministry."
+   ]
+  },
+  {
+   "id": "intorg",
+   "section": "inst",
+   "name": "International environmental organisations",
+   "ref": "UNEP; IPCC; IUCN; International Solar Alliance",
+   "desc": "Global bodies that assess, fund or coordinate environmental action.",
+   "facts": [
+    "UNEP (1972), headquartered in Nairobi, came out of the Stockholm Conference.",
+    "The IPCC was set up in 1988 by WMO and UNEP; it assesses published research and does not run its own.",
+    "IUCN (1948) publishes the Red List; its members include both governments and NGOs.",
+    "The International Solar Alliance was launched by India and France at COP21 (2015); its headquarters is in Gurugram."
+   ]
+  },
+  {
+   "id": "ghg",
+   "section": "cc",
+   "name": "Greenhouse effect and climate science",
+   "ref": "NCERT Class XI Geography, Fundamentals of Physical Geography; IPCC AR6",
+   "desc": "Greenhouse gases, their potency and the science of warming.",
+   "facts": [
+    "Water vapour is the largest natural contributor to the greenhouse effect; CO2 is the largest human-caused one.",
+    "Methane traps far more heat than CO2 per molecule but stays in the air for a shorter time.",
+    "Global warming potential compares a gas with CO2 over a set period, usually 100 years."
+   ]
+  },
+  {
+   "id": "unfccc",
+   "section": "cc",
+   "name": "UNFCCC, Kyoto and Paris",
+   "ref": "UNFCCC (unfccc.int)",
+   "desc": "The climate treaty system and how Kyoto and Paris differ.",
+   "facts": [
+    "The UNFCCC was adopted at Rio in 1992 and came into force in 1994.",
+    "The Kyoto Protocol (1997) set binding targets for developed (Annex I) countries.",
+    "Paris (2015): self-set NDCs every five years; a global stocktake every five years."
+   ]
+  },
+  {
+   "id": "indiacc",
+   "section": "cc",
+   "name": "India's climate policy",
+   "ref": "PIB; MoEFCC, India's updated NDC (2022)",
+   "desc": "India's national plan and international climate pledges; check for updates before the exam.",
+   "facts": [
+    "The National Action Plan on Climate Change (2008) has eight national missions, including solar and energy efficiency.",
+    "At COP26 (2021) India announced a net-zero target for 2070.",
+    "India's 2022 updated NDC: cut emissions intensity of GDP by 45 per cent from 2005 levels by 2030, and reach about 50 per cent non-fossil power capacity by 2030."
+   ]
+  },
+  {
+   "id": "ozone",
+   "section": "cc",
+   "name": "Ozone layer: Vienna, Montreal and Kigali",
+   "ref": "UNEP Ozone Secretariat",
+   "desc": "Protecting the ozone layer and the later shift to HFCs for climate reasons.",
+   "facts": [
+    "Vienna Convention 1985; Montreal Protocol 1987, ratified by every UN member.",
+    "The Kigali Amendment (2016) phases down HFCs, which are greenhouse gases, not ozone depleters.",
+    "India ratified Kigali in 2021; its HFC freeze year is 2028."
+   ]
+  },
+  {
+   "id": "cbd",
+   "section": "cc",
+   "name": "Convention on Biological Diversity and its protocols",
+   "ref": "Secretariat of the CBD (cbd.int)",
+   "desc": "The biodiversity treaty, its protocols and the 2022 global framework.",
+   "facts": [
+    "The CBD (Rio, 1992) has three goals: conservation, sustainable use and fair sharing of benefits.",
+    "Cartagena Protocol: biosafety of living modified organisms. Nagoya Protocol: access and benefit sharing.",
+    "The Kunming-Montreal framework (2022) aims to protect 30 per cent of land and sea by 2030."
+   ]
+  },
+  {
+   "id": "cites",
+   "section": "cc",
+   "name": "CITES and CMS",
+   "ref": "CITES (cites.org); Convention on Migratory Species (cms.int)",
+   "desc": "Treaties on wildlife trade and migratory species.",
+   "facts": [
+    "CITES (Washington, 1973) regulates international wildlife trade through three appendices.",
+    "CMS (Bonn Convention, 1979) protects migratory species; India hosted CMS COP13 at Gandhinagar in 2020.",
+    "India gives effect to CITES through the CITES schedule added to the Wild Life Act in 2022."
+   ]
+  },
+  {
+   "id": "unccd",
+   "section": "cc",
+   "name": "UNCCD and land degradation",
+   "ref": "UNCCD (unccd.int)",
+   "desc": "The desertification treaty and India's land restoration pledge.",
+   "facts": [
+    "Adopted in 1994; the only legally binding global treaty on desertification and land degradation.",
+    "India hosted COP14 at Greater Noida in 2019.",
+    "India aims to restore 26 million hectares of degraded land by 2030."
+   ]
+  },
+  {
+   "id": "chem",
+   "section": "cc",
+   "name": "Chemical and waste conventions",
+   "ref": "UNEP, BRS Secretariat; Minamata Convention",
+   "desc": "Basel, Rotterdam, Stockholm and Minamata conventions, often confused with each other.",
+   "facts": [
+    "Basel (1989): transboundary movement of hazardous wastes.",
+    "Rotterdam (1998): prior informed consent for hazardous chemicals and pesticides in trade. Stockholm (2001): persistent organic pollutants.",
+    "Minamata (2013): mercury, named after the mercury poisoning at Minamata, Japan."
+   ]
+  },
+  {
+   "id": "air",
+   "section": "pol",
+   "name": "Air pollution and the Air Quality Index",
+   "ref": "CPCB, National Air Quality Index; National Ambient Air Quality Standards, 2009",
+   "desc": "Main air pollutants, how air quality is measured and related problems such as acid rain and smog.",
+   "facts": [
+    "The AQI uses eight pollutants: PM10, PM2.5, NO2, SO2, CO, O3, NH3 and lead.",
+    "Ground-level ozone is a secondary pollutant formed from nitrogen oxides and volatile organic compounds in sunlight.",
+    "Normal rain is slightly acidic (pH about 5.6); acid rain has a lower pH."
+   ]
+  },
+  {
+   "id": "water",
+   "section": "pol",
+   "name": "Water pollution and eutrophication",
+   "ref": "NCERT Class XII Biology (2006 edition), 'Environmental Issues'",
+   "desc": "Organic and nutrient pollution of water and how it is measured.",
+   "facts": [
+    "BOD is the oxygen microbes need to break down organic matter; higher BOD means more pollution.",
+    "Nutrient run-off causes eutrophication and algal blooms.",
+    "Water hyacinth spreads fast in nutrient-rich water and chokes water bodies."
+   ]
+  },
+  {
+   "id": "biomag",
+   "section": "pol",
+   "name": "Biomagnification and persistent pollutants",
+   "ref": "NCERT Class XII Biology (2006 edition), 'Environmental Issues'; WHO",
+   "desc": "How persistent toxins build up in organisms and food chains.",
+   "facts": [
+    "Biomagnification: the concentration of a persistent toxin rises at each trophic level.",
+    "DDT thinned the eggshells of fish-eating birds; methylmercury builds up in large fish.",
+    "Bioaccumulation is build-up within one organism; biomagnification is the rise across trophic levels."
+   ]
+  },
+  {
+   "id": "waste",
+   "section": "pol",
+   "name": "Solid, plastic and electronic waste",
+   "ref": "MoEFCC, Plastic Waste Management Rules, 2016 (as amended); E-Waste (Management) Rules, 2022",
+   "desc": "Waste rules in India and the idea of extended producer responsibility.",
+   "facts": [
+    "Extended producer responsibility (EPR) makes producers responsible for collecting and recycling their waste.",
+    "Identified single-use plastic items have been banned in India since 1 July 2022.",
+    "Fly ash from thermal power plants can be used in bricks and cement."
+   ]
+  }
+ ],
+ "links": [
+  [
+   "food",
+   "pyr"
+  ],
+  [
+   "pyr",
+   "prod"
+  ],
+  [
+   "prod",
+   "coast"
+  ],
+  [
+   "biogeo",
+   "food"
+  ],
+  [
+   "succ",
+   "pop"
+  ],
+  [
+   "pop",
+   "bdiv"
+  ],
+  [
+   "bdiv",
+   "hot"
+  ],
+  [
+   "hot",
+   "endemic"
+  ],
+  [
+   "cons",
+   "br"
+  ],
+  [
+   "cons",
+   "pacat"
+  ],
+  [
+   "br",
+   "whs"
+  ],
+  [
+   "loss",
+   "wpa"
+  ],
+  [
+   "loss",
+   "bdiv"
+  ],
+  [
+   "iucn",
+   "iucnsp"
+  ],
+  [
+   "iucnsp",
+   "recov"
+  ],
+  [
+   "iucnsp",
+   "cites"
+  ],
+  [
+   "endemic",
+   "flag"
+  ],
+  [
+   "flag",
+   "np"
+  ],
+  [
+   "marine",
+   "coast"
+  ],
+  [
+   "marine",
+   "iucnsp"
+  ],
+  [
+   "recov",
+   "wlinst"
+  ],
+  [
+   "pacat",
+   "np"
+  ],
+  [
+   "pacat",
+   "wpa"
+  ],
+  [
+   "np",
+   "wlinst"
+  ],
+  [
+   "ramsar",
+   "coast"
+  ],
+  [
+   "ramsar",
+   "whs"
+  ],
+  [
+   "whs",
+   "np"
+  ],
+  [
+   "wpa",
+   "cites"
+  ],
+  [
+   "wpa",
+   "wlinst"
+  ],
+  [
+   "epa",
+   "bodies"
+  ],
+  [
+   "epa",
+   "ngt"
+  ],
+  [
+   "forest",
+   "pacat"
+  ],
+  [
+   "pollaws",
+   "bodies"
+  ],
+  [
+   "pollaws",
+   "air"
+  ],
+  [
+   "bda",
+   "cbd"
+  ],
+  [
+   "bda",
+   "bodies"
+  ],
+  [
+   "ngt",
+   "pollaws"
+  ],
+  [
+   "intorg",
+   "ghg"
+  ],
+  [
+   "intorg",
+   "iucn"
+  ],
+  [
+   "ghg",
+   "unfccc"
+  ],
+  [
+   "unfccc",
+   "indiacc"
+  ],
+  [
+   "ozone",
+   "ghg"
+  ],
+  [
+   "cbd",
+   "cites"
+  ],
+  [
+   "unccd",
+   "cbd"
+  ],
+  [
+   "chem",
+   "biomag"
+  ],
+  [
+   "chem",
+   "waste"
+  ],
+  [
+   "water",
+   "biomag"
+  ],
+  [
+   "waste",
+   "epa"
+  ],
+  [
+   "forest",
+   "unccd"
+  ],
+  [
+   "air",
+   "ozone"
+  ]
+ ]
+}

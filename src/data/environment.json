@@ -1,0 +1,1050 @@
+{
+ "subject": "environment",
+ "subjectName": "Environment",
+ "sections": [
+  {
+   "id": "eco",
+   "name": "Ecology and ecosystems",
+   "weight": 0.12
+  },
+  {
+   "id": "bio",
+   "name": "Biodiversity and conservation",
+   "weight": 0.14
+  },
+  {
+   "id": "spa",
+   "name": "Species of India and IUCN",
+   "weight": 0.16
+  },
+  {
+   "id": "pa",
+   "name": "Protected areas and wetlands",
+   "weight": 0.14
+  },
+  {
+   "id": "law",
+   "name": "Environmental laws",
+   "weight": 0.12
+  },
+  {
+   "id": "inst",
+   "name": "Environmental institutions",
+   "weight": 0.04
+  },
+  {
+   "id": "cc",
+   "name": "Climate change and international conventions",
+   "weight": 0.18
+  },
+  {
+   "id": "pol",
+   "name": "Pollution",
+   "weight": 0.1
+  }
+ ],
+ "patterns": [
+  {
+   "id": "single",
+   "name": "Single fact"
+  },
+  {
+   "id": "statements",
+   "name": "Which statements are correct"
+  },
+  {
+   "id": "how_many",
+   "name": "How many of the above"
+  },
+  {
+   "id": "pairs",
+   "name": "Matched pairs"
+  },
+  {
+   "id": "statement_pair",
+   "name": "Statement I and Statement II"
+  }
+ ],
+ "questions": [
+  {
+   "id": "env-001",
+   "section": "eco",
+   "topic": "Ecological pyramids",
+   "pattern": "single",
+   "difficulty": 1,
+   "stem": "Which one of the following ecological pyramids is always upright and can never be inverted?",
+   "options": [
+    {
+     "text": "Pyramid of energy",
+     "why": "Correct. Energy is lost as heat at every transfer, so each higher trophic level always holds less energy than the one below it."
+    },
+    {
+     "text": "Pyramid of numbers",
+     "why": "This can be inverted, for example where a single large tree supports thousands of insects."
+    },
+    {
+     "text": "Pyramid of biomass",
+     "why": "This can be inverted in open water, where a small standing biomass of fast-reproducing phytoplankton supports a larger biomass of fish."
+    },
+    {
+     "text": "None of them; each can be inverted in some ecosystem",
+     "why": "The energy pyramid can never be inverted, because energy is lost at every step up the chain."
+    }
+   ],
+   "answer": 0,
+   "card": "Energy pyramid: always upright. Numbers pyramid: inverted for a single tree. Biomass pyramid: inverted in open water.",
+   "source": "NCERT Class XII Biology, chapter 'Ecosystem' (Ecological pyramids)",
+   "mapTopic": "pyr",
+   "trap": "extreme_word"
+  },
+  {
+   "id": "env-002",
+   "section": "eco",
+   "topic": "Ecological succession",
+   "pattern": "statements",
+   "difficulty": 2,
+   "stem": "Consider the following statements about ecological succession:\n1. Lichens are usually the pioneer species when succession begins on bare rock.\n2. Primary succession begins in an area where soil is already present, such as an abandoned farm.\n3. Secondary succession is usually slower than primary succession.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "text": "1 only",
+     "why": "Correct. Lichens release acids that weather rock and start soil formation. Statement 2 describes secondary succession, and statement 3 reverses the truth."
+    },
+    {
+     "text": "2 only",
+     "why": "Statement 2 is wrong: primary succession starts where there is no soil, such as bare rock or fresh lava. An abandoned farm is a case of secondary succession."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Statement 3 is wrong: secondary succession is faster because soil, seeds and roots are already present."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Both are wrong. An abandoned farm shows secondary succession, and secondary succession is the faster of the two."
+    }
+   ],
+   "answer": 0,
+   "card": "Primary succession: no soil (bare rock, lava), lichens pioneer, slow. Secondary: soil present (abandoned farm, burnt forest), faster.",
+   "source": "NCERT Class XII Biology, chapter 'Ecosystem' (Ecological succession)",
+   "mapTopic": "succ",
+   "trap": "scope_swap"
+  },
+  {
+   "id": "env-003",
+   "section": "eco",
+   "topic": "Nitrogen cycle",
+   "pattern": "how_many",
+   "difficulty": 2,
+   "stem": "Consider the following organisms:\n1. Rhizobium\n2. Anabaena\n3. Frankia\n4. Nitrosomonas\nHow many of the above can fix atmospheric nitrogen?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Three of the four fix nitrogen."
+    },
+    {
+     "text": "Only two",
+     "why": "Three of the four fix nitrogen. Frankia, found in root nodules of non-leguminous plants such as alder, is also a fixer."
+    },
+    {
+     "text": "Only three",
+     "why": "Correct. Rhizobium (legume root nodules), Anabaena (a cyanobacterium) and Frankia (root nodules of non-legumes) fix nitrogen. Nitrosomonas is a nitrifying bacterium that oxidises ammonia to nitrite."
+    },
+    {
+     "text": "All four",
+     "why": "Nitrosomonas does not fix nitrogen. It carries out nitrification."
+    }
+   ],
+   "answer": 2,
+   "card": "Fixers: Rhizobium, Frankia, Azotobacter, Anabaena, Nostoc. Nitrifiers: Nitrosomonas (ammonia to nitrite), Nitrobacter (nitrite to nitrate).",
+   "source": "NCERT Class XI Biology (2006 edition), chapter 'Mineral Nutrition' (Metabolism of nitrogen)",
+   "mapTopic": "biogeo",
+   "trap": "similar_names"
+  },
+  {
+   "id": "env-004",
+   "section": "eco",
+   "topic": "Ecosystem productivity",
+   "pattern": "statement_pair",
+   "difficulty": 3,
+   "stem": "Statement-I: The open ocean has a lower net primary productivity per unit area than a tropical rainforest.\nStatement-II: Oceans cover about 70 per cent of the Earth's surface.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    {
+     "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+     "why": "The size of the oceans does not explain low productivity per unit area. The reason is the shortage of nutrients such as nitrogen and phosphorus in surface waters, and light fading with depth."
+    },
+    {
+     "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+     "why": "Correct. Both are true. The open ocean is unproductive per unit area because nutrients are scarce, not because of its size; its huge area actually makes total ocean production large."
+    },
+    {
+     "text": "Statement-I is correct, but Statement-II is incorrect",
+     "why": "Statement-II is correct: oceans cover roughly 70 per cent of the surface."
+    },
+    {
+     "text": "Statement-I is incorrect, but Statement-II is correct",
+     "why": "Statement-I is correct. By productivity per unit area, the open ocean is close to a desert."
+    }
+   ],
+   "answer": 1,
+   "card": "Open ocean: huge area, low productivity per unit area (nutrient-limited). Highest per area: estuaries, coral reefs, tropical rainforests.",
+   "source": "NCERT Class XII Biology, chapter 'Ecosystem' (Productivity)",
+   "mapTopic": "prod"
+  },
+  {
+   "id": "env-005",
+   "section": "bio",
+   "topic": "Biodiversity hotspots",
+   "pattern": "statements",
+   "difficulty": 2,
+   "stem": "Consider the following statements about biodiversity hotspots as defined by Conservation International:\n1. A region must have at least 1,500 species of vascular plants found nowhere else.\n2. A region must still retain at least 70 per cent of its original natural vegetation.\n3. India's Nicobar Islands fall in the Sundaland hotspot.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 only",
+     "why": "Leaves out statement 3, which is also correct."
+    },
+    {
+     "text": "1 and 2 only",
+     "why": "Statement 2 reverses the rule. A hotspot must have lost at least 70 per cent of its original vegetation, keeping 30 per cent or less."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Statement 2 is wrong (see above), and statement 1 is correct."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Correct. A hotspot combines high plant endemism with heavy habitat loss. India shares four: Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland (through the Nicobar Islands)."
+    }
+   ],
+   "answer": 3,
+   "card": "Hotspot = 1,500+ endemic vascular plants AND 70%+ of original habitat lost. India: Himalaya, Indo-Burma, Western Ghats-Sri Lanka, Sundaland.",
+   "source": "Conservation International / Critical Ecosystem Partnership Fund, hotspot criteria; Myers et al., Nature (2000)",
+   "mapTopic": "hot",
+   "trap": "partially_true"
+  },
+  {
+   "id": "env-006",
+   "section": "bio",
+   "topic": "In situ and ex situ conservation",
+   "pattern": "how_many",
+   "difficulty": 1,
+   "stem": "Consider the following:\n1. Seed bank\n2. Sacred grove\n3. Botanical garden\n4. Biosphere reserve\nHow many of the above are methods of ex situ conservation?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Two of the four are ex situ."
+    },
+    {
+     "text": "Only two",
+     "why": "Correct. Seed banks and botanical gardens conserve species away from their natural habitat (ex situ). Sacred groves and biosphere reserves protect species where they naturally live (in situ)."
+    },
+    {
+     "text": "Only three",
+     "why": "Sacred groves are in situ: they are forest patches protected by local communities."
+    },
+    {
+     "text": "All four",
+     "why": "Sacred groves and biosphere reserves are in situ methods."
+    }
+   ],
+   "answer": 1,
+   "card": "In situ: national parks, sanctuaries, biosphere reserves, sacred groves. Ex situ: zoos, botanical gardens, seed banks, cryopreservation.",
+   "source": "NCERT Class XII Biology, chapter 'Biodiversity and Conservation' (Biodiversity conservation)",
+   "mapTopic": "cons"
+  },
+  {
+   "id": "env-007",
+   "section": "bio",
+   "topic": "Biosphere reserves",
+   "pattern": "single",
+   "difficulty": 1,
+   "stem": "In a biosphere reserve under UNESCO's Man and the Biosphere (MAB) Programme, which zone is meant for human settlements and sustainable use of resources, with local communities working alongside managers?",
+   "options": [
+    {
+     "text": "Core zone",
+     "why": "The core is strictly protected; only monitoring and low-impact research are allowed."
+    },
+    {
+     "text": "Buffer zone",
+     "why": "The buffer surrounds the core and is used for research, education and limited activities compatible with conservation."
+    },
+    {
+     "text": "Eco-sensitive zone",
+     "why": "This is an Indian category notified around protected areas under the Environment (Protection) Act, 1986. It is not a MAB zone."
+    },
+    {
+     "text": "Transition zone",
+     "why": "Correct. The outermost zone, where people live and work and sustainable economic activity is encouraged."
+    }
+   ],
+   "answer": 3,
+   "card": "Biosphere reserve zones, inside out: core (protected), buffer (research, education), transition (settlements, sustainable use).",
+   "source": "UNESCO Man and the Biosphere Programme; MoEFCC, Biosphere Reserves scheme",
+   "mapTopic": "br",
+   "trap": "similar_names"
+  },
+  {
+   "id": "env-008",
+   "section": "bio",
+   "topic": "Biosphere reserves in India",
+   "pattern": "statement_pair",
+   "difficulty": 3,
+   "stem": "Statement-I: The Nilgiri Biosphere Reserve, set up in 1986, was India's first biosphere reserve.\nStatement-II: Every biosphere reserve notified by India is part of UNESCO's World Network of Biosphere Reserves.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    {
+     "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+     "why": "Statement-II is incorrect, so it cannot explain anything."
+    },
+    {
+     "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+     "why": "Statement-II is incorrect."
+    },
+    {
+     "text": "Statement-I is correct, but Statement-II is incorrect",
+     "why": "Correct. Statement-I is true. Statement-II is false: India notifies biosphere reserves under its own scheme, and only some, such as Nilgiri, Sundarbans and Nanda Devi, are on the UNESCO network. Kachchh, for example, is not."
+    },
+    {
+     "text": "Statement-I is incorrect, but Statement-II is correct",
+     "why": "Statement-I is correct: Nilgiri (1986) was the first."
+    }
+   ],
+   "answer": 2,
+   "card": "Nilgiri (1986) was India's first biosphere reserve. India notifies reserves itself; only some are on UNESCO's World Network.",
+   "source": "MoEFCC, Biosphere Reserves of India; UNESCO World Network of Biosphere Reserves",
+   "mapTopic": "br",
+   "trap": "extreme_word"
+  },
+  {
+   "id": "env-009",
+   "section": "spa",
+   "topic": "IUCN status of Indian species",
+   "pattern": "pairs",
+   "difficulty": 3,
+   "stem": "Consider the following pairs:\nSpecies : IUCN Red List category\n1. Great Indian Bustard : Critically Endangered\n2. Snow leopard : Endangered\n3. Indian one-horned rhinoceros : Endangered\n4. Ganges river dolphin : Endangered\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Pairs 1 and 4 are both correct."
+    },
+    {
+     "text": "Only two",
+     "why": "Correct. Pairs 1 and 4 are right. The snow leopard was moved from Endangered to Vulnerable in 2017, and the one-horned rhinoceros is Vulnerable after its numbers recovered."
+    },
+    {
+     "text": "Only three",
+     "why": "Pairs 2 and 3 are both wrong: each species is Vulnerable."
+    },
+    {
+     "text": "All four",
+     "why": "Two pairs are wrong: the snow leopard and the one-horned rhinoceros are Vulnerable."
+    }
+   ],
+   "answer": 1,
+   "card": "Great Indian Bustard: CR. Ganges river dolphin: EN. Snow leopard: VU (since 2017). One-horned rhinoceros: VU.",
+   "source": "IUCN Red List of Threatened Species (iucnredlist.org), species assessments",
+   "mapTopic": "iucnsp"
+  },
+  {
+   "id": "env-010",
+   "section": "spa",
+   "topic": "IUCN Red List categories",
+   "pattern": "how_many",
+   "difficulty": 2,
+   "stem": "Consider the following IUCN Red List categories:\n1. Critically Endangered\n2. Endangered\n3. Vulnerable\n4. Near Threatened\n5. Data Deficient\nHow many of the above are counted as 'threatened' categories?",
+   "options": [
+    {
+     "text": "Only two",
+     "why": "Three categories count as threatened."
+    },
+    {
+     "text": "Only three",
+     "why": "Correct. Only Critically Endangered, Endangered and Vulnerable are threatened. Near Threatened is close to qualifying but does not; Data Deficient means there is too little information to assess the species."
+    },
+    {
+     "text": "Only four",
+     "why": "Near Threatened is not a threatened category, despite its name."
+    },
+    {
+     "text": "All five",
+     "why": "Neither Near Threatened nor Data Deficient is a threatened category."
+    }
+   ],
+   "answer": 1,
+   "card": "Threatened = CR, EN, VU only. Near Threatened is not threatened. Data Deficient = too little information to assess.",
+   "source": "IUCN Red List Categories and Criteria, Version 3.1",
+   "mapTopic": "iucn",
+   "trap": "similar_names"
+  },
+  {
+   "id": "env-011",
+   "section": "spa",
+   "topic": "Species and their habitats",
+   "pattern": "pairs",
+   "difficulty": 2,
+   "stem": "Consider the following pairs:\nSpecies : Protected area where it is found\n1. Hangul : Dachigam National Park\n2. Sangai : Keibul Lamjao National Park\n3. Nilgiri tahr : Eravikulam National Park\n4. Pygmy hog : Little Rann of Kachchh\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Three pairs are correct."
+    },
+    {
+     "text": "Only two",
+     "why": "Three pairs are correct."
+    },
+    {
+     "text": "Only three",
+     "why": "Correct. Pair 4 is wrong. The pygmy hog survives in the grasslands of Assam, mainly in and around Manas National Park. The Little Rann of Kachchh is the home of the Indian wild ass."
+    },
+    {
+     "text": "All four",
+     "why": "Pair 4 is wrong: the pygmy hog is found in Assam, not Gujarat."
+    }
+   ],
+   "answer": 2,
+   "card": "Hangul: Dachigam (J&K). Sangai: Keibul Lamjao (Manipur). Nilgiri tahr: Eravikulam (Kerala). Pygmy hog: Manas (Assam). Wild ass: Little Rann of Kachchh.",
+   "source": "Wildlife Institute of India, ENVIS Centre on Wildlife and Protected Areas",
+   "mapTopic": "flag"
+  },
+  {
+   "id": "env-012",
+   "section": "spa",
+   "topic": "Sea turtles",
+   "pattern": "statements",
+   "difficulty": 1,
+   "stem": "Consider the following statements about the olive ridley turtle:\n1. It nests in large numbers at the same time, in an event called arribada, on Odisha beaches such as Gahirmatha and Rushikulya.\n2. It is listed as Vulnerable on the IUCN Red List.\n3. It is the largest of all living sea turtles.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 2 only",
+     "why": "Correct. Mass nesting in Odisha and the Vulnerable status are both right. The largest living sea turtle is the leatherback; the olive ridley is among the smallest."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Statement 3 is wrong: the leatherback is the largest sea turtle. Statement 1 is correct."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Statement 3 is wrong: the olive ridley is one of the smallest sea turtles."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Statement 3 is wrong: the leatherback, not the olive ridley, is the largest."
+    }
+   ],
+   "answer": 0,
+   "card": "Olive ridley: arribada at Gahirmatha, Rushikulya and Devi river mouth (Odisha); IUCN Vulnerable. Largest sea turtle: leatherback.",
+   "source": "IUCN Red List (Lepidochelys olivacea); Odisha Forest Department",
+   "mapTopic": "marine"
+  },
+  {
+   "id": "env-013",
+   "section": "spa",
+   "topic": "Endemic species of India",
+   "pattern": "how_many",
+   "difficulty": 3,
+   "stem": "Consider the following animals:\n1. Nilgiri tahr\n2. Lion-tailed macaque\n3. Red panda\n4. Western hoolock gibbon\nHow many of the above are found in the wild only in India?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Two of the four are endemic to India."
+    },
+    {
+     "text": "Only two",
+     "why": "Correct. The Nilgiri tahr and the lion-tailed macaque are endemic to the Western Ghats. The red panda also lives in Nepal, Bhutan, China and Myanmar, and the western hoolock gibbon also lives in Bangladesh and Myanmar."
+    },
+    {
+     "text": "Only three",
+     "why": "Only two are endemic. The red panda and the western hoolock gibbon both range beyond India."
+    },
+    {
+     "text": "All four",
+     "why": "The red panda and the western hoolock gibbon are found in neighbouring countries too."
+    }
+   ],
+   "answer": 1,
+   "card": "Endemic to the Western Ghats: Nilgiri tahr, lion-tailed macaque. Red panda and hoolock gibbon range beyond India.",
+   "source": "IUCN Red List species range data",
+   "mapTopic": "endemic"
+  },
+  {
+   "id": "env-014",
+   "section": "spa",
+   "topic": "Vulture conservation",
+   "pattern": "statements",
+   "difficulty": 3,
+   "stem": "Consider the following statements about vultures in India:\n1. The sharp fall in vulture numbers was traced mainly to diclofenac, a painkiller given to cattle, which causes kidney failure in vultures that feed on their carcasses.\n2. India banned the veterinary use of diclofenac in 2006.\n3. The white-rumped vulture is listed as Critically Endangered on the IUCN Red List.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 2 only",
+     "why": "Leaves out statement 3, which is also correct."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Leaves out statement 1. Diclofenac residues in carcasses cause fatal kidney failure in Gyps vultures."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Leaves out statement 2. Veterinary diclofenac was banned in 2006."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Correct. All three are true. The white-rumped, Indian and slender-billed vultures are all Critically Endangered."
+    }
+   ],
+   "answer": 3,
+   "card": "Diclofenac in cattle carcasses caused vulture kidney failure; veterinary use banned 2006. White-rumped, Indian, slender-billed vultures: CR.",
+   "source": "MoEFCC, Action Plan for Vulture Conservation in India 2020-2025; IUCN Red List",
+   "mapTopic": "recov"
+  },
+  {
+   "id": "env-015",
+   "section": "pa",
+   "topic": "National parks of India",
+   "pattern": "pairs",
+   "difficulty": 1,
+   "stem": "Consider the following pairs:\nNational park : State/Union Territory\n1. Keibul Lamjao : Manipur\n2. Eravikulam : Kerala\n3. Namdapha : Arunachal Pradesh\n4. Hemis : Ladakh\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "All four pairs are correct."
+    },
+    {
+     "text": "Only two",
+     "why": "All four pairs are correct."
+    },
+    {
+     "text": "Only three",
+     "why": "All four pairs are correct. Hemis, the snow leopard's stronghold, lies in Ladakh."
+    },
+    {
+     "text": "All four",
+     "why": "Correct. Keibul Lamjao floats on Loktak lake in Manipur; Eravikulam in Kerala protects the Nilgiri tahr; Namdapha is in Arunachal Pradesh; Hemis is in Ladakh."
+    }
+   ],
+   "answer": 3,
+   "card": "Keibul Lamjao (Manipur): floating park on Loktak. Eravikulam (Kerala): Nilgiri tahr. Namdapha (Arunachal). Hemis (Ladakh): snow leopard.",
+   "source": "Wildlife Institute of India, ENVIS Centre on Wildlife and Protected Areas, National Parks database",
+   "mapTopic": "np"
+  },
+  {
+   "id": "env-016",
+   "section": "pa",
+   "topic": "National parks and sanctuaries",
+   "pattern": "statements",
+   "difficulty": 2,
+   "stem": "Consider the following statements with reference to the Wild Life (Protection) Act, 1972:\n1. Grazing of livestock is not permitted inside a national park.\n2. Only the Central Government can declare an area to be a wildlife sanctuary.\n3. Conservation reserves and community reserves were added to the Act by an amendment in 2002.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 2 only",
+     "why": "Statement 2 is wrong: State Governments declare sanctuaries under Section 18. The Centre can also declare one under Section 38, so 'only' is wrong."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Statement 2 is wrong (see above), and statement 1 is correct."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Correct. Section 35(7) bars grazing in national parks. Sections 36A to 36D on conservation and community reserves came through the 2002 amendment."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Statement 2 is wrong: State Governments are the main authority for declaring sanctuaries."
+    }
+   ],
+   "answer": 2,
+   "card": "National park: no grazing, no private rights. Sanctuary: declared mostly by States; some uses can be regulated. Conservation and community reserves: 2002 amendment.",
+   "source": "Wild Life (Protection) Act, 1972, Sections 18, 35, 36A-36D and 38",
+   "mapTopic": "pacat",
+   "trap": "scope_swap"
+  },
+  {
+   "id": "env-017",
+   "section": "pa",
+   "topic": "Montreux Record",
+   "pattern": "statement_pair",
+   "difficulty": 2,
+   "stem": "Statement-I: Chilika Lake was once placed on the Montreux Record but has since been removed from it.\nStatement-II: Chilika Lake is the largest brackish water lagoon in Asia.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    {
+     "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+     "why": "Statement-II does not explain Statement-I. Chilika was removed in 2002 after restoration work, including a new mouth to the sea that improved water exchange and salinity, not because of its size."
+    },
+    {
+     "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+     "why": "Correct. Both are true. Chilika was added to the Montreux Record in 1993 and removed in 2002 after restoration; its size has nothing to do with that."
+    },
+    {
+     "text": "Statement-I is correct, but Statement-II is incorrect",
+     "why": "Statement-II is correct: Chilika is Asia's largest brackish water lagoon."
+    },
+    {
+     "text": "Statement-I is incorrect, but Statement-II is correct",
+     "why": "Statement-I is correct: Chilika left the Montreux Record in 2002."
+    }
+   ],
+   "answer": 1,
+   "card": "Montreux Record: Ramsar sites whose ecological character is under threat. Chilika was added in 1993 and removed in 2002 after restoration.",
+   "source": "Ramsar Convention Secretariat, Montreux Record; Chilika Development Authority",
+   "mapTopic": "ramsar"
+  },
+  {
+   "id": "env-018",
+   "section": "pa",
+   "topic": "Ramsar Convention",
+   "pattern": "how_many",
+   "difficulty": 1,
+   "stem": "Consider the following statements about the Ramsar Convention on Wetlands:\n1. It was signed in 1971 in the Iranian city of Ramsar.\n2. World Wetlands Day is observed on 2 February, the date the Convention was signed.\n3. It is administered by the United Nations Environment Programme.\n4. A wetland placed on the Montreux Record is removed from the List of Wetlands of International Importance.\nHow many of the statements given above are correct?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Statements 1 and 2 are both correct."
+    },
+    {
+     "text": "Only two",
+     "why": "Correct. Statements 1 and 2 are true. The Convention is not part of the UN system; its secretariat is hosted by IUCN in Gland, Switzerland. Montreux Record sites remain Ramsar sites; the record only flags them for priority attention."
+    },
+    {
+     "text": "Only three",
+     "why": "Statements 3 and 4 are both wrong."
+    },
+    {
+     "text": "All four",
+     "why": "Statement 3 is wrong (Ramsar is outside the UN system) and statement 4 is wrong (Montreux sites stay on the Ramsar List)."
+    }
+   ],
+   "answer": 1,
+   "card": "Ramsar: 2 Feb 1971, Iran; outside the UN system (secretariat hosted by IUCN, Gland). Montreux Record flags threatened sites; they stay Ramsar sites.",
+   "source": "Ramsar Convention Secretariat (ramsar.org)",
+   "mapTopic": "ramsar",
+   "trap": "scope_swap"
+  },
+  {
+   "id": "env-019",
+   "section": "law",
+   "topic": "Wild Life (Protection) Amendment Act, 2022",
+   "pattern": "statements",
+   "difficulty": 3,
+   "stem": "Consider the following statements about the Wild Life (Protection) Act, 1972, as amended in 2022:\n1. The number of schedules was reduced from six to four.\n2. The separate schedule listing vermin species was retained.\n3. A new schedule was added for specimens listed in the Appendices of CITES.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 3 only",
+     "why": "Correct. The Act now has two schedules for animals (one with a higher level of protection), one for plants and one for CITES-listed 'scheduled specimens'. The vermin schedule was removed."
+    },
+    {
+     "text": "2 only",
+     "why": "Statement 2 is wrong: the vermin schedule was removed. Statements 1 and 3 are correct."
+    },
+    {
+     "text": "1 and 2 only",
+     "why": "Statement 2 is wrong: the vermin schedule was dropped, and statement 3 is correct."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Statement 2 is wrong: the 2022 amendment removed the vermin schedule."
+    }
+   ],
+   "answer": 0,
+   "card": "WPA 2022: six schedules cut to four (two animal, one plant, one for CITES specimens); vermin schedule dropped; in force from 1 April 2023.",
+   "source": "Wild Life (Protection) Amendment Act, 2022 (No. 18 of 2022); PRS Legislative Research, Bill summary",
+   "mapTopic": "wpa",
+   "trap": "number_detail"
+  },
+  {
+   "id": "env-020",
+   "section": "law",
+   "topic": "National Green Tribunal",
+   "pattern": "how_many",
+   "difficulty": 2,
+   "stem": "Consider the following Acts:\n1. Water (Prevention and Control of Pollution) Act, 1974\n2. Air (Prevention and Control of Pollution) Act, 1981\n3. Environment (Protection) Act, 1986\n4. Biological Diversity Act, 2002\n5. Wild Life (Protection) Act, 1972\nHow many of the above are listed in Schedule I of the National Green Tribunal Act, 2010?",
+   "options": [
+    {
+     "text": "Only two",
+     "why": "Four of the five are in Schedule I."
+    },
+    {
+     "text": "Only three",
+     "why": "Four of the five are in Schedule I. Only the Wild Life (Protection) Act is missing."
+    },
+    {
+     "text": "Only four",
+     "why": "Correct. The Wild Life (Protection) Act is not in Schedule I, so the NGT does not hear civil cases arising only under it. Schedule I also lists the Water Cess Act, 1977, the Forest (Conservation) Act, 1980 and the Public Liability Insurance Act, 1991."
+    },
+    {
+     "text": "All five",
+     "why": "The Wild Life (Protection) Act, 1972 is not in Schedule I of the NGT Act."
+    }
+   ],
+   "answer": 2,
+   "card": "NGT Schedule I: Water, Water Cess, Forest Conservation, Air, Environment Protection, Public Liability Insurance, Biological Diversity Acts. Not the Wild Life Act.",
+   "source": "National Green Tribunal Act, 2010, Section 14 and Schedule I",
+   "mapTopic": "ngt",
+   "trap": "partially_true"
+  },
+  {
+   "id": "env-021",
+   "section": "law",
+   "topic": "Biological Diversity Act",
+   "pattern": "single",
+   "difficulty": 2,
+   "stem": "Under the Biological Diversity Act, 2002, which body, constituted by local bodies, is chiefly responsible for preparing People's Biodiversity Registers?",
+   "options": [
+    {
+     "text": "Biodiversity Management Committee",
+     "why": "Correct. Each local body constitutes a BMC, which documents local biological resources and knowledge in the People's Biodiversity Register."
+    },
+    {
+     "text": "National Biodiversity Authority",
+     "why": "The NBA, based in Chennai, is the national-level body. It regulates access to biological resources and approves benefit-sharing terms."
+    },
+    {
+     "text": "State Biodiversity Board",
+     "why": "The SBB advises the State Government and regulates commercial use by Indian entities. It does not prepare local registers."
+    },
+    {
+     "text": "Gram Sabha under the Forest Rights Act",
+     "why": "The Gram Sabha decides forest rights claims under a different law, the Forest Rights Act, 2006."
+    }
+   ],
+   "answer": 0,
+   "card": "Three tiers: National Biodiversity Authority (Chennai), State Biodiversity Boards, Biodiversity Management Committees. BMCs prepare People's Biodiversity Registers.",
+   "source": "Biological Diversity Act, 2002 (as amended in 2023), Sections 8, 22 and 41; Biological Diversity Rules, 2004",
+   "mapTopic": "bda",
+   "trap": "scope_swap"
+  },
+  {
+   "id": "env-022",
+   "section": "inst",
+   "topic": "Statutory environmental bodies",
+   "pattern": "pairs",
+   "difficulty": 3,
+   "stem": "Consider the following pairs:\nBody : Law under which it was set up\n1. National Biodiversity Authority : Biological Diversity Act, 2002\n2. National Tiger Conservation Authority : Wild Life (Protection) Act, 1972\n3. Central Pollution Control Board : Water (Prevention and Control of Pollution) Act, 1974\n4. Central Ground Water Authority : Environment (Protection) Act, 1986\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "All four pairs are correct."
+    },
+    {
+     "text": "Only two",
+     "why": "All four pairs are correct."
+    },
+    {
+     "text": "Only three",
+     "why": "All four are correct. Pair 4 is the less familiar one: the Central Ground Water Authority was constituted under Section 3(3) of the Environment (Protection) Act."
+    },
+    {
+     "text": "All four",
+     "why": "Correct. The NTCA came through the 2006 amendment to the Wild Life Act (Section 38L). The CPCB was first set up in 1974 under the Water Act and later given air functions. The CGWA was constituted under Section 3(3) of the Environment (Protection) Act."
+    }
+   ],
+   "answer": 3,
+   "card": "NBA: Biological Diversity Act. NTCA: Wild Life Act (2006 amendment). CPCB: Water Act 1974. CGWA: Environment (Protection) Act, Section 3(3).",
+   "source": "Biological Diversity Act, 2002, Section 8; Wild Life (Protection) Act, 1972, Section 38L; Water Act, 1974, Section 3; Environment (Protection) Act, 1986, Section 3(3)",
+   "mapTopic": "bodies",
+   "trap": "scope_swap"
+  },
+  {
+   "id": "env-023",
+   "section": "inst",
+   "topic": "Wildlife institutions",
+   "pattern": "statements",
+   "difficulty": 2,
+   "stem": "Consider the following statements:\n1. The National Board for Wild Life is chaired by the Prime Minister.\n2. The Wildlife Crime Control Bureau is a statutory body set up under the Wild Life (Protection) Act, 1972.\n3. Project Tiger was launched in 1983.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 2 only",
+     "why": "Correct. The Prime Minister chairs the NBWL (Section 5A). The WCCB was created by the 2006 amendment (Section 38Y). Project Tiger began in 1973, not 1983."
+    },
+    {
+     "text": "1 only",
+     "why": "Leaves out statement 2: the WCCB is a statutory body under the Wild Life Act."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Statement 3 is wrong: Project Tiger was launched in 1973. Statement 1 is correct."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Statement 3 is wrong: Project Tiger began in 1973."
+    }
+   ],
+   "answer": 0,
+   "card": "NBWL: chaired by the Prime Minister. NTCA and WCCB: statutory, via the 2006 Wild Life Act amendment. Project Tiger: 1973.",
+   "source": "Wild Life (Protection) Act, 1972, Sections 5A and 38Y; NTCA, history of Project Tiger",
+   "mapTopic": "wlinst",
+   "trap": "chronology"
+  },
+  {
+   "id": "env-024",
+   "section": "cc",
+   "topic": "Ozone layer and Kigali Amendment",
+   "pattern": "statements",
+   "difficulty": 2,
+   "stem": "Consider the following statements:\n1. The Kigali Amendment to the Montreal Protocol aims to phase down the production and use of hydrofluorocarbons (HFCs).\n2. HFCs were brought under the Montreal Protocol because they deplete the ozone layer.\n3. India has ratified the Kigali Amendment.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 2 only",
+     "why": "Statement 2 is wrong. HFCs do not deplete ozone; they were added because they are powerful greenhouse gases."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Statement 2 is wrong, and statement 1 is correct."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Correct. HFCs replaced ozone-depleting CFCs and HCFCs but trap heat strongly, so Kigali (2016) targets them for climate reasons. India ratified the amendment in 2021."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Statement 2 is wrong: HFCs are ozone-safe."
+    }
+   ],
+   "answer": 2,
+   "card": "Kigali Amendment (2016): phase-down of HFCs, which are ozone-safe but potent greenhouse gases. India ratified in 2021; its freeze year is 2028.",
+   "source": "UNEP Ozone Secretariat; PIB, Cabinet approval for ratification of the Kigali Amendment (August 2021)",
+   "mapTopic": "ozone",
+   "trap": "partially_true"
+  },
+  {
+   "id": "env-025",
+   "section": "cc",
+   "topic": "Chemicals and waste conventions",
+   "pattern": "pairs",
+   "difficulty": 3,
+   "stem": "Consider the following pairs:\nConvention : Main subject\n1. Basel Convention : Transboundary movement of hazardous wastes\n2. Rotterdam Convention : Persistent organic pollutants\n3. Stockholm Convention : Prior informed consent for trade in hazardous chemicals\n4. Minamata Convention : Lead in paints\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Correct. Only pair 1 is right. Rotterdam deals with prior informed consent, Stockholm with persistent organic pollutants, and Minamata with mercury."
+    },
+    {
+     "text": "Only two",
+     "why": "Only pair 1 is correct. Pairs 2 and 3 swap the Rotterdam and Stockholm subjects."
+    },
+    {
+     "text": "Only three",
+     "why": "Only pair 1 is correct."
+    },
+    {
+     "text": "All four",
+     "why": "Three pairs are wrong. Minamata covers mercury, not lead."
+    }
+   ],
+   "answer": 0,
+   "card": "Basel: hazardous waste movement. Rotterdam: prior informed consent. Stockholm: persistent organic pollutants. Minamata: mercury.",
+   "source": "UNEP, Secretariat of the Basel, Rotterdam and Stockholm Conventions; Minamata Convention on Mercury",
+   "mapTopic": "chem",
+   "trap": "similar_names"
+  },
+  {
+   "id": "env-026",
+   "section": "cc",
+   "topic": "Paris Agreement",
+   "pattern": "how_many",
+   "difficulty": 3,
+   "stem": "Consider the following statements about the Paris Agreement:\n1. Each Party is to communicate a nationally determined contribution (NDC) every five years.\n2. A global stocktake of collective progress is held every five years, the first having concluded in 2023.\n3. It fixes legally binding emission reduction targets for each developed country, as the Kyoto Protocol did.\n4. Its goal is to hold warming well below 2°C above pre-industrial levels while pursuing efforts to limit it to 1.5°C.\nHow many of the statements given above are correct?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Three statements are correct."
+    },
+    {
+     "text": "Only two",
+     "why": "Three statements are correct."
+    },
+    {
+     "text": "Only three",
+     "why": "Correct. Statement 3 is wrong. Under Paris, each country sets its own target in its NDC. Kyoto set binding quantified targets for developed (Annex I) countries."
+    },
+    {
+     "text": "All four",
+     "why": "Statement 3 is wrong: Paris targets are nationally determined, not assigned."
+    }
+   ],
+   "answer": 2,
+   "card": "Paris (2015, in force 2016): NDCs every 5 years, global stocktake every 5 years (first 2023), well below 2°C, aim 1.5°C. Targets are self-set.",
+   "source": "UNFCCC, Paris Agreement, Articles 2, 4 and 14",
+   "mapTopic": "unfccc",
+   "trap": "scope_swap"
+  },
+  {
+   "id": "env-027",
+   "section": "cc",
+   "topic": "CITES",
+   "pattern": "statement_pair",
+   "difficulty": 3,
+   "stem": "Statement-I: Listing a species in Appendix III of CITES requires a two-thirds majority vote at the Conference of the Parties.\nStatement-II: A Party can, on its own, list in Appendix III a species that it already regulates and for which it needs other countries' cooperation to control trade.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    {
+     "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+     "why": "Statement-I is incorrect."
+    },
+    {
+     "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+     "why": "Statement-I is incorrect."
+    },
+    {
+     "text": "Statement-I is correct, but Statement-II is incorrect",
+     "why": "It is the other way round: Statement-I is incorrect and Statement-II is correct."
+    },
+    {
+     "text": "Statement-I is incorrect, but Statement-II is correct",
+     "why": "Correct. Appendix III listings are made unilaterally by a Party. Amendments to Appendices I and II need a two-thirds majority of Parties present and voting at a Conference of the Parties."
+    }
+   ],
+   "answer": 3,
+   "card": "CITES Appendix III: listed by one Party alone. Changes to Appendices I and II need a two-thirds vote at the CoP.",
+   "source": "Convention on International Trade in Endangered Species (CITES), Articles II, XV and XVI",
+   "mapTopic": "cites"
+  },
+  {
+   "id": "env-028",
+   "section": "cc",
+   "topic": "Convention on Biological Diversity",
+   "pattern": "how_many",
+   "difficulty": 2,
+   "stem": "Consider the following:\n1. Cartagena Protocol\n2. Nagoya Protocol\n3. Kyoto Protocol\n4. Montreal Protocol\n5. Kunming-Montreal Global Biodiversity Framework\nHow many of the above were adopted under the Convention on Biological Diversity?",
+   "options": [
+    {
+     "text": "Only two",
+     "why": "Three of the five were adopted under the CBD."
+    },
+    {
+     "text": "Only three",
+     "why": "Correct. Cartagena (biosafety of living modified organisms, 2000), Nagoya (access and benefit sharing, 2010) and the Kunming-Montreal framework (COP15, 2022) belong to the CBD. Kyoto belongs to the UNFCCC, and the Montreal Protocol to the Vienna Convention on the ozone layer."
+    },
+    {
+     "text": "Only four",
+     "why": "Kyoto and Montreal are both outside the CBD."
+    },
+    {
+     "text": "All five",
+     "why": "Kyoto (climate) and Montreal (ozone) are not CBD instruments."
+    }
+   ],
+   "answer": 1,
+   "card": "CBD (1992): Cartagena Protocol (biosafety), Nagoya Protocol (access and benefit sharing), Kunming-Montreal framework (2022, '30 by 30').",
+   "source": "Secretariat of the Convention on Biological Diversity (cbd.int)",
+   "mapTopic": "cbd",
+   "trap": "similar_names"
+  },
+  {
+   "id": "env-029",
+   "section": "cc",
+   "topic": "UN Convention to Combat Desertification",
+   "pattern": "single",
+   "difficulty": 1,
+   "stem": "In 2019, India hosted at Greater Noida the fourteenth Conference of the Parties (COP14) of which one of the following conventions?",
+   "options": [
+    {
+     "text": "United Nations Framework Convention on Climate Change",
+     "why": "India hosted UNFCCC COP8, in New Delhi in 2002."
+    },
+    {
+     "text": "Convention on Biological Diversity",
+     "why": "India hosted CBD COP11, in Hyderabad in 2012."
+    },
+    {
+     "text": "Convention on Migratory Species",
+     "why": "India hosted CMS COP13, at Gandhinagar in February 2020."
+    },
+    {
+     "text": "United Nations Convention to Combat Desertification",
+     "why": "Correct. At UNCCD COP14 India raised its target for restoring degraded land to 26 million hectares by 2030."
+    }
+   ],
+   "answer": 3,
+   "card": "India hosted: UNFCCC COP8 (Delhi, 2002), CBD COP11 (Hyderabad, 2012), UNCCD COP14 (Greater Noida, 2019), CMS COP13 (Gandhinagar, 2020).",
+   "source": "UNCCD (unccd.int), COP14; PIB releases, September 2019",
+   "mapTopic": "unccd",
+   "trap": "chronology"
+  },
+  {
+   "id": "env-030",
+   "section": "pol",
+   "topic": "Air Quality Index",
+   "pattern": "how_many",
+   "difficulty": 2,
+   "stem": "Consider the following:\n1. Ammonia\n2. Lead\n3. Carbon dioxide\n4. Ozone\nHow many of the above are among the pollutants used to calculate India's National Air Quality Index?",
+   "options": [
+    {
+     "text": "Only one",
+     "why": "Three of the four are AQI pollutants."
+    },
+    {
+     "text": "Only two",
+     "why": "Three of the four are AQI pollutants. Ammonia and lead are both included."
+    },
+    {
+     "text": "Only three",
+     "why": "Correct. The AQI uses eight pollutants: PM10, PM2.5, nitrogen dioxide, sulphur dioxide, carbon monoxide, ozone, ammonia and lead. Carbon dioxide is not one of them."
+    },
+    {
+     "text": "All four",
+     "why": "Carbon dioxide is a greenhouse gas but is not used in the AQI."
+    }
+   ],
+   "answer": 2,
+   "card": "AQI pollutants (8): PM10, PM2.5, NO2, SO2, CO, O3, NH3, lead. CO2 is not included.",
+   "source": "Central Pollution Control Board, National Air Quality Index (2014)",
+   "mapTopic": "air",
+   "trap": "partially_true"
+  },
+  {
+   "id": "env-031",
+   "section": "pol",
+   "topic": "Biomagnification",
+   "pattern": "statement_pair",
+   "difficulty": 2,
+   "stem": "Statement-I: Large predatory fish such as tuna usually carry a higher concentration of mercury in their tissues than small plankton-eating fish.\nStatement-II: Methylmercury is not easily broken down or excreted, so its concentration rises at each step up a food chain.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    {
+     "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+     "why": "Correct. Both are true, and Statement-II gives the reason: methylmercury persists and is passed up the food chain, so top predators collect the most. This is biomagnification."
+    },
+    {
+     "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+     "why": "Statement-II is exactly the reason for Statement-I."
+    },
+    {
+     "text": "Statement-I is correct, but Statement-II is incorrect",
+     "why": "Statement-II is correct: methylmercury persists in the body and builds up along food chains."
+    },
+    {
+     "text": "Statement-I is incorrect, but Statement-II is correct",
+     "why": "Statement-I is correct: predatory fish carry more mercury than small fish."
+    }
+   ],
+   "answer": 0,
+   "card": "Biomagnification: persistent toxins (methylmercury, DDT) concentrate at each trophic level, so top predators carry the most.",
+   "source": "WHO, Mercury and health fact sheet; NCERT Class XII Biology (2006 edition), chapter 'Environmental Issues'",
+   "mapTopic": "biomag"
+  },
+  {
+   "id": "env-032",
+   "section": "pol",
+   "topic": "Eutrophication",
+   "pattern": "statements",
+   "difficulty": 1,
+   "stem": "Consider the following statements:\n1. A high Biochemical Oxygen Demand (BOD) in a water body indicates a high level of organic pollution.\n2. Run-off of nitrates and phosphates from farms can cause algal blooms in lakes.\n3. Decomposition of dead algae by bacteria lowers the dissolved oxygen in water, which can kill fish.\nWhich of the statements given above are correct?",
+   "options": [
+    {
+     "text": "1 and 2 only",
+     "why": "Leaves out statement 3, which is also correct."
+    },
+    {
+     "text": "2 and 3 only",
+     "why": "Leaves out statement 1. BOD rises with the amount of organic matter microbes must break down."
+    },
+    {
+     "text": "1 and 3 only",
+     "why": "Leaves out statement 2. Nutrient run-off is the main cause of eutrophication."
+    },
+    {
+     "text": "1, 2 and 3",
+     "why": "Correct. All three describe how organic and nutrient pollution starves water of oxygen."
+    }
+   ],
+   "answer": 3,
+   "card": "More organic waste = higher BOD = less dissolved oxygen. Nutrient run-off causes algal blooms; their decay starves fish of oxygen.",
+   "source": "NCERT Class XII Biology (2006 edition), chapter 'Environmental Issues' (Water pollution)",
+   "mapTopic": "water"
+  }
+ ]
+}

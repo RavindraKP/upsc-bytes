@@ -302,7 +302,7 @@
           "why": "Typhoid is not zoonotic: Salmonella Typhi has no animal reservoir and spreads through food and water contaminated by human faeces."
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "card": "Zoonoses: Nipah, rabies, KFD (monkey fever), leptospirosis. Typhoid spreads only among humans.",
       "source": "WHO fact sheet on zoonoses; US CDC, About Kyasanur Forest Disease",
       "mapTopic": "infd"
@@ -544,7 +544,7 @@
           "why": "Statements 3 and 4 are wrong."
         }
       ],
-      "answer": 3,
+      "answer": 1,
       "card": "CRISPR-Cas9: bacterial defence system; guide RNA directs Cas9. India (2022) exempts only SDN-1 and SDN-2 plants without foreign DNA.",
       "source": "Department of Biotechnology, SOPs for Regulatory Review of Genome Edited Plants under SDN-1 and SDN-2 Categories (2022)",
       "mapTopic": "gedit",
@@ -667,7 +667,7 @@
           "why": "Correct. Agni is a series of surface-to-surface ballistic missiles, Akash a surface-to-air missile, Nag an anti-tank guided missile, and Astra a beyond-visual-range air-to-air missile for fighter aircraft."
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "card": "Agni: surface-to-surface ballistic. Akash: surface-to-air. Nag: anti-tank. Astra: air-to-air beyond visual range.",
       "source": "DRDO, Astra and other missile system pages",
       "mapTopic": "msl"
@@ -728,7 +728,7 @@
           "why": "Thorium-232 is fertile, and the PFBR uses liquid sodium coolant."
         }
       ],
-      "answer": 3,
+      "answer": 1,
       "card": "Stage 1: PHWR, natural U. Stage 2: fast breeders, Pu (PFBR, sodium-cooled). Stage 3: thorium (fertile Th-232 to fissile U-233).",
       "source": "Department of Atomic Energy, press release on PFBR first criticality (April 2026)",
       "mapTopic": "nprog",
@@ -789,7 +789,7 @@
           "why": "Statement 3 is wrong: quantum computers are suited to specific problems, not all tasks."
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "card": "Qubits use superposition and entanglement. QKD detects eavesdropping. Quantum computers help specific problems, not all tasks.",
       "source": "Department of Science and Technology, National Quantum Mission",
       "mapTopic": "qt",
@@ -820,7 +820,7 @@
           "why": "Bluetooth is short-range, and higher-frequency bands cover less area per tower."
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "card": "Higher frequency: more capacity, shorter range. Optical fibre: total internal reflection. Li-Fi: visible light. Bluetooth: short range.",
       "source": "NCERT Class XII Physics, 'Ray Optics and Optical Instruments'; TRAI consultation papers on 5G spectrum",
       "mapTopic": "tel"
@@ -942,7 +942,7 @@
           "why": "Statements 2, 3 and 4 are wrong."
         }
       ],
-      "answer": 3,
+      "answer": 0,
       "card": "Acid rain: pH below 5.6. Toothpaste: basic. Bleaching powder: CaOCl2. Plaster of Paris: hemihydrate; gypsum: dihydrate.",
       "source": "NCERT Class X Science, 'Acids, Bases and Salts'",
       "mapTopic": "chem",
