@@ -1,0 +1,578 @@
+{
+  "subject": "culture",
+  "subjectName": "Art and Culture",
+  "sections": [
+    { "id": "as", "name": "Architecture and sculpture", "weight": 0.28 },
+    { "id": "pc", "name": "Painting and crafts", "weight": 0.12 },
+    { "id": "pa", "name": "Performing arts", "weight": 0.18 },
+    { "id": "lp", "name": "Literature and scripts", "weight": 0.08 },
+    { "id": "rp", "name": "Religion and philosophy", "weight": 0.2 },
+    { "id": "fc", "name": "Festivals and institutions", "weight": 0.04 },
+    { "id": "uh", "name": "UNESCO heritage of India", "weight": 0.1 }
+  ],
+  "patterns": [
+    { "id": "single", "name": "Single fact" },
+    { "id": "statements", "name": "Which statements are correct" },
+    { "id": "how_many", "name": "How many of the above" },
+    { "id": "pairs", "name": "Matched pairs" },
+    { "id": "statement_pair", "name": "Statement I and Statement II" }
+  ],
+  "questions": [
+    {
+      "id": "cul-001",
+      "section": "as",
+      "topic": "Mauryan art",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The abacus of the Lion Capital of Sarnath carries four animals separated by wheels. Which of the following sets correctly names them?",
+      "options": [
+        { "text": "Elephant, bull, horse and lion", "why": "Correct. These four animals alternate with wheels (chakras) on the round abacus, below the four lions seated back to back." },
+        { "text": "Elephant, bull, horse and deer", "why": "The deer is linked with Sarnath because the first sermon was given in a deer park, but it is not on the abacus." },
+        { "text": "Lion, peacock, bull and elephant", "why": "The peacock is not on the abacus. It is often linked to the Mauryas by name, which makes it a tempting distractor." },
+        { "text": "Horse, deer, elephant and boar", "why": "Neither the deer nor the boar appears on the abacus." }
+      ],
+      "answer": 0,
+      "card": "Sarnath Lion Capital abacus: elephant, bull, horse, lion, separated by wheels. Four lions above. Adopted as State Emblem on 26 Jan 1950.",
+      "source": "NCERT Class XI, An Introduction to Indian Art Part I, Ch. 3 (Mauryan Art)",
+      "mapTopic": "maur"
+    },
+    {
+      "id": "cul-002",
+      "section": "as",
+      "topic": "Temple architecture styles",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following features:\n1. A curvilinear tower (rekha-prasada shikhara) rising above the sanctum\n2. A tower over the sanctum rising in stepped, pyramid-like storeys\n3. Massive gateway towers (gopurams) in the enclosure wall that dominate the complex\n4. A ribbed, disc-like stone (amalaka) crowning the tower\nHow many of the above are typical of the Nagara style of temple architecture?",
+      "options": [
+        { "text": "Only one", "why": "Two features, 1 and 4, are typical of Nagara." },
+        { "text": "Only two", "why": "Correct. The curvilinear shikhara and the amalaka mark the Nagara style. The stepped pyramidal vimana and towering gopurams belong to the Dravida style." },
+        { "text": "Only three", "why": "Features 2 and 3 are Dravida features, so only two fit Nagara." },
+        { "text": "All four", "why": "The stepped vimana and dominant gopurams are hallmarks of the Dravida style, not Nagara." }
+      ],
+      "answer": 1,
+      "card": "Nagara: curvilinear shikhara topped by amalaka and kalasha. Dravida: pyramidal vimana, enclosure wall, gopurams.",
+      "source": "NCERT Class XI, An Introduction to Indian Art Part I, Ch. 6 (Temple Architecture and Sculpture)",
+      "mapTopic": "temple",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "cul-003",
+      "section": "as",
+      "topic": "South Indian temples",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nTemple : Dynasty that built it\n1. Kailasanatha temple, Kanchipuram : Pallava\n2. Brihadeshwara temple, Thanjavur : Chola\n3. Hoysaleswara temple, Halebidu : Chalukyas of Badami\n4. Virupaksha temple, Pattadakal : Rashtrakuta\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Pairs 1 and 2 are both correct." },
+        { "text": "Only two", "why": "Correct. Pair 3 is wrong: the Halebidu temple was built under the Hoysalas. Pair 4 is wrong: the Pattadakal Virupaksha temple was built by Queen Lokamahadevi of the Chalukyas of Badami." },
+        { "text": "Only three", "why": "Pairs 3 and 4 are both wrong." },
+        { "text": "All four", "why": "Halebidu is Hoysala work and Pattadakal's Virupaksha is Chalukya work." }
+      ],
+      "answer": 1,
+      "card": "Kailasanatha, Kanchipuram = Pallava (Rajasimha). Kailasa, Ellora = Rashtrakuta. Virupaksha, Pattadakal = Chalukya. Virupaksha, Hampi = Vijayanagara.",
+      "source": "NCERT Class XI, An Introduction to Indian Art Part I, Ch. 6; UNESCO World Heritage List, Group of Monuments at Pattadakal",
+      "mapTopic": "sotemp",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-004",
+      "section": "as",
+      "topic": "Post-Mauryan sculpture",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about early schools of sculpture:\n1. The Gandhara school worked largely in grey schist and stucco.\n2. The Mathura school mainly used spotted red sandstone.\n3. The Mathura school produced images only of Buddhist subjects.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Correct. Gandhara used grey schist and stucco; Mathura used spotted red sandstone. Statement 3 fails because Mathura also made Jain and Brahmanical images." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong. Mathura sculptors made Jain tirthankaras and Hindu deities as well as Buddhas." },
+        { "text": "1 and 3 only", "why": "Statement 3 is wrong, and statement 2 is correct." },
+        { "text": "1, 2 and 3", "why": "The word 'only' makes statement 3 wrong. Mathura served Buddhist, Jain and Brahmanical patrons." }
+      ],
+      "answer": 0,
+      "card": "Gandhara: grey schist and stucco, Hellenistic influence. Mathura: spotted red sandstone, indigenous, Buddhist, Jain and Brahmanical images.",
+      "source": "NCERT Class XI, An Introduction to Indian Art Part I, Ch. 4 (Post-Mauryan Trends in Indian Art and Architecture)",
+      "mapTopic": "sculp",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "cul-005",
+      "section": "as",
+      "topic": "North and East Indian temples",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: The Sun Temple at Konark is conceived as a giant chariot of the Sun god, with carved stone wheels and horses.\nStatement-II: The Konark temple was built in the 13th century under Narasimhadeva I of the Eastern Ganga dynasty.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Who built the temple and when does not explain why it takes the form of a chariot. The chariot form comes from the Sun god's mythology." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Correct. Both are true. The chariot design reflects the Sun god riding across the sky, not the identity of the builder." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct: Narasimhadeva I of the Eastern Gangas built Konark in the 13th century." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct: the temple has twelve pairs of carved wheels and is drawn by stone horses." }
+      ],
+      "answer": 1,
+      "card": "Konark Sun Temple: 13th century, Narasimhadeva I, Eastern Ganga dynasty; designed as the Sun god's chariot. World Heritage Site since 1984.",
+      "source": "UNESCO World Heritage List, Sun Temple, Konârak; NCERT Class XI, An Introduction to Indian Art Part I, Ch. 6",
+      "mapTopic": "notemp"
+    },
+    {
+      "id": "cul-006",
+      "section": "as",
+      "topic": "Rock-cut caves",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Barabar hill caves were dedicated to ascetics of the Ajivika sect.\n2. The Ellora caves include Buddhist, Brahmanical and Jain excavations.\n3. The central sculpture of the main cave at Elephanta shows a three-headed form of Shiva.\n4. All the Ajanta caves were excavated in the 5th century CE.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Three statements are correct." },
+        { "text": "Only two", "why": "Statements 1, 2 and 3 are all correct." },
+        { "text": "Only three", "why": "Correct. Statement 4 is wrong. Ajanta was cut in two phases: about the 2nd to 1st century BCE, and again in the 5th to 6th century CE under the Vakatakas." },
+        { "text": "All four", "why": "Statement 4 is wrong because the earliest Ajanta caves are several centuries older than the 5th century CE." }
+      ],
+      "answer": 2,
+      "card": "Ajanta: two phases, 2nd–1st c BCE (Satavahana era) and 5th–6th c CE (Vakataka). Barabar: Ajivikas. Ellora: three faiths. Elephanta: Maheshmurti.",
+      "source": "UNESCO World Heritage List, Ajanta Caves; NCERT Class XI, An Introduction to Indian Art Part I, Ch. 3 and 5",
+      "mapTopic": "cave",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "cul-007",
+      "section": "as",
+      "topic": "Indo-Islamic architecture",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The Qutb Minar was begun by Qutbuddin Aibak and completed by Iltutmish.\n2. The Alai Darwaza was built by Alauddin Khalji as a gateway to the Quwwat-ul-Islam mosque complex.\n3. Humayun's tomb stands in a charbagh garden and was built under the patronage of his widow.\n4. The Buland Darwaza at Fatehpur Sikri was built by Shah Jahan.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Leaves out statement 3, which is also correct." },
+        { "text": "3 and 4 only", "why": "Statement 4 is wrong and statements 1 and 2 are correct." },
+        { "text": "1, 2 and 4 only", "why": "Statement 4 is wrong. Buland Darwaza was built by Akbar." },
+        { "text": "1, 2 and 3 only", "why": "Correct. Statement 4 is wrong: Akbar built the Buland Darwaza to mark his Gujarat campaign. Fatehpur Sikri was Akbar's city." }
+      ],
+      "answer": 3,
+      "card": "Qutb Minar: Aibak began, Iltutmish completed. Alai Darwaza: Alauddin Khalji. Humayun's tomb: first garden-tomb on the subcontinent. Buland Darwaza: Akbar.",
+      "source": "UNESCO World Heritage List, Qutb Minar and its Monuments, Delhi; Humayun's Tomb, Delhi; Fatehpur Sikri",
+      "mapTopic": "islam",
+      "trap": "chronology"
+    },
+    {
+      "id": "cul-008",
+      "section": "as",
+      "topic": "Chola bronzes",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Chola bronze image of Shiva as Nataraja:\n1. Such images were cast by the lost-wax process.\n2. Shiva's right foot rests on a dwarf figure, Apasmara, who stands for ignorance.\n3. Shiva's upper right hand holds a flame.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Statements 1 and 2 are both correct." },
+        { "text": "Only two", "why": "Correct. Statement 3 is wrong: the upper right hand holds the damaru (drum), and the upper left hand holds the flame." },
+        { "text": "All three", "why": "Statement 3 swaps the hands. The drum is in the upper right hand; the fire is in the upper left." },
+        { "text": "None", "why": "Statements 1 and 2 are correct." }
+      ],
+      "answer": 1,
+      "card": "Nataraja: upper right hand drum (creation), upper left hand fire (destruction), right foot on Apasmara (ignorance). Cast by lost-wax.",
+      "source": "NCERT Class XI, An Introduction to Indian Art Part I, Ch. 7 (Indian Bronze Sculpture)",
+      "mapTopic": "bronze",
+      "trap": "partially_true"
+    },
+    {
+      "id": "cul-009",
+      "section": "pc",
+      "topic": "Folk painting",
+      "pattern": "pairs",
+      "difficulty": 1,
+      "stem": "Consider the following pairs:\nPainting tradition : State\n1. Madhubani : Bihar\n2. Warli : Maharashtra\n3. Phad : Andhra Pradesh\n4. Kalamkari : Andhra Pradesh\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Three pairs are correct." },
+        { "text": "Only two", "why": "Pairs 1, 2 and 4 are all correct." },
+        { "text": "Only three", "why": "Correct. Pair 3 is wrong: Phad is a long painted scroll tradition of Rajasthan, used in narrating the tales of folk deities such as Pabuji." },
+        { "text": "All four", "why": "Phad belongs to Rajasthan, not Andhra Pradesh." }
+      ],
+      "answer": 2,
+      "card": "Phad: Rajasthan scroll painting. Madhubani: Mithila, Bihar. Warli: Maharashtra. Kalamkari: Srikalahasti and Machilipatnam, Andhra Pradesh.",
+      "source": "Ministry of Culture and CCRT, folk and tribal painting traditions of India",
+      "mapTopic": "folk"
+    },
+    {
+      "id": "cul-010",
+      "section": "pc",
+      "topic": "Miniature painting",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Pala-era manuscript painting illustrated Buddhist texts on palm leaf.\n2. The Kishangarh school is known for the stylised female figure often called Bani Thani.\n3. Basohli is a school of Pahari painting.\n4. Mughal painting began under Babur, who brought the Persian masters Mir Sayyid Ali and Abdus Samad to India.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Leaves out statement 3, which is correct." },
+        { "text": "2 and 4 only", "why": "Statement 4 is wrong, and statements 1 and 3 are correct." },
+        { "text": "1, 3 and 4 only", "why": "Statement 4 is wrong, and statement 2 is correct." },
+        { "text": "1, 2 and 3 only", "why": "Correct. Statement 4 is wrong: Humayun, not Babur, brought Mir Sayyid Ali and Abdus Samad from the Safavid court. The atelier grew under Akbar." }
+      ],
+      "answer": 3,
+      "card": "Mir Sayyid Ali and Abdus Samad came with Humayun; Akbar's atelier produced the Hamzanama. Basohli, Guler, Kangra = Pahari. Bani Thani = Kishangarh.",
+      "source": "NCERT Class XII, An Introduction to Indian Art Part II, Ch. 1 to 4 (Manuscript, Rajasthani, Mughal and Pahari painting)",
+      "mapTopic": "mini",
+      "trap": "chronology"
+    },
+    {
+      "id": "cul-011",
+      "section": "pc",
+      "topic": "Modern Indian art",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The painting 'Bharat Mata', showing a saffron-clad woman with four arms holding a book, sheaves of paddy, a white cloth and a rosary, was painted by:",
+      "options": [
+        { "text": "Nandalal Bose", "why": "Nandalal Bose was Abanindranath's student. He is known for the illustrations in the original manuscript of the Constitution." },
+        { "text": "Raja Ravi Varma", "why": "Ravi Varma worked in European-style oils and is known for mythological figures, but he did not paint this work." },
+        { "text": "Amrita Sher-Gil", "why": "Sher-Gil painted modern works such as 'Three Girls'. She did not paint 'Bharat Mata'." },
+        { "text": "Abanindranath Tagore", "why": "Correct. Abanindranath Tagore, the leading figure of the Bengal School, painted 'Bharat Mata' in about 1905, during the Swadeshi period." }
+      ],
+      "answer": 3,
+      "card": "Abanindranath Tagore: 'Bharat Mata' (c. 1905), Bengal School. Nandalal Bose: illustrations in the Constitution manuscript.",
+      "source": "NCERT Class XII, An Introduction to Indian Art Part II, Ch. 6 (The Modern Indian Art)",
+      "mapTopic": "modart"
+    },
+    {
+      "id": "cul-012",
+      "section": "pc",
+      "topic": "Crafts",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Bidriware is metal ware from Bidar in Karnataka, with silver inlaid on a blackened alloy.\n2. Dhokra is a craft of casting non-ferrous metal by the lost-wax process.\n3. Pochampally ikat is a woven textile tradition of Telangana.\n4. Channapatna lacquered wooden toys are a craft of Tamil Nadu.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Three statements are correct." },
+        { "text": "Only two", "why": "Statements 1, 2 and 3 are all correct." },
+        { "text": "Only three", "why": "Correct. Statement 4 is wrong: Channapatna is a town in Karnataka, near Bengaluru." },
+        { "text": "All four", "why": "Channapatna toys come from Karnataka, not Tamil Nadu." }
+      ],
+      "answer": 2,
+      "card": "Bidriware and Channapatna toys: Karnataka. Pochampally ikat: Telangana. Dhokra: lost-wax metal casting in eastern and central India.",
+      "source": "Development Commissioner (Handicrafts), Ministry of Textiles; Geographical Indications Registry",
+      "mapTopic": "craft"
+    },
+    {
+      "id": "cul-013",
+      "section": "pa",
+      "topic": "Classical dance",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Sattriya developed in the Vaishnava monasteries of Assam that grew from the teachings of Srimanta Sankaradeva.\n2. Mohiniyattam is traditionally a solo dance performed by women, with the graceful lasya element prominent.\n3. Kathakali has traditionally been performed by women.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Correct. Statement 3 is wrong: Kathakali was traditionally an all-male form, with men playing female roles too." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct." },
+        { "text": "1 and 3 only", "why": "Statement 3 is wrong, and statement 2 is correct." },
+        { "text": "1, 2 and 3", "why": "Kathakali's tradition is all-male. Women have performed it only in recent decades." }
+      ],
+      "answer": 0,
+      "card": "Sattriya: Assam, Sankaradeva's sattras, recognised as classical by Sangeet Natak Akademi in 2000. Mohiniyattam: women, lasya. Kathakali: traditionally all-male.",
+      "source": "Sangeet Natak Akademi, classical dance forms; CCRT, Indian classical dances",
+      "mapTopic": "cdance"
+    },
+    {
+      "id": "cul-014",
+      "section": "pa",
+      "topic": "Folk dances",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nPerforming tradition : State\n1. Lavani : Maharashtra\n2. Garba : Rajasthan\n3. Hojagiri : Nagaland\n4. Thang-ta : Mizoram\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Correct. Only pair 1 is right. Garba belongs to Gujarat, Hojagiri to the Reang (Bru) community of Tripura, and Thang-ta is a martial art of Manipur." },
+        { "text": "Only two", "why": "Only Lavani is correctly matched." },
+        { "text": "Only three", "why": "Pairs 2, 3 and 4 are all wrong." },
+        { "text": "All four", "why": "Garba is Gujarati, Hojagiri is from Tripura and Thang-ta is from Manipur." }
+      ],
+      "answer": 0,
+      "card": "Lavani: Maharashtra. Garba: Gujarat. Hojagiri: Reang (Bru) of Tripura. Thang-ta: Manipuri martial art.",
+      "source": "Ministry of Culture, Zonal Cultural Centres; CCRT, folk dances of India",
+      "mapTopic": "fdance",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-015",
+      "section": "pa",
+      "topic": "Hindustani music",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Which form of Hindustani vocal music is considered the oldest surviving one, is sung in four parts (sthayi, antara, sanchari and abhog), and is closely associated with the Dagar family?",
+      "options": [
+        { "text": "Dhrupad", "why": "Correct. Dhrupad is the oldest surviving form of Hindustani vocal music, austere and devotional, with four sections. The Dagars are its best-known lineage." },
+        { "text": "Khayal", "why": "Khayal is later and more flexible, with two parts (sthayi and antara) and room for improvisation." },
+        { "text": "Thumri", "why": "Thumri is a light-classical, romantic form linked with Lucknow and Banaras." },
+        { "text": "Tappa", "why": "Tappa grew from the songs of camel drivers in Punjab and is known for quick, rolling phrases." }
+      ],
+      "answer": 0,
+      "card": "Dhrupad: oldest Hindustani vocal form, four parts, Dagar lineage. Khayal: two parts, improvisational. Thumri: light-classical. Tappa: Punjab origin.",
+      "source": "CCRT, Hindustani music forms; NCERT Class XI, Living Craft Traditions of India / Fine Arts",
+      "mapTopic": "hmusic"
+    },
+    {
+      "id": "cul-016",
+      "section": "pa",
+      "topic": "Carnatic music",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: Most of Muthuswami Dikshitar's compositions are in Sanskrit.\nStatement-II: Dikshitar spent several years in Varanasi, where he was exposed to Hindustani music.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "His stay in Varanasi shaped his musical ideas, not his choice of language. Sanskrit was the language of his learned, temple-centred tradition." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Correct. Both facts are true, but exposure to Hindustani music does not explain why he composed in Sanskrit." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct: Dikshitar lived in Varanasi for some years in his youth." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct: Dikshitar composed mainly in Sanskrit, unlike Tyagaraja, who composed mainly in Telugu." }
+      ],
+      "answer": 1,
+      "card": "Carnatic Trinity: Tyagaraja (mostly Telugu), Muthuswami Dikshitar (mostly Sanskrit, Varanasi stay), Syama Sastri. Purandaradasa: 'father' of Carnatic music.",
+      "source": "CCRT, Carnatic music; Sangeet Natak Akademi resources",
+      "mapTopic": "cmusic"
+    },
+    {
+      "id": "cul-017",
+      "section": "pa",
+      "topic": "Musical instruments",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nInstrument : Class in the traditional fourfold scheme\n1. Sarangi : Tata vadya (stringed)\n2. Nadaswaram : Sushira vadya (wind)\n3. Pung : Avanaddha vadya (membrane drum)\n4. Jaltarang : Ghana vadya (solid struck)\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "All four pairs are correct." },
+        { "text": "Only two", "why": "All four pairs are correct." },
+        { "text": "Only three", "why": "All four pairs are correct. A common slip is to treat the jaltarang as a wind or water instrument; its bowls are struck, so it is ghana." },
+        { "text": "All four", "why": "Correct. Sarangi is bowed but stringed (tata); nadaswaram is a reed wind instrument; pung is the Manipuri drum; jaltarang uses struck bowls (ghana)." }
+      ],
+      "answer": 3,
+      "card": "Natya Shastra scheme: tata (strings), sushira (wind), avanaddha (skin drums), ghana (solid, struck: cymbals, jaltarang, ghatam).",
+      "source": "CCRT, Musical instruments of India; Natya Shastra classification",
+      "mapTopic": "instr"
+    },
+    {
+      "id": "cul-018",
+      "section": "pa",
+      "topic": "Theatre and puppetry",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Kutiyattam is a Sanskrit theatre tradition of Kerala.\n2. Yakshagana is a dance-drama tradition of coastal Karnataka.\n3. Kathputli of Rajasthan is a form of shadow puppetry.\n4. Jatra is a folk theatre form of Gujarat.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Statements 1 and 2 are both correct." },
+        { "text": "Only two", "why": "Correct. Kathputli uses string puppets, not shadows. Jatra is a folk theatre of Bengal and Odisha; Gujarat's folk theatre is Bhavai." },
+        { "text": "Only three", "why": "Statements 3 and 4 are both wrong." },
+        { "text": "All four", "why": "Kathputli is string puppetry, and Jatra belongs to eastern India." }
+      ],
+      "answer": 1,
+      "card": "Kathputli: string puppets, Rajasthan. Shadow: Tholu Bommalata (AP), Togalu Gombeyata (Karnataka), Ravanachhaya (Odisha). Jatra: Bengal, Odisha. Bhavai: Gujarat.",
+      "source": "Sangeet Natak Akademi, traditional theatre and puppetry; UNESCO ICH, Kutiyattam",
+      "mapTopic": "theatre",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-019",
+      "section": "lp",
+      "topic": "Sangam literature",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements:\n1. Tolkappiyam is a work on Tamil grammar and poetics.\n2. Silappadikaram was composed by Ilango Adigal.\n3. Manimekalai is a Jain epic.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 only", "why": "Statement 2 is also correct." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong and statement 1 is correct." },
+        { "text": "1 and 2 only", "why": "Correct. Statement 3 is wrong: Manimekalai, by Sittalai Sattanar, is a Buddhist epic. It continues the story of Silappadikaram." },
+        { "text": "1, 2 and 3", "why": "Manimekalai is Buddhist, not Jain." }
+      ],
+      "answer": 2,
+      "card": "Tolkappiyam: Tamil grammar. Silappadikaram: Ilango Adigal. Manimekalai: Sittalai Sattanar, Buddhist; its heroine is the daughter of Kovalan and Madhavi.",
+      "source": "NCERT Class XI, Themes in Indian History / Tamil Nadu State Board, Sangam literature",
+      "mapTopic": "sangam",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-020",
+      "section": "lp",
+      "topic": "Sanskrit literature",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Which one of the following is NOT a work of Kalidasa?",
+      "options": [
+        { "text": "Abhijnanashakuntalam", "why": "This play about Dushyanta and Shakuntala is Kalidasa's best-known drama." },
+        { "text": "Meghaduta", "why": "This lyric poem, in which an exiled yaksha sends a message through a cloud, is by Kalidasa." },
+        { "text": "Raghuvamsha", "why": "This epic poem on the line of Raghu is by Kalidasa." },
+        { "text": "Mrichchhakatika", "why": "Correct. 'The Little Clay Cart' is attributed to Shudraka, not Kalidasa." }
+      ],
+      "answer": 3,
+      "card": "Kalidasa: Abhijnanashakuntalam, Malavikagnimitram, Vikramorvashiyam, Meghaduta, Raghuvamsha, Kumarasambhava. Mrichchhakatika: Shudraka.",
+      "source": "NCERT Class XII, Themes in Indian History Part I; Sahitya Akademi, Sanskrit literature",
+      "mapTopic": "sklit",
+      "trap": "negation"
+    },
+    {
+      "id": "cul-021",
+      "section": "rp",
+      "topic": "Buddhist councils",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Buddhist councils:\n1. The first council was held at Rajagriha soon after the Buddha's death, under the patronage of Ajatashatru.\n2. The second council was held at Vaishali under the patronage of Kalashoka.\n3. The third council, held at Pataliputra, was presided over by Vasumitra.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Correct. Statement 3 is wrong: the third council under Ashoka was presided over by Moggaliputta Tissa. Vasumitra presided over the fourth council in Kashmir under Kanishka." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong and statement 1 is correct." },
+        { "text": "1 and 3 only", "why": "Statement 3 is wrong and statement 2 is correct." },
+        { "text": "1, 2 and 3", "why": "Vasumitra belongs to the fourth council, not the third." }
+      ],
+      "answer": 0,
+      "card": "Councils: 1st Rajagriha (Ajatashatru), 2nd Vaishali (Kalashoka), 3rd Pataliputra (Ashoka, Moggaliputta Tissa), 4th Kashmir (Kanishka, Vasumitra).",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 4; Ministry of Culture, Buddhist heritage",
+      "mapTopic": "budd",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-022",
+      "section": "rp",
+      "topic": "Jainism",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Mahavira is regarded as the twenty-fourth tirthankara.\n2. The Digambara tradition holds that a woman can attain liberation without first being reborn as a man.\n3. The earliest Jain canonical texts were composed in Pali.\n4. Shvetambara monks traditionally go without clothing.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Correct. Only statement 1 is true. Digambaras deny liberation in a female body, the canon is in Ardhamagadhi Prakrit, and it is Digambara monks who go unclothed." },
+        { "text": "Only two", "why": "Statements 2, 3 and 4 are all wrong." },
+        { "text": "Only three", "why": "Only statement 1 is correct." },
+        { "text": "All four", "why": "Statements 2 and 4 swap the two sects' positions, and statement 3 confuses the Jain canon with the Buddhist Pali canon." }
+      ],
+      "answer": 0,
+      "card": "Jain canon: Ardhamagadhi Prakrit. Buddhist canon: Pali. Digambaras: monks unclothed, no liberation in female body. Shvetambaras: white robes.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 4 (Thinkers, Beliefs and Buildings)",
+      "mapTopic": "jain",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "cul-023",
+      "section": "rp",
+      "topic": "Bhakti movement",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: Verses of Kabir are included in the Guru Granth Sahib.\nStatement-II: Kabir was a disciple of Guru Nanak.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Statement-II is false, so it cannot explain Statement-I." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-II is false." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Correct. The Adi Granth, compiled under Guru Arjan, includes Kabir's verses. Kabir was not Nanak's disciple; tradition links him to Ramananda." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct: Kabir is among the bhagats whose verses appear in the Guru Granth Sahib." }
+      ],
+      "answer": 2,
+      "card": "Guru Granth Sahib includes verses of non-Sikh saints such as Kabir, Ravidas, Namdev and Baba Farid. Kabir is traditionally linked to Ramananda.",
+      "source": "NCERT Class XII, Themes in Indian History Part II, Ch. 6 (Bhakti-Sufi Traditions)",
+      "mapTopic": "bhakti"
+    },
+    {
+      "id": "cul-024",
+      "section": "rp",
+      "topic": "Schools of philosophy",
+      "pattern": "single",
+      "difficulty": 2,
+      "stem": "Which school of Indian philosophy, traced to the sutras of Kanada, holds that the material world is made up of indivisible atoms (paramanu)?",
+      "options": [
+        { "text": "Nyaya", "why": "Nyaya, traced to Gautama, is mainly concerned with logic and the valid means of knowledge." },
+        { "text": "Samkhya", "why": "Samkhya, traced to Kapila, explains the world through two principles, purusha and prakriti." },
+        { "text": "Vaisheshika", "why": "Correct. Vaisheshika, founded on Kanada's sutras, classifies reality into categories and gives an atomic theory of matter." },
+        { "text": "Mimamsa", "why": "Purva Mimamsa, traced to Jaimini, deals with the interpretation of Vedic ritual." }
+      ],
+      "answer": 2,
+      "card": "Six darshanas: Nyaya (Gautama), Vaisheshika (Kanada, atoms), Samkhya (Kapila), Yoga (Patanjali), Mimamsa (Jaimini), Vedanta (Badarayana).",
+      "source": "NCERT Class XI, Indian Knowledge Traditions / Ministry of Culture, Indian philosophical systems",
+      "mapTopic": "darsh",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-025",
+      "section": "rp",
+      "topic": "Buddhism",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Mahayana Buddhism gives a central place to the ideal of the Bodhisattva.\n2. The Theravada tradition preserves the Buddhist canon in Pali.\n3. The Abhidhamma Pitaka contains the rules of monastic discipline.\n4. The Buddha's first sermon, at Sarnath, is known as the turning of the wheel of dhamma (Dhammachakkappavattana).\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Three statements are correct." },
+        { "text": "Only two", "why": "Statements 1, 2 and 4 are all correct." },
+        { "text": "Only three", "why": "Correct. Statement 3 is wrong: monastic rules are in the Vinaya Pitaka. The Abhidhamma Pitaka deals with philosophy and analysis." },
+        { "text": "All four", "why": "Statement 3 mixes up the Vinaya and Abhidhamma Pitakas." }
+      ],
+      "answer": 2,
+      "card": "Tripitaka: Vinaya (monastic rules), Sutta (the Buddha's discourses), Abhidhamma (philosophy). First sermon: Sarnath. Parinirvana: Kushinagar.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 4 (Thinkers, Beliefs and Buildings)",
+      "mapTopic": "budd",
+      "trap": "similar_names"
+    },
+    {
+      "id": "cul-026",
+      "section": "fc",
+      "topic": "Festivals",
+      "pattern": "pairs",
+      "difficulty": 1,
+      "stem": "Consider the following pairs:\nFestival : State or Union Territory\n1. Hornbill Festival : Nagaland\n2. Sangai Festival : Manipur\n3. Hemis Festival : Sikkim\n4. Wangala : Meghalaya\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Three pairs are correct." },
+        { "text": "Only two", "why": "Pairs 1, 2 and 4 are all correct." },
+        { "text": "Only three", "why": "Correct. Pair 3 is wrong: the Hemis festival is held at Hemis monastery in Ladakh, honouring Guru Padmasambhava." },
+        { "text": "All four", "why": "Hemis monastery is in Ladakh, not Sikkim." }
+      ],
+      "answer": 2,
+      "card": "Hornbill: Nagaland (December). Sangai: Manipur. Hemis: Ladakh. Wangala: Garo harvest festival, Meghalaya.",
+      "source": "Ministry of Tourism, Incredible India festival calendar; state tourism departments",
+      "mapTopic": "fest"
+    },
+    {
+      "id": "cul-027",
+      "section": "uh",
+      "topic": "World Heritage Sites",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following:\n1. Santiniketan\n2. Sacred Ensembles of the Hoysalas\n3. Moidams, the mound-burial system of the Ahom dynasty\n4. Kakatiya Rudreshwara (Ramappa) Temple\nHow many of the above are inscribed on the UNESCO World Heritage List?",
+      "options": [
+        { "text": "Only one", "why": "All four are inscribed." },
+        { "text": "Only two", "why": "All four are inscribed." },
+        { "text": "Only three", "why": "All four are inscribed. Sites still on India's Tentative List, such as the Modhera Sun Temple or Lothal, would be the trap here." },
+        { "text": "All four", "why": "Correct. Ramappa was inscribed in 2021, Santiniketan and the Hoysala temples in 2023, and the Moidams in 2024." }
+      ],
+      "answer": 3,
+      "card": "Recent Indian inscriptions: Dholavira, Ramappa (2021); Santiniketan, Hoysala ensembles (2023); Moidams (2024); Maratha Military Landscapes (2025).",
+      "source": "UNESCO World Heritage Centre, States Parties: India (whc.unesco.org/en/statesparties/in), checked 3 December 2026",
+      "mapTopic": "whs"
+    },
+    {
+      "id": "cul-028",
+      "section": "uh",
+      "topic": "Intangible cultural heritage",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following:\n1. Garba of Gujarat\n2. Hornbill Festival of Nagaland\n3. Kumbh Mela\n4. Bihu of Assam\nHow many of the above are on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+        { "text": "Only one", "why": "Garba and Kumbh Mela are both inscribed." },
+        { "text": "Only two", "why": "Correct. Kumbh Mela was inscribed in 2017 and Garba in 2023. Neither the Hornbill Festival nor Bihu is on the list." },
+        { "text": "Only three", "why": "Only two are inscribed. Bihu is well known but has not been inscribed." },
+        { "text": "All four", "why": "The Hornbill Festival and Bihu are not on UNESCO's list." }
+      ],
+      "answer": 1,
+      "card": "India on UNESCO ICH list includes: Vedic chanting, Ramlila, Kutiyattam (2008), Chhau (2010), Yoga (2016), Kumbh Mela (2017), Durga Puja (2021), Garba (2023), Deepavali (2025).",
+      "source": "UNESCO Intangible Cultural Heritage, India: elements on the lists (ich.unesco.org/en/state/india-IN), checked 3 December 2026",
+      "mapTopic": "ich"
+    },
+    {
+      "id": "cul-029",
+      "section": "uh",
+      "topic": "Mixed World Heritage Site",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: Khangchendzonga National Park in Sikkim is inscribed on the World Heritage List as a 'mixed' property.\nStatement-II: The park is recognised both for its natural values, such as its glaciers and biodiversity, and for its cultural values as a landscape held sacred by the Lepcha people and by Buddhists.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Correct. A mixed property meets both natural and cultural criteria. Khangchendzonga was inscribed in 2016 under cultural criteria (iii) and (vi) and natural criteria (vii) and (x)." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Meeting both natural and cultural criteria is exactly what makes a site 'mixed', so Statement-II explains Statement-I." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct. UNESCO cites the mountain's sacred status for the Lepchas and Buddhists." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct: Khangchendzonga is India's mixed World Heritage property." }
+      ],
+      "answer": 0,
+      "card": "Khangchendzonga NP (2016): India's mixed World Heritage property. Natural plus cultural criteria; sacred to the Lepchas and Buddhists.",
+      "source": "UNESCO World Heritage List, Khangchendzonga National Park (whc.unesco.org/en/list/1513), checked 3 December 2026",
+      "mapTopic": "whn"
+    },
+    {
+      "id": "cul-030",
+      "section": "uh",
+      "topic": "World Heritage Sites",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about India's World Heritage Sites:\n1. The Maratha Military Landscapes of India include a fort located in Tamil Nadu.\n2. Dholavira, a Harappan city on the World Heritage List, lies in the Rann of Kutch in Gujarat.\n3. Rani-ki-Vav, a stepwell on the World Heritage List, is located in Rajasthan.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 only", "why": "Statement 2 is also correct." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong and statement 1 is correct." },
+        { "text": "1 and 3 only", "why": "Statement 3 is wrong: Rani-ki-Vav is at Patan in Gujarat." },
+        { "text": "1 and 2 only", "why": "Correct. Gingee fort in Tamil Nadu is one of the twelve Maratha components. Statement 3 is wrong: Rani-ki-Vav is at Patan, Gujarat." }
+      ],
+      "answer": 3,
+      "card": "Maratha Military Landscapes (2025): twelve forts, eleven in Maharashtra and Gingee in Tamil Nadu. Dholavira and Rani-ki-Vav: both in Gujarat.",
+      "source": "UNESCO World Heritage Centre, States Parties: India; UN in India, Maratha Military Landscapes inscription (July 2025)",
+      "mapTopic": "whs",
+      "trap": "scope_swap"
+    }
+  ]
+}

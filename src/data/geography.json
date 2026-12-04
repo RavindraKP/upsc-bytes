@@ -1,0 +1,609 @@
+{
+  "subject": "geography",
+  "subjectName": "Geography",
+  "sections": [
+    { "id": "wp", "name": "World physical geography", "weight": 0.18 },
+    { "id": "cl", "name": "Climate", "weight": 0.14 },
+    { "id": "ip", "name": "Indian physical geography", "weight": 0.12 },
+    { "id": "dr", "name": "Drainage", "weight": 0.10 },
+    { "id": "sv", "name": "Soils and vegetation", "weight": 0.08 },
+    { "id": "ra", "name": "Resources and agriculture", "weight": 0.16 },
+    { "id": "he", "name": "Human and economic geography", "weight": 0.08 },
+    { "id": "mp", "name": "World places and maps", "weight": 0.14 }
+  ],
+  "patterns": [
+    { "id": "single", "name": "Single fact" },
+    { "id": "statements", "name": "Which statements are correct" },
+    { "id": "how_many", "name": "How many of the above" },
+    { "id": "pairs", "name": "Matched pairs" },
+    { "id": "statement_pair", "name": "Statement I and Statement II" }
+  ],
+  "questions": [
+    {
+      "id": "geo-001",
+      "section": "wp",
+      "topic": "Interior of the Earth",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Seismographs located more than about 105 degrees of arc away from an earthquake's focus do not record S-waves. This is taken as evidence that:",
+      "options": [
+        { "text": "the inner core is solid", "why": "The inner core is believed to be solid, but this conclusion rests on other evidence. The S-wave shadow zone points to a liquid layer above it." },
+        { "text": "the mantle is completely molten", "why": "The mantle is mostly solid. S-waves travel through it, which would not happen if it were molten." },
+        { "text": "the crust is thicker under continents than under oceans", "why": "True as a fact, but the S-wave shadow zone says nothing about crustal thickness." },
+        { "text": "the outer core is liquid", "why": "Correct. S-waves cannot travel through liquids. Their disappearance beyond about 105 degrees shows that a liquid outer core blocks them." }
+      ],
+      "answer": 3,
+      "card": "S-waves travel only through solids. The S-wave shadow zone (beyond about 105 degrees) shows the outer core is liquid.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 3 (Interior of the Earth)",
+      "mapTopic": "interior"
+    },
+    {
+      "id": "geo-002",
+      "section": "wp",
+      "topic": "Plate tectonics",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about plate boundaries:\n1. The Mid-Atlantic Ridge marks a divergent boundary where new crust is created.\n2. Deep ocean trenches are typical features of divergent boundaries.\n3. Along a transform boundary, plates slide past each other and crust is neither created nor destroyed.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 only", "why": "Leaves out statement 3, which correctly describes a transform boundary." },
+        { "text": "1 and 3 only", "why": "Correct. Statement 2 is wrong: trenches form at convergent boundaries, where one plate sinks below another." },
+        { "text": "2 and 3 only", "why": "Statement 2 is wrong. Divergent boundaries form ridges and rift valleys, not trenches." },
+        { "text": "1, 2 and 3", "why": "Statement 2 is wrong. Trenches mark subduction at convergent boundaries." }
+      ],
+      "answer": 1,
+      "card": "Divergent = ridges, new crust. Convergent = trenches, subduction, fold mountains. Transform = plates slide past, crust neither made nor lost.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 4 (Distribution of Oceans and Continents)",
+      "mapTopic": "plates",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "geo-003",
+      "section": "wp",
+      "topic": "Volcanoes",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following volcanoes:\n1. Cotopaxi\n2. Mount Etna\n3. Mount Kilimanjaro\n4. Stromboli\nHow many of the above lie on the Pacific Ring of Fire?",
+      "options": [
+        { "text": "Only one", "why": "Correct. Only Cotopaxi, in the Andes of Ecuador, lies on the Ring of Fire. Etna and Stromboli are in Italy in the Mediterranean, and Kilimanjaro is in East Africa." },
+        { "text": "Only two", "why": "Etna and Stromboli are Mediterranean volcanoes in Italy, not on the Pacific rim." },
+        { "text": "Only three", "why": "Kilimanjaro is in Tanzania, linked to the East African rift system, far from the Pacific." },
+        { "text": "All four", "why": "Three of these volcanoes are far from the Pacific Ocean." }
+      ],
+      "answer": 0,
+      "card": "Ring of Fire = volcanoes around the Pacific rim (Andes, Japan, Cascades). Etna and Stromboli are Mediterranean; Kilimanjaro is East African.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 4 (Distribution of Oceans and Continents)",
+      "mapTopic": "volc"
+    },
+    {
+      "id": "geo-004",
+      "section": "wp",
+      "topic": "Landforms",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following landforms:\n1. Barchan\n2. Drumlin\n3. Mushroom rock\n4. Ox-bow lake\nHow many of the above are formed mainly by the action of wind?",
+      "options": [
+        { "text": "Only one", "why": "Both the barchan and the mushroom rock are wind-made." },
+        { "text": "Only two", "why": "Correct. A barchan is a crescent-shaped sand dune and a mushroom rock is carved by wind abrasion. A drumlin is glacial and an ox-bow lake is fluvial." },
+        { "text": "Only three", "why": "A drumlin is a glacial deposit, and an ox-bow lake forms when a river meander is cut off." },
+        { "text": "All four", "why": "Drumlins are made by glaciers and ox-bow lakes by rivers." }
+      ],
+      "answer": 1,
+      "card": "Wind: barchan, mushroom rock, yardang. Glacier: drumlin, cirque, esker, moraine. River: ox-bow lake, meander, delta.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 6 (Landforms and their Evolution)",
+      "mapTopic": "landf",
+      "trap": "similar_names"
+    },
+    {
+      "id": "geo-005",
+      "section": "wp",
+      "topic": "Ocean salinity",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: In the open oceans, surface salinity is generally higher in the subtropics than near the equator.\nStatement-II: The subtropical high-pressure belts have clear skies, low rainfall and high evaporation, while the equatorial belt receives heavy rainfall.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Correct. Salinity rises where evaporation exceeds precipitation. Heavy equatorial rain dilutes surface water, while dry subtropical highs concentrate salt." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "The balance of evaporation and rainfall is exactly what sets surface salinity, so Statement-II does explain Statement-I." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II correctly describes the subtropical highs and the equatorial belt." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct. Surface salinity peaks in the subtropics, not at the equator." }
+      ],
+      "answer": 0,
+      "card": "Salinity rises with evaporation and falls with rainfall and river inflow. Open-ocean surface salinity peaks in the subtropics, not at the equator.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 13 (Water: Oceans)",
+      "mapTopic": "ocean"
+    },
+    {
+      "id": "geo-006",
+      "section": "wp",
+      "topic": "Ocean currents",
+      "pattern": "how_many",
+      "difficulty": 1,
+      "stem": "Consider the following ocean currents:\n1. Canary Current\n2. Benguela Current\n3. Humboldt (Peru) Current\n4. California Current\nHow many of the above are cold currents?",
+      "options": [
+        { "text": "Only one", "why": "All four are cold currents." },
+        { "text": "Only two", "why": "All four are cold currents." },
+        { "text": "Only three", "why": "All four are cold currents." },
+        { "text": "All four", "why": "Correct. All four flow towards the equator along the western coasts of continents in the subtropics, which is typical of cold currents." }
+      ],
+      "answer": 3,
+      "card": "Cold currents run along subtropical west coasts of continents: Canary, Benguela, Humboldt, California, West Australian. They help form coastal deserts.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 14 (Movements of Ocean Water)",
+      "mapTopic": "curr"
+    },
+    {
+      "id": "geo-007",
+      "section": "cl",
+      "topic": "Structure of the atmosphere",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements:\n1. The troposphere is thicker over the equator than over the poles.\n2. Most of the atmosphere's ozone is found in the stratosphere.\n3. In the troposphere, temperature generally increases with height.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Correct. The troposphere reaches about 18 km at the equator and about 8 km at the poles, and the ozone layer lies in the stratosphere. Statement 3 is wrong." },
+        { "text": "2 only", "why": "Leaves out statement 1, which is correct." },
+        { "text": "1 and 3 only", "why": "Statement 3 is wrong. Temperature falls with height in the troposphere, by about 6.5 degrees C per km on average." },
+        { "text": "1, 2 and 3", "why": "Statement 3 is wrong: temperature decreases with height in the troposphere." }
+      ],
+      "answer": 0,
+      "card": "Troposphere: about 18 km at equator, 8 km at poles; temperature falls about 6.5 C per km. Ozone layer lies in the stratosphere.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 8 (Composition and Structure of Atmosphere)",
+      "mapTopic": "atmos"
+    },
+    {
+      "id": "geo-008",
+      "section": "cl",
+      "topic": "Planetary winds",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Trade winds blow from the subtropical high-pressure belts towards the equatorial low.\n2. The westerlies are stronger and more steady in the Southern Hemisphere than in the Northern Hemisphere.\n3. The Coriolis force is at its maximum at the equator.\n4. Polar easterlies blow from the polar highs towards the sub-polar lows.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Three statements are correct." },
+        { "text": "Only two", "why": "Three statements are correct." },
+        { "text": "Only three", "why": "Correct. Statement 3 is wrong: the Coriolis force is zero at the equator and greatest at the poles." },
+        { "text": "All four", "why": "Statement 3 is wrong. The Coriolis force is absent at the equator." }
+      ],
+      "answer": 2,
+      "card": "Coriolis force: zero at the equator, maximum at the poles. Southern westerlies are strongest (Roaring Forties) because there is little land to slow them.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 10 (Atmospheric Circulation and Weather Systems)",
+      "mapTopic": "winds",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "geo-009",
+      "section": "cl",
+      "topic": "Tropical cyclones",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about tropical cyclones:\n1. They rarely form within about 5 degrees of the equator because the Coriolis force there is too weak.\n2. In the Southern Hemisphere, winds in a tropical cyclone circulate clockwise.\n3. They usually strengthen after landfall because land heats up faster than water.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Correct. Statement 3 is wrong. A cyclone weakens over land because it loses its supply of warm, moist air and the latent heat that powers it." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct." },
+        { "text": "1 and 3 only", "why": "Statement 3 is wrong, and statement 2 is correct." },
+        { "text": "1, 2 and 3", "why": "Statement 3 is wrong. Cyclones dissipate after landfall as their moisture supply is cut off." }
+      ],
+      "answer": 0,
+      "card": "Tropical cyclones need warm seas (above about 27 C) and Coriolis force, so none form at the equator. They weaken over land. Southern Hemisphere: clockwise.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 10 (Atmospheric Circulation and Weather Systems)",
+      "mapTopic": "cyclone",
+      "trap": "partially_true"
+    },
+    {
+      "id": "geo-010",
+      "section": "cl",
+      "topic": "South-west monsoon",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: The Tamil Nadu coast remains relatively dry during the south-west monsoon season.\nStatement-II: The Tamil Nadu coast lies parallel to the Bay of Bengal branch of the south-west monsoon and in the rain shadow of the Arabian Sea branch.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Correct. Winds blowing parallel to the coast bring little rain, and the Western Ghats block the Arabian Sea branch. Tamil Nadu gets most rain from October to December." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-II gives the two reasons why the coast stays dry, so it does explain Statement-I." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct. Both factors are standard explanations." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct. The Tamil Nadu coast is relatively dry from June to September." }
+      ],
+      "answer": 0,
+      "card": "Tamil Nadu coast is dry in the south-west monsoon (parallel winds, rain shadow) and gets most rain from the retreating and north-east monsoon, October to December.",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 4 (Climate)",
+      "mapTopic": "monsoon"
+    },
+    {
+      "id": "geo-011",
+      "section": "cl",
+      "topic": "Local winds",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nLocal wind : Region where it blows\n1. Chinook : Eastern slopes of the Rocky Mountains\n2. Mistral : Rhone valley in France\n3. Harmattan : West Africa\n4. Santa Ana : Southern California\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "All four pairs are correct." },
+        { "text": "Only two", "why": "All four pairs are correct." },
+        { "text": "Only three", "why": "All four pairs are correct." },
+        { "text": "All four", "why": "Correct. Chinook is a warm dry wind east of the Rockies; Mistral is a cold wind down the Rhone valley; Harmattan is a dry dusty wind from the Sahara; Santa Ana is a hot dry wind in southern California." }
+      ],
+      "answer": 3,
+      "card": "Chinook (Rockies) and Foehn (Alps): warm, dry, descending. Mistral (Rhone): cold. Harmattan (West Africa): dry, dusty. Santa Ana (California): hot, dry.",
+      "source": "NCERT Class XI, Fundamentals of Physical Geography, Ch. 10 (Atmospheric Circulation and Weather Systems)",
+      "mapTopic": "winds"
+    },
+    {
+      "id": "geo-012",
+      "section": "ip",
+      "topic": "The Himalayas",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Himalayas:\n1. The Shiwaliks, the outermost range, are made largely of unconsolidated sediments brought down by rivers.\n2. Longitudinal valleys between the Lesser Himalaya and the Shiwaliks are known as duns.\n3. The core of the Greater Himalaya (Himadri) is made mainly of sedimentary rocks.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 only", "why": "Leaves out statement 2, which is also correct. Dehra Dun is the best-known example." },
+        { "text": "2 and 3 only", "why": "Statement 3 is wrong: the Himadri has a granite core." },
+        { "text": "1 and 2 only", "why": "Correct. Statement 3 is wrong because the core of the Greater Himalaya is made of granite." },
+        { "text": "1, 2 and 3", "why": "Statement 3 is wrong. The Himadri's core is granite, an igneous rock." }
+      ],
+      "answer": 2,
+      "card": "Himadri: granite core, highest peaks. Shiwaliks: unconsolidated river sediments. Duns (such as Dehra Dun) lie between the Lesser Himalaya and Shiwaliks.",
+      "source": "NCERT Class IX, Contemporary India I, Ch. 2 (Physical Features of India)",
+      "mapTopic": "himal"
+    },
+    {
+      "id": "geo-013",
+      "section": "ip",
+      "topic": "Northern Plains",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Northern Plains:\n1. In the bhabar belt along the foothills, small streams disappear into pebbles and boulders.\n2. The terai, south of the bhabar, is a wet and marshy belt where these streams re-emerge.\n3. Bhangar is the newer alluvium deposited every year on flood plains.\n4. Kankar nodules are typical of the khadar.\nHow many of the statements given above are correct?",
+      "options": [
+        { "text": "Only one", "why": "Statements 1 and 2 are both correct." },
+        { "text": "Only two", "why": "Correct. Bhangar is the older alluvium on higher ground, and kankar (calcareous nodules) is found in the bhangar. Khadar is the newer flood-plain alluvium." },
+        { "text": "Only three", "why": "Statements 3 and 4 have bhangar and khadar the wrong way round." },
+        { "text": "All four", "why": "Statements 3 and 4 swap the features of bhangar and khadar." }
+      ],
+      "answer": 1,
+      "card": "Bhabar: pebbles, streams vanish. Terai: marshy, streams reappear. Bhangar: older alluvium with kankar. Khadar: newer, fertile flood-plain alluvium.",
+      "source": "NCERT Class IX, Contemporary India I, Ch. 2 (Physical Features of India)",
+      "mapTopic": "plains",
+      "trap": "similar_names"
+    },
+    {
+      "id": "geo-014",
+      "section": "ip",
+      "topic": "Peninsular Plateau",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Which one of the following is the highest peak of Peninsular India?",
+      "options": [
+        { "text": "Anai Mudi", "why": "Correct. Anai Mudi (2,695 m) in the Anaimalai Hills of Kerala is the highest peak of Peninsular India." },
+        { "text": "Doddabetta", "why": "Doddabetta (2,637 m) is the highest peak of the Nilgiris, slightly lower than Anai Mudi." },
+        { "text": "Dhupgarh", "why": "Dhupgarh (about 1,350 m) is the highest point of the Satpura range, in the Mahadeo Hills." },
+        { "text": "Mahendragiri", "why": "Mahendragiri (about 1,501 m) is in the Eastern Ghats, which are much lower than the southern Western Ghats." }
+      ],
+      "answer": 0,
+      "card": "Anai Mudi (2,695 m, Anaimalai Hills) is the highest peak in Peninsular India. Doddabetta (2,637 m) tops the Nilgiris.",
+      "source": "NCERT Class IX, Contemporary India I, Ch. 2 (Physical Features of India)",
+      "mapTopic": "penin"
+    },
+    {
+      "id": "geo-015",
+      "section": "ip",
+      "topic": "Islands",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: The Lakshadweep islands are built of coral deposits.\nStatement-II: Reef-building corals grow best in cold, deep and muddy water.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Statement-II is wrong, so it cannot explain Statement-I." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-II is wrong." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Correct. Lakshadweep is of coral origin. Reef-building corals need warm, shallow, clear and sunlit water, not cold, deep or muddy water." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct, and Statement-II is the opposite of the conditions corals need." }
+      ],
+      "answer": 2,
+      "card": "Lakshadweep: coral islands in the Arabian Sea. Corals need warm (about 20 C or more), shallow, clear, salt water. Andaman and Nicobar: mostly raised parts of submerged mountains.",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 2 (Structure and Physiography)",
+      "mapTopic": "coast"
+    },
+    {
+      "id": "geo-016",
+      "section": "dr",
+      "topic": "Himalayan rivers",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nTributary : River it directly joins\n1. Zanskar : Indus\n2. Chambal : Ganga\n3. Dibang : Brahmaputra\n4. Betwa : Godavari\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Pairs 1 and 3 are both correct." },
+        { "text": "Only two", "why": "Correct. The Chambal and the Betwa both join the Yamuna, not the Ganga or the Godavari." },
+        { "text": "Only three", "why": "Pairs 2 and 4 are wrong: the Chambal and the Betwa are tributaries of the Yamuna." },
+        { "text": "All four", "why": "The Chambal and the Betwa join the Yamuna." }
+      ],
+      "answer": 1,
+      "card": "Yamuna's right-bank tributaries from the peninsula: Chambal, Sind, Betwa, Ken. Zanskar joins the Indus; Dibang and Lohit join the Brahmaputra.",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 3 (Drainage System)",
+      "mapTopic": "himriv"
+    },
+    {
+      "id": "geo-017",
+      "section": "dr",
+      "topic": "Peninsular rivers",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The Mahanadi rises in the Eastern Ghats of Odisha.\n2. The Narmada flows westward through a rift valley between the Vindhya and Satpura ranges.\n3. The Godavari is the largest peninsular river system.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Statement 1 is wrong: the Mahanadi rises near Sihawa in Chhattisgarh." },
+        { "text": "2 and 3 only", "why": "Correct. Statement 1 is wrong because the Mahanadi rises in Chhattisgarh and only later flows through Odisha to the Bay of Bengal." },
+        { "text": "1 and 3 only", "why": "Statement 1 is wrong, and statement 2 is correct." },
+        { "text": "1, 2 and 3", "why": "Statement 1 is wrong. The Mahanadi's source is in Chhattisgarh, not Odisha." }
+      ],
+      "answer": 1,
+      "card": "Godavari: largest peninsular river system ('Dakshin Ganga'). Narmada and Tapi flow west through rift valleys. Mahanadi rises near Sihawa, Chhattisgarh.",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 3 (Drainage System)",
+      "mapTopic": "penriv",
+      "trap": "partially_true"
+    },
+    {
+      "id": "geo-018",
+      "section": "dr",
+      "topic": "West-flowing rivers",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following rivers:\n1. Sharavati\n2. Pennar\n3. Vaigai\n4. Tungabhadra\nHow many of the above flow into the Arabian Sea?",
+      "options": [
+        { "text": "Only one", "why": "Correct. Only the Sharavati, which forms the Jog Falls, flows west to the Arabian Sea. The Pennar and Vaigai drain east, and the Tungabhadra joins the Krishna." },
+        { "text": "Only two", "why": "The Pennar rises in Karnataka but flows east to the Bay of Bengal. Only the Sharavati reaches the Arabian Sea." },
+        { "text": "Only three", "why": "The Vaigai drains into the Palk Bay side and the Tungabhadra is a Krishna tributary, so neither reaches the Arabian Sea." },
+        { "text": "All four", "why": "Three of these rivers drain towards the east coast." }
+      ],
+      "answer": 0,
+      "card": "Rising in Karnataka does not mean west-flowing. Pennar and Tungabhadra start there but drain east. Sharavati (Jog Falls) flows to the Arabian Sea.",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 3 (Drainage System)",
+      "mapTopic": "penriv",
+      "trap": "similar_names"
+    },
+    {
+      "id": "geo-019",
+      "section": "dr",
+      "topic": "Lakes",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: Sambhar Lake in Rajasthan is a freshwater lake.\nStatement-II: Sambhar Lake has no outlet to the sea and lies in a semi-arid region with high evaporation.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Statement-I is wrong. Sambhar is a salt lake." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-I is wrong. Sambhar is India's largest inland saline lake." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-I is wrong and Statement-II is correct." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Correct. Sambhar is a saline lake. Its inland drainage and high evaporation are, in fact, why salt builds up, and it is used for salt production." }
+      ],
+      "answer": 3,
+      "card": "Sambhar (Rajasthan): India's largest inland saline lake; inland drainage plus evaporation concentrates salt. Wular (J&K) and Loktak (Manipur) are freshwater.",
+      "source": "NCERT Class IX, Contemporary India I, Ch. 3 (Drainage)",
+      "mapTopic": "lakes"
+    },
+    {
+      "id": "geo-020",
+      "section": "sv",
+      "topic": "Soils of India",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Black soils are rich in lime, iron and magnesia but are generally poor in phosphorus and nitrogen.\n2. Red soils get their colour mainly from a high content of humus.\n3. Laterite soils form under high temperature and heavy rainfall, through intense leaching.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 only", "why": "Leaves out statement 3, which is also correct." },
+        { "text": "2 and 3 only", "why": "Statement 2 is wrong: the red colour comes from iron, not humus." },
+        { "text": "1 and 3 only", "why": "Correct. Statement 2 is wrong because red soils owe their colour to iron diffused through crystalline and metamorphic rocks. They are poor in humus." },
+        { "text": "1, 2 and 3", "why": "Statement 2 is wrong. Red soils are red because of iron oxides." }
+      ],
+      "answer": 2,
+      "card": "Black soil: lime, iron, magnesia; poor in N and P; holds moisture. Red: colour from iron. Laterite: leached under heat and heavy rain.",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 6 (Soils)",
+      "mapTopic": "soils"
+    },
+    {
+      "id": "geo-021",
+      "section": "sv",
+      "topic": "Natural vegetation of India",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following trees:\n1. Teak\n2. Sal\n3. Deodar\n4. Mahogany\nHow many of the above are typical species of India's tropical moist deciduous forests?",
+      "options": [
+        { "text": "Only one", "why": "Both teak and sal are typical moist deciduous species." },
+        { "text": "Only two", "why": "Correct. Teak and sal are typical of moist deciduous forests. Deodar is a montane conifer and mahogany is a tropical evergreen species." },
+        { "text": "Only three", "why": "Deodar grows in the coniferous belt of the Himalaya, and mahogany belongs to tropical evergreen forests." },
+        { "text": "All four", "why": "Deodar and mahogany belong to other forest types." }
+      ],
+      "answer": 1,
+      "card": "Moist deciduous: teak, sal, shisham, sandalwood. Tropical evergreen: ebony, mahogany, rosewood. Montane coniferous: pine, deodar, silver fir, spruce.",
+      "source": "NCERT Class IX, Contemporary India I, Ch. 5 (Natural Vegetation and Wildlife)",
+      "mapTopic": "veg"
+    },
+    {
+      "id": "geo-022",
+      "section": "sv",
+      "topic": "World grasslands",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Which one of the following temperate grasslands is found mainly in Argentina?",
+      "options": [
+        { "text": "Steppes", "why": "The steppes stretch across Eurasia, from Ukraine to Central Asia." },
+        { "text": "Veld", "why": "The veld is the temperate grassland of South Africa." },
+        { "text": "Pampas", "why": "Correct. The Pampas are the temperate grasslands of Argentina and Uruguay." },
+        { "text": "Downs", "why": "The Downs are the temperate grasslands of Australia." }
+      ],
+      "answer": 2,
+      "card": "Temperate grasslands: Prairies (North America), Pampas (Argentina), Steppes (Eurasia), Veld (South Africa), Downs (Australia), Canterbury (New Zealand).",
+      "source": "NCERT Class VII, Our Environment, Ch. 8 (Life in the Temperate Grasslands)",
+      "mapTopic": "biomes"
+    },
+    {
+      "id": "geo-023",
+      "section": "ra",
+      "topic": "Cropping seasons",
+      "pattern": "how_many",
+      "difficulty": 1,
+      "stem": "Consider the following crops:\n1. Wheat\n2. Gram\n3. Mustard\n4. Barley\nHow many of the above are rabi crops in India?",
+      "options": [
+        { "text": "Only one", "why": "All four are rabi crops." },
+        { "text": "Only two", "why": "All four are rabi crops." },
+        { "text": "Only three", "why": "All four are rabi crops." },
+        { "text": "All four", "why": "Correct. Wheat, gram, mustard and barley are sown in winter (October to December) and harvested in summer (April to June)." }
+      ],
+      "answer": 3,
+      "card": "Rabi (sown winter, harvested summer): wheat, barley, peas, gram, mustard. Kharif (sown with monsoon): rice, maize, jowar, bajra, cotton, jute, groundnut.",
+      "source": "NCERT Class X, Contemporary India II, Ch. 4 (Agriculture)",
+      "mapTopic": "crops"
+    },
+    {
+      "id": "geo-024",
+      "section": "ra",
+      "topic": "Crop requirements",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Cotton needs high temperature, light rainfall or irrigation and about 210 frost-free days, and grows well in the black soils of the Deccan.\n2. Sugarcane grows well in a hot and humid climate with about 21 to 27 degrees C and 75 to 100 cm of annual rainfall.\n3. Jute grows well on fertile flood-plain soils that are renewed every year.\n4. Tea grows best on flat land where water stands around its roots.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 and 2 only", "why": "Leaves out statement 3, which is correct." },
+        { "text": "2 and 4 only", "why": "Statement 4 is wrong. Tea cannot tolerate waterlogging." },
+        { "text": "1, 3 and 4 only", "why": "Statement 4 is wrong, and statement 2 is correct." },
+        { "text": "1, 2 and 3 only", "why": "Correct. Statement 4 is wrong: tea needs frequent rain but deep, well-drained soil, which is why it is grown on slopes." }
+      ],
+      "answer": 3,
+      "card": "Tea: warm, moist, frost-free climate, frequent showers, well-drained slopes. Cotton: 210 frost-free days, black soil. Jute: renewed flood-plain soils.",
+      "source": "NCERT Class X, Contemporary India II, Ch. 4 (Agriculture)",
+      "mapTopic": "crops",
+      "trap": "partially_true"
+    },
+    {
+      "id": "geo-025",
+      "section": "ra",
+      "topic": "Mineral resources",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nMining area : Mineral\n1. Malanjkhand : Copper\n2. Panchpatmali : Bauxite\n3. Bailadila : Iron ore\n4. Hutti : Mica\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Three pairs are correct." },
+        { "text": "Only two", "why": "Three pairs are correct." },
+        { "text": "Only three", "why": "Correct. Hutti in Raichur district, Karnataka, is a gold mine, not a mica mine." },
+        { "text": "All four", "why": "Pair 4 is wrong: Hutti is known for gold." }
+      ],
+      "answer": 2,
+      "card": "Malanjkhand (MP): copper. Panchpatmali (Koraput, Odisha): bauxite. Bailadila (Chhattisgarh): iron ore. Hutti (Karnataka): gold.",
+      "source": "Indian Bureau of Mines, Indian Minerals Yearbook; NCERT Class XII, India: People and Economy, Ch. 7 (Mineral and Energy Resources)",
+      "mapTopic": "minerals"
+    },
+    {
+      "id": "geo-026",
+      "section": "ra",
+      "topic": "Coal",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: Most of India's coal resources occur in the Gondwana formations of Peninsular India.\nStatement-II: Tertiary coal is found mainly in the north-eastern states, such as Meghalaya, Assam, Arunachal Pradesh and Nagaland.\nWhich one of the following is correct?",
+      "options": [
+        { "text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Where Tertiary coal occurs does not explain why Gondwana coal dominates. The two statements are separate facts." },
+        { "text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Correct. Both are true. Gondwana coal of the Damodar, Mahanadi and Godavari valleys forms the bulk of resources; Tertiary coal in the north-east is younger and smaller." },
+        { "text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct. The Tertiary coalfields lie in Assam, Arunachal Pradesh, Nagaland and Meghalaya." },
+        { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct. Gondwana formations hold the large majority of India's coal." }
+      ],
+      "answer": 1,
+      "card": "Gondwana coal (about 200 million years old): bulk of India's coal, Damodar, Mahanadi, Godavari valleys. Tertiary coal (younger): north-eastern states.",
+      "source": "Indian Bureau of Mines, Indian Minerals Yearbook, Coal and Lignite; NCERT Class X, Contemporary India II, Ch. 5",
+      "mapTopic": "energy"
+    },
+    {
+      "id": "geo-027",
+      "section": "he",
+      "topic": "Demographic transition",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements about the demographic transition theory:\n1. In the first stage, both birth rates and death rates are high.\n2. In the second stage, death rates fall while birth rates stay high at first, so population grows rapidly.\n3. In the last stage, both birth and death rates are low, and population is stable or grows slowly.\nWhich of the statements given above are correct?",
+      "options": [
+        { "text": "1 only", "why": "Statements 2 and 3 are also correct." },
+        { "text": "1 and 2 only", "why": "Statement 3 is also correct." },
+        { "text": "2 and 3 only", "why": "Statement 1 is also correct." },
+        { "text": "1, 2 and 3", "why": "Correct. All three describe the stages of the demographic transition as a society moves from rural, agrarian to urban, industrial." }
+      ],
+      "answer": 3,
+      "card": "Demographic transition: high birth and death rates, then falling death rates (population boom), then both low (stable population).",
+      "source": "NCERT Class XII, Fundamentals of Human Geography, Ch. 2 (The World Population)",
+      "mapTopic": "pop"
+    },
+    {
+      "id": "geo-028",
+      "section": "he",
+      "topic": "Pastoralism",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The term 'transhumance' refers to:",
+      "options": [
+        { "text": "clearing a patch of forest, cultivating it for a few years and then moving to a new patch", "why": "This describes shifting cultivation, called jhuming in north-east India." },
+        { "text": "the permanent migration of workers from villages to cities", "why": "This is rural-to-urban migration, not transhumance." },
+        { "text": "rearing livestock on large commercial ranches", "why": "This is commercial livestock rearing, done on fixed ranches." },
+        { "text": "the seasonal movement of herders and their animals between mountain pastures and lowlands", "why": "Correct. Herders such as the Gujjars, Bakarwals and Gaddis take animals up to high pastures in summer and down to lower areas in winter." }
+      ],
+      "answer": 3,
+      "card": "Transhumance: seasonal movement of herders with livestock, up to mountain pastures in summer and down to plains in winter (Gaddis, Gujjars, Bakarwals).",
+      "source": "NCERT Class XII, Fundamentals of Human Geography, Ch. 5 (Primary Activities)",
+      "mapTopic": "econ"
+    },
+    {
+      "id": "geo-029",
+      "section": "mp",
+      "topic": "Straits",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nStrait : Water bodies it connects\n1. Strait of Hormuz : Persian Gulf and Gulf of Oman\n2. Bab-el-Mandeb : Red Sea and Mediterranean Sea\n3. Strait of Malacca : Andaman Sea and South China Sea\n4. Bosphorus : Black Sea and Aegean Sea\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Pairs 1 and 3 are both correct." },
+        { "text": "Only two", "why": "Correct. Bab-el-Mandeb links the Red Sea to the Gulf of Aden (the Suez Canal links the Red Sea to the Mediterranean). The Bosphorus links the Black Sea to the Sea of Marmara." },
+        { "text": "Only three", "why": "Pairs 2 and 4 are both wrong." },
+        { "text": "All four", "why": "Pairs 2 and 4 are wrong." }
+      ],
+      "answer": 1,
+      "card": "Bab-el-Mandeb: Red Sea to Gulf of Aden. Suez Canal: Red Sea to Mediterranean. Bosphorus: Black Sea to Marmara. Dardanelles: Marmara to Aegean.",
+      "source": "Standard school atlas; NCERT Class XII, Fundamentals of Human Geography, Ch. 8 (Transport and Communication)",
+      "mapTopic": "straits",
+      "trap": "similar_names"
+    },
+    {
+      "id": "geo-030",
+      "section": "mp",
+      "topic": "Caspian Sea",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following countries:\n1. Kazakhstan\n2. Uzbekistan\n3. Azerbaijan\n4. Turkmenistan\nHow many of the above have a coastline on the Caspian Sea?",
+      "options": [
+        { "text": "Only one", "why": "Three of the four border the Caspian Sea." },
+        { "text": "Only two", "why": "Three of the four border the Caspian Sea." },
+        { "text": "Only three", "why": "Correct. Uzbekistan has no Caspian coast; it is a double-landlocked country. The Caspian is bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan." },
+        { "text": "All four", "why": "Uzbekistan does not touch the Caspian. Its western part lies on the shrinking Aral Sea." }
+      ],
+      "answer": 2,
+      "card": "Caspian Sea littoral states: Russia, Kazakhstan, Turkmenistan, Iran, Azerbaijan. Uzbekistan is double-landlocked and shares the Aral Sea with Kazakhstan.",
+      "source": "Standard school atlas (political map of Asia)",
+      "mapTopic": "seas"
+    },
+    {
+      "id": "geo-031",
+      "section": "mp",
+      "topic": "Tropic of Cancer",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following States:\n1. Odisha\n2. Bihar\n3. Tripura\n4. Manipur\nHow many of the above does the Tropic of Cancer pass through?",
+      "options": [
+        { "text": "Only one", "why": "Correct. Only Tripura is crossed. Odisha lies wholly south of the Tropic, while Bihar and Manipur lie wholly north of it." },
+        { "text": "Only two", "why": "Only Tripura is crossed. Odisha is a common trap: it lies just south of the Tropic." },
+        { "text": "Only three", "why": "Only Tripura is crossed." },
+        { "text": "All four", "why": "Only Tripura is crossed." }
+      ],
+      "answer": 0,
+      "card": "Tropic of Cancer crosses 8 States: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. Not Odisha, Bihar or Manipur.",
+      "source": "NCERT Class IX, Contemporary India I, Ch. 1 (India: Size and Location); Survey of India political map",
+      "mapTopic": "lat"
+    },
+    {
+      "id": "geo-032",
+      "section": "mp",
+      "topic": "Himalayan passes",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nPass : State\n1. Shipki La : Himachal Pradesh\n2. Nathu La : Arunachal Pradesh\n3. Bomdi La : Arunachal Pradesh\n4. Lipulekh : Uttarakhand\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        { "text": "Only one", "why": "Three pairs are correct." },
+        { "text": "Only two", "why": "Three pairs are correct." },
+        { "text": "Only three", "why": "Correct. Nathu La is in Sikkim, on the route to Tibet through the Chumbi valley, not in Arunachal Pradesh." },
+        { "text": "All four", "why": "Pair 2 is wrong: Nathu La is in Sikkim." }
+      ],
+      "answer": 2,
+      "card": "Shipki La: Himachal (Sutlej enters India). Nathu La and Jelep La: Sikkim. Bomdi La: Arunachal. Lipulekh: Uttarakhand (Kailash Mansarovar route).",
+      "source": "NCERT Class XI, India: Physical Environment, Ch. 2 (Structure and Physiography); Survey of India political map",
+      "mapTopic": "passes",
+      "trap": "similar_names"
+    }
+  ]
+}

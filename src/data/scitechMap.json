@@ -1,0 +1,672 @@
+{
+  "sections": [
+    {
+      "id": "bio",
+      "name": "Basic biology and nutrition"
+    },
+    {
+      "id": "dis",
+      "name": "Diseases, vaccines and public health"
+    },
+    {
+      "id": "bt",
+      "name": "Biotechnology and genetics"
+    },
+    {
+      "id": "sp",
+      "name": "Space technology"
+    },
+    {
+      "id": "def",
+      "name": "Defence technology"
+    },
+    {
+      "id": "nuc",
+      "name": "Nuclear and energy technology"
+    },
+    {
+      "id": "ict",
+      "name": "IT, computing and AI"
+    },
+    {
+      "id": "phy",
+      "name": "Everyday physics, chemistry and new materials"
+    }
+  ],
+  "topics": [
+    {
+      "id": "cell",
+      "section": "bio",
+      "name": "Cell and its organelles",
+      "ref": "NCERT Class XI Biology, 'Cell: The Unit of Life'",
+      "desc": "Structure of prokaryotic and eukaryotic cells and the job of each organelle, a base for questions on biotech and disease.",
+      "facts": [
+        "Ribosomes occur in both prokaryotic and eukaryotic cells.",
+        "Mitochondria and chloroplasts carry their own DNA and ribosomes.",
+        "Lysosomes hold digestive enzymes; ribosomes make proteins."
+      ]
+    },
+    {
+      "id": "nutr",
+      "section": "bio",
+      "name": "Nutrition, vitamins and minerals",
+      "ref": "NCERT Class XI Biology, 'Biomolecules'; NIH Office of Dietary Supplements",
+      "desc": "Classes of nutrients, vitamins and minerals and the diseases caused by their deficiency, a regular source of matching questions.",
+      "facts": [
+        "Vitamin A deficiency causes night blindness; B1 causes beriberi; C causes scurvy; D causes rickets.",
+        "Niacin (B3) deficiency causes pellagra.",
+        "Iron deficiency is the commonest cause of anaemia in India."
+      ]
+    },
+    {
+      "id": "body",
+      "section": "bio",
+      "name": "Human physiology",
+      "ref": "NCERT Class XI Biology, 'Body Fluids and Circulation' and related chapters",
+      "desc": "Blood, circulation, digestion, breathing, excretion and hormones in the human body, tested through simple but tricky facts.",
+      "facts": [
+        "Red blood cells are the most numerous blood cells and mature ones lack a nucleus.",
+        "Platelets come from megakaryocytes in the bone marrow.",
+        "Group AB is the universal recipient and group O the universal donor in the ABO system."
+      ]
+    },
+    {
+      "id": "plant",
+      "section": "bio",
+      "name": "Plant physiology",
+      "ref": "NCERT Class XI Biology, 'Photosynthesis in Higher Plants'",
+      "desc": "Photosynthesis, respiration, plant hormones and growth, which also link to agriculture and climate questions.",
+      "facts": [
+        "Oxygen released in photosynthesis comes from the splitting of water.",
+        "Chlorophyll absorbs mainly blue and red light.",
+        "Auxins, gibberellins and cytokinins promote growth; abscisic acid slows it."
+      ]
+    },
+    {
+      "id": "micro",
+      "section": "bio",
+      "name": "Microorganisms",
+      "ref": "NCERT Class XII Biology, 'Microbes in Human Welfare'",
+      "desc": "Bacteria, viruses, fungi and protozoa: their structure and their uses and harms, a base for disease and biotech questions.",
+      "facts": [
+        "Viruses have no cell wall, ribosomes or metabolism of their own.",
+        "Antibiotics act on bacterial structures, so they do not work against viruses.",
+        "Microbes are used to make curd, biogas, enzymes and biofertilisers."
+      ]
+    },
+    {
+      "id": "infd",
+      "section": "dis",
+      "name": "Infectious diseases",
+      "ref": "NCERT Class XII Biology, 'Human Health and Disease'; WHO fact sheets",
+      "desc": "Pathogens behind common and emerging diseases and how they spread, including zoonoses, a frequent Prelims theme.",
+      "facts": [
+        "Tuberculosis, typhoid, cholera and leprosy are bacterial; malaria is protozoan; measles is viral.",
+        "Zoonoses pass from animals to humans; Nipah, rabies and leptospirosis are examples.",
+        "Kyasanur Forest Disease (monkey fever) spreads through tick bites."
+      ]
+    },
+    {
+      "id": "vacc",
+      "section": "dis",
+      "name": "Immunity and vaccines",
+      "ref": "NCERT Class XII Biology, 'Human Health and Disease'; WHO",
+      "desc": "How the immune system works and how different vaccine platforms train it, asked often since the COVID-19 vaccine drive.",
+      "facts": [
+        "Live attenuated vaccines contain a weakened pathogen that can still multiply.",
+        "Toxoid vaccines, such as tetanus, target a toxin rather than the microbe.",
+        "mRNA vaccines do not enter the nucleus or change the recipient's DNA."
+      ]
+    },
+    {
+      "id": "ncd",
+      "section": "dis",
+      "name": "Non-communicable and deficiency diseases",
+      "ref": "WHO fact sheets; NCERT Class XII Biology, 'Human Health and Disease'",
+      "desc": "Lifestyle diseases such as diabetes, heart disease and cancer, and deficiency disorders, which dominate India's disease burden.",
+      "facts": [
+        "Non-communicable diseases cause most deaths in India.",
+        "Type 1 diabetes is autoimmune; type 2 is linked to insulin resistance.",
+        "Cancer cells lose contact inhibition and divide without control."
+      ]
+    },
+    {
+      "id": "amr",
+      "section": "dis",
+      "name": "Antibiotics and antimicrobial resistance",
+      "ref": "WHO fact sheet on antimicrobial resistance",
+      "desc": "How microbes become resistant to drugs and why misuse in humans and animals spreads resistance, a recurring Prelims and Mains theme.",
+      "facts": [
+        "Antibiotics select resistant bacteria that already exist; misuse speeds this up.",
+        "Resistance genes can move between bacteria by horizontal gene transfer.",
+        "One Health links resistance in humans, animals and the environment."
+      ]
+    },
+    {
+      "id": "gen",
+      "section": "bt",
+      "name": "Genetics: DNA, RNA and heredity",
+      "ref": "NCERT Class XII Biology, 'Molecular Basis of Inheritance' and 'Principles of Inheritance and Variation'",
+      "desc": "Structure and roles of DNA and RNA, genes and inheritance, the base for all biotechnology questions.",
+      "facts": [
+        "RNA has uracil in place of thymine.",
+        "Human cells carry DNA in the nucleus and in mitochondria.",
+        "Mitochondrial DNA is inherited from the mother."
+      ]
+    },
+    {
+      "id": "gedit",
+      "section": "bt",
+      "name": "Genetic engineering and genome editing",
+      "ref": "NCERT Class XII Biology, 'Biotechnology: Principles and Processes'; DBT guidelines on genome-edited plants (2022)",
+      "desc": "Recombinant DNA tools and newer genome-editing methods such as CRISPR-Cas9, and how India regulates them.",
+      "facts": [
+        "Restriction enzymes cut DNA at specific sequences; ligase joins fragments.",
+        "CRISPR-Cas9 comes from a bacterial defence system; a guide RNA directs Cas9 to its target.",
+        "India exempts SDN-1 and SDN-2 genome-edited plants without foreign DNA from GM biosafety rules."
+      ]
+    },
+    {
+      "id": "gm",
+      "section": "bt",
+      "name": "GM crops and biosafety",
+      "ref": "NCERT Class XII Biology, 'Biotechnology and its Applications'; Rules, 1989 under the Environment (Protection) Act",
+      "desc": "Transgenic crops such as Bt cotton, how they work and how they are approved, a long-running policy debate.",
+      "facts": [
+        "Bt genes come from the soil bacterium Bacillus thuringiensis.",
+        "Bt protein is an inactive protoxin activated in the alkaline insect gut.",
+        "The Genetic Engineering Appraisal Committee (GEAC) sits under the Environment Ministry."
+      ]
+    },
+    {
+      "id": "stem",
+      "section": "bt",
+      "name": "Stem cells, cloning and assisted reproduction",
+      "ref": "NCERT Class XII Biology, 'Reproductive Health'; Nobel Prize in Physiology or Medicine 2012",
+      "desc": "Stem cell types, cloning, IVF and related techniques with their ethical and regulatory angles.",
+      "facts": [
+        "Induced pluripotent stem cells are made by reprogramming adult body cells.",
+        "Dolly the sheep (1996) was cloned by somatic cell nuclear transfer.",
+        "IVF joins egg and sperm outside the body before transferring the embryo."
+      ]
+    },
+    {
+      "id": "bioapp",
+      "section": "bt",
+      "name": "Applications of biotechnology",
+      "ref": "NCERT Class XII Biology, 'Biotechnology and its Applications'",
+      "desc": "Uses of biotechnology in health, farming, industry and the environment, such as diagnostics, biofuels and bioremediation.",
+      "facts": [
+        "Recombinant human insulin is made in bacteria.",
+        "PCR amplifies tiny amounts of DNA for diagnosis.",
+        "Bioremediation uses microbes to clean polluted soil and water."
+      ]
+    },
+    {
+      "id": "orbit",
+      "section": "sp",
+      "name": "Orbits and space basics",
+      "ref": "NCERT Class XI Physics, 'Gravitation'; ISRO",
+      "desc": "Types of orbits, escape velocity and Lagrange points, needed to read any space mission question.",
+      "facts": [
+        "A geostationary orbit lies about 35,786 km above the Equator with a period of one sidereal day.",
+        "Sun-synchronous polar orbits suit Earth observation.",
+        "L1 lies about 1.5 million km from Earth towards the Sun."
+      ]
+    },
+    {
+      "id": "lv",
+      "section": "sp",
+      "name": "Launch vehicles",
+      "ref": "ISRO, Launchers",
+      "desc": "ISRO's rockets and their propulsion stages, a staple of space questions.",
+      "facts": [
+        "PSLV has four stages: solid, liquid, solid, liquid.",
+        "GSLV and LVM3 use cryogenic upper stages burning liquid hydrogen and liquid oxygen.",
+        "SSLV is meant for small satellites in low Earth orbit."
+      ]
+    },
+    {
+      "id": "appsat",
+      "section": "sp",
+      "name": "Application satellites",
+      "ref": "ISRO, Satellite Navigation Services; ISRO, NISAR mission page",
+      "desc": "Communication, Earth-observation and navigation satellites, including NavIC and NISAR, and what they do for the economy and security.",
+      "facts": [
+        "NavIC covers India and up to about 1,500 km beyond its boundary.",
+        "NavIC offers a Standard Positioning Service and a Restricted Service.",
+        "NISAR, launched in 2025, is the first joint ISRO–NASA Earth-observation satellite."
+      ]
+    },
+    {
+      "id": "sci",
+      "section": "sp",
+      "name": "Space science and planetary missions",
+      "ref": "ISRO mission pages",
+      "desc": "ISRO missions to the Moon, Mars and the Sun and its space observatories, among the most asked space topics.",
+      "facts": [
+        "Chandrayaan-3 landed near the lunar south pole on 23 August 2023; that day is National Space Day.",
+        "Aditya-L1 observes the Sun from a halo orbit around L1.",
+        "AstroSat (2015) and XPoSat (2024) are ISRO's space observatories."
+      ]
+    },
+    {
+      "id": "hsf",
+      "section": "sp",
+      "name": "Human spaceflight and docking",
+      "ref": "ISRO, Gaganyaan; ISRO, SpaDeX",
+      "desc": "India's Gaganyaan programme and the docking and life-support technologies it needs.",
+      "facts": [
+        "Gaganyaan aims to send Indian astronauts to low Earth orbit.",
+        "SpaDeX demonstrated docking of two satellites in orbit in January 2025.",
+        "Crew escape systems protect astronauts if a launch fails."
+      ]
+    },
+    {
+      "id": "astro",
+      "section": "sp",
+      "name": "Astronomy and cosmology",
+      "ref": "NCERT Class XI Geography, 'The Origin and Evolution of the Earth'; NASA",
+      "desc": "Stars, black holes, gravitational waves and major telescopes, which appear as concept questions.",
+      "facts": [
+        "Stars shine by nuclear fusion of hydrogen into helium.",
+        "A black hole's gravity is so strong that light cannot escape.",
+        "Gravitational waves were first detected directly in 2015 by LIGO."
+      ]
+    },
+    {
+      "id": "msl",
+      "section": "def",
+      "name": "Missiles",
+      "ref": "DRDO; BrahMos Aerospace",
+      "desc": "Types of missiles and India's main missile systems, a regular defence technology topic.",
+      "facts": [
+        "Ballistic missiles are powered only early in flight; cruise missiles are powered throughout.",
+        "BrahMos is a supersonic cruise missile built with Russia.",
+        "Hypersonic means faster than about Mach 5."
+      ]
+    },
+    {
+      "id": "defs",
+      "section": "def",
+      "name": "Defence platforms and technologies",
+      "ref": "DRDO; Ministry of Defence",
+      "desc": "Stealth, radar, drones, air-defence systems and directed-energy weapons in the news.",
+      "facts": [
+        "Stealth design reduces an aircraft's radar cross-section and other signatures.",
+        "AESA radars steer beams electronically without moving the antenna.",
+        "Directed-energy weapons use lasers or microwaves to disable targets."
+      ]
+    },
+    {
+      "id": "fis",
+      "section": "nuc",
+      "name": "Nuclear fission and reactors",
+      "ref": "NPCIL; Department of Atomic Energy",
+      "desc": "How fission reactors work, including fuel, moderator and coolant, and the reactor types in India.",
+      "facts": [
+        "A moderator slows neutrons so that they can cause more fission.",
+        "Heavy water absorbs few neutrons, so PHWRs can use natural uranium.",
+        "Most Indian power reactors are PHWRs."
+      ]
+    },
+    {
+      "id": "nprog",
+      "section": "nuc",
+      "name": "India's three-stage nuclear programme",
+      "ref": "Department of Atomic Energy",
+      "desc": "Homi Bhabha's plan to use India's large thorium reserves through three linked reactor stages.",
+      "facts": [
+        "Stage 1: PHWRs on natural uranium; stage 2: fast breeders on plutonium; stage 3: thorium-based reactors.",
+        "Thorium-232 is fertile, not fissile; it is converted to uranium-233.",
+        "The 500 MWe PFBR at Kalpakkam uses liquid sodium coolant and reached first criticality on 6 April 2026."
+      ]
+    },
+    {
+      "id": "fus",
+      "section": "nuc",
+      "name": "Nuclear fusion",
+      "ref": "ITER Organization; Department of Atomic Energy",
+      "desc": "How fusion differs from fission and the status of fusion research such as ITER, in which India is a partner.",
+      "facts": [
+        "Fusion joins light nuclei such as deuterium and tritium.",
+        "Tokamaks confine hot plasma with magnetic fields.",
+        "India is one of the seven ITER members."
+      ]
+    },
+    {
+      "id": "rad",
+      "section": "nuc",
+      "name": "Radioactivity and isotopes",
+      "ref": "NCERT Class XII Physics, 'Nuclei'",
+      "desc": "Alpha, beta and gamma radiation, half-life and the uses of isotopes in medicine, farming and dating.",
+      "facts": [
+        "Half-life is the time for half of a radioactive sample to decay.",
+        "Carbon-14 dating works for once-living material up to about 50,000 years old.",
+        "Cobalt-60 gamma rays are used in cancer treatment and food irradiation."
+      ]
+    },
+    {
+      "id": "cen",
+      "section": "nuc",
+      "name": "Clean energy technologies",
+      "ref": "Ministry of New and Renewable Energy; National Green Hydrogen Mission",
+      "desc": "Solar cells, green hydrogen, fuel cells and batteries that drive India's energy transition.",
+      "facts": [
+        "Solar cells turn light into electricity through the photovoltaic effect.",
+        "Green hydrogen is made by electrolysis using renewable power.",
+        "Fuel cells produce electricity from hydrogen and oxygen, giving water as by-product."
+      ]
+    },
+    {
+      "id": "comp",
+      "section": "ict",
+      "name": "Computing and semiconductors",
+      "ref": "Ministry of Electronics and IT, India Semiconductor Mission",
+      "desc": "Basics of computers, chips and cloud computing, and why semiconductors matter for India.",
+      "facts": [
+        "Silicon is the main semiconductor used in chips.",
+        "Smaller process nodes pack more transistors on a chip.",
+        "Cloud computing delivers computing resources over the internet on demand."
+      ]
+    },
+    {
+      "id": "ai",
+      "section": "ict",
+      "name": "Artificial intelligence",
+      "ref": "NITI Aayog, National Strategy for Artificial Intelligence; NIST AI 600-1",
+      "desc": "Machine learning, deep learning and generative AI, their uses and risks, a fast-rising Prelims theme.",
+      "facts": [
+        "Machine learning learns patterns from data instead of following only hand-written rules.",
+        "Deep learning uses neural networks with many layers.",
+        "Large language models can produce fluent but false output, called hallucination."
+      ]
+    },
+    {
+      "id": "tel",
+      "section": "ict",
+      "name": "Telecom and networks",
+      "ref": "NCERT Class XII Physics, 'Ray Optics'; TRAI",
+      "desc": "Mobile generations, spectrum, optical fibre, Li-Fi and satellite internet.",
+      "facts": [
+        "Optical fibres carry light by total internal reflection.",
+        "Higher-frequency bands carry more data but cover shorter distances.",
+        "Li-Fi sends data using visible light."
+      ]
+    },
+    {
+      "id": "qt",
+      "section": "ict",
+      "name": "Quantum technology",
+      "ref": "Department of Science and Technology, National Quantum Mission",
+      "desc": "Qubits, quantum computing and quantum communication, backed in India by the National Quantum Mission.",
+      "facts": [
+        "A qubit can be in a superposition of 0 and 1.",
+        "Entangled particles show correlated measurement results.",
+        "Quantum key distribution can reveal eavesdropping."
+      ]
+    },
+    {
+      "id": "cyb",
+      "section": "ict",
+      "name": "Cybersecurity and blockchain",
+      "ref": "NITI Aayog, Blockchain: The India Strategy; CERT-In",
+      "desc": "Cyber threats, encryption and distributed ledgers, their uses and limits.",
+      "facts": [
+        "A blockchain links blocks of records with cryptographic hashes.",
+        "Proof of work and proof of stake are two ways to agree on new blocks.",
+        "Ransomware encrypts a victim's data and demands payment."
+      ]
+    },
+    {
+      "id": "mech",
+      "section": "phy",
+      "name": "Gravity, motion and pressure",
+      "ref": "NCERT Class XI Physics, 'Gravitation'",
+      "desc": "Everyday applications of gravity, motion, buoyancy and pressure.",
+      "facts": [
+        "Gravity at the space station's height is still about 90% of that at the surface.",
+        "Weightlessness in orbit comes from continuous free fall.",
+        "Escape velocity from Earth is about 11.2 km/s."
+      ]
+    },
+    {
+      "id": "opt",
+      "section": "phy",
+      "name": "Light and optics",
+      "ref": "NCERT Class X Science, 'The Human Eye and the Colourful World'",
+      "desc": "Reflection, refraction, dispersion and scattering, and natural events they explain.",
+      "facts": [
+        "The sky is blue because air molecules scatter shorter wavelengths more.",
+        "Rainbows form by dispersion, refraction and internal reflection in raindrops.",
+        "Danger signals are red because red light scatters least."
+      ]
+    },
+    {
+      "id": "wave",
+      "section": "phy",
+      "name": "Sound and the electromagnetic spectrum",
+      "ref": "NCERT Class XII Physics, 'Electromagnetic Waves'",
+      "desc": "Properties of sound and of radio, microwave, infrared, visible, ultraviolet, X-ray and gamma waves, and their uses.",
+      "facts": [
+        "Sound needs a medium; electromagnetic waves do not.",
+        "Ultrasound is above 20 kHz and is used in medical imaging.",
+        "Ozone absorbs most of the Sun's harmful ultraviolet radiation."
+      ]
+    },
+    {
+      "id": "elec",
+      "section": "phy",
+      "name": "Electricity and magnetism",
+      "ref": "NCERT Class X Science, 'Electricity' and 'Magnetic Effects of Electric Current'",
+      "desc": "Current, resistance, power and electromagnetism in household and industrial uses.",
+      "facts": [
+        "Household supply in India is AC at 220 V and 50 Hz.",
+        "Fuses and circuit breakers protect circuits from overload.",
+        "Electric motors turn electrical energy into mechanical energy."
+      ]
+    },
+    {
+      "id": "chem",
+      "section": "phy",
+      "name": "Everyday chemistry",
+      "ref": "NCERT Class X Science, 'Acids, Bases and Salts'",
+      "desc": "Acids, bases, salts and common compounds used at home and in industry.",
+      "facts": [
+        "Rain with pH below 5.6 is called acid rain.",
+        "Bleaching powder is calcium oxychloride; baking soda is sodium hydrogencarbonate.",
+        "Plaster of Paris is calcium sulphate hemihydrate; gypsum is the dihydrate."
+      ]
+    },
+    {
+      "id": "nano",
+      "section": "phy",
+      "name": "Nanotechnology and new materials",
+      "ref": "Department of Science and Technology, Nano Mission; Nobel Prize in Physics 2010",
+      "desc": "Nanomaterials such as graphene, carbon nanotubes and fullerenes and their uses and risks.",
+      "facts": [
+        "Graphene is a single layer of carbon atoms in a hexagonal lattice.",
+        "A fullerene such as C60 is a hollow cage of carbon atoms.",
+        "A nanometre is one billionth of a metre."
+      ]
+    }
+  ],
+  "links": [
+    [
+      "cell",
+      "micro"
+    ],
+    [
+      "cell",
+      "gen"
+    ],
+    [
+      "nutr",
+      "body"
+    ],
+    [
+      "nutr",
+      "ncd"
+    ],
+    [
+      "body",
+      "ncd"
+    ],
+    [
+      "plant",
+      "cell"
+    ],
+    [
+      "micro",
+      "infd"
+    ],
+    [
+      "micro",
+      "amr"
+    ],
+    [
+      "infd",
+      "vacc"
+    ],
+    [
+      "infd",
+      "amr"
+    ],
+    [
+      "vacc",
+      "bioapp"
+    ],
+    [
+      "gen",
+      "gedit"
+    ],
+    [
+      "gedit",
+      "gm"
+    ],
+    [
+      "gedit",
+      "stem"
+    ],
+    [
+      "gm",
+      "bioapp"
+    ],
+    [
+      "bioapp",
+      "micro"
+    ],
+    [
+      "orbit",
+      "lv"
+    ],
+    [
+      "orbit",
+      "mech"
+    ],
+    [
+      "lv",
+      "sci"
+    ],
+    [
+      "lv",
+      "msl"
+    ],
+    [
+      "appsat",
+      "orbit"
+    ],
+    [
+      "appsat",
+      "tel"
+    ],
+    [
+      "sci",
+      "astro"
+    ],
+    [
+      "hsf",
+      "lv"
+    ],
+    [
+      "hsf",
+      "orbit"
+    ],
+    [
+      "astro",
+      "fus"
+    ],
+    [
+      "msl",
+      "defs"
+    ],
+    [
+      "defs",
+      "wave"
+    ],
+    [
+      "fis",
+      "nprog"
+    ],
+    [
+      "fis",
+      "rad"
+    ],
+    [
+      "fus",
+      "rad"
+    ],
+    [
+      "cen",
+      "elec"
+    ],
+    [
+      "cen",
+      "nano"
+    ],
+    [
+      "comp",
+      "ai"
+    ],
+    [
+      "comp",
+      "qt"
+    ],
+    [
+      "comp",
+      "nano"
+    ],
+    [
+      "ai",
+      "cyb"
+    ],
+    [
+      "qt",
+      "cyb"
+    ],
+    [
+      "tel",
+      "opt"
+    ],
+    [
+      "tel",
+      "wave"
+    ],
+    [
+      "opt",
+      "wave"
+    ],
+    [
+      "chem",
+      "nano"
+    ],
+    [
+      "elec",
+      "wave"
+    ],
+    [
+      "rad",
+      "wave"
+    ]
+  ]
+}

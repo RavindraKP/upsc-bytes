@@ -1,0 +1,73 @@
+/* UPSC Bytes design tokens. See docs/design/design-system.md. */
+:root {
+  --paper: #faf8f4;
+  --surface: #ffffff;
+  --sunk: #f2efe8;
+  --ink: #141824;
+  --ink-2: #474e5e;
+  --ink-3: #6a7080;
+  --line: #e5e0d6;
+  --line-strong: #d3ccbf;
+  --marigold: #f2a900;
+  --marigold-ink: #7a5200;
+  --marigold-soft: #fff2cc;
+  --good: #12805c;
+  --good-soft: #e2f3eb;
+  --bad: #c2412f;
+  --bad-soft: #fbe8e4;
+  --info: #2d5bd0;
+  --info-soft: #e6ecfa;
+  --on-ink: #faf8f4;
+  --ledge: #000000;
+  --shadow-sheet: 0 -8px 32px rgba(20, 24, 36, 0.14);
+
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-ui: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-hi: 'Mukta', 'Figtree', sans-serif;
+
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-pill: 999px;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px; --s6: 24px; --s8: 32px; --s10: 40px; --s14: 56px;
+
+  --t-press: 120ms;
+  --t-state: 200ms;
+  --t-enter: 320ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --tabbar-h: 64px;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --paper: #0e1116;
+  --surface: #161a21;
+  --sunk: #1c2129;
+  --ink: #f3f1ec;
+  --ink-2: #b9bdc7;
+  --ink-3: #8c92a0;
+  --line: #2a303a;
+  --line-strong: #3a414d;
+  --marigold: #f5b524;
+  --marigold-ink: #f5b524;
+  --marigold-soft: #3a2f12;
+  --good: #3cc08e;
+  --good-soft: #12301f;
+  --bad: #f07563;
+  --bad-soft: #3a1a16;
+  --info: #7ea2ff;
+  --info-soft: #1a2440;
+  --on-ink: #0e1116;
+  --ledge: #8c92a0;
+  --shadow-sheet: 0 -8px 32px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+:root[data-text='large'] { font-size: 112.5%; }
+:root[lang='hi'] body { font-family: var(--font-hi); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-press: 0ms; --t-state: 0ms; --t-enter: 0ms; }
+  *, *::before, *::after { animation-duration: 0ms !important; transition-duration: 0ms !important; }
+}

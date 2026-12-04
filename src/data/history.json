@@ -1,0 +1,619 @@
+{
+  "subject": "history",
+  "subjectName": "History",
+  "sections": [
+    {"id": "pv", "name": "Prehistory, Harappan and Vedic age", "weight": 0.1},
+    {"id": "em", "name": "Mahajanapadas, Mauryas and post-Mauryan India", "weight": 0.12},
+    {"id": "gs", "name": "Guptas, Harsha and the Deccan kingdoms", "weight": 0.08},
+    {"id": "rk", "name": "Regional kingdoms (c. 750 to 1200)", "weight": 0.05},
+    {"id": "ds", "name": "Delhi Sultanate and Vijayanagara", "weight": 0.07},
+    {"id": "mg", "name": "Mughals, Marathas and the 18th century", "weight": 0.08},
+    {"id": "bc", "name": "Company rule: expansion, administration and economy (1757 to 1857)", "weight": 0.12},
+    {"id": "sr", "name": "Reform, the Revolt of 1857 and early nationalism", "weight": 0.13},
+    {"id": "fs", "name": "Freedom struggle (1905 to 1947)", "weight": 0.25}
+  ],
+  "patterns": [
+    {"id": "single", "name": "Single fact"},
+    {"id": "statements", "name": "Which statements are correct"},
+    {"id": "how_many", "name": "How many of the above"},
+    {"id": "pairs", "name": "Matched pairs"},
+    {"id": "statement_pair", "name": "Statement I and Statement II"}
+  ],
+  "questions": [
+    {
+      "id": "his-001",
+      "section": "pv",
+      "topic": "Harappan sites",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nHarappan site : Feature or finding\n1. Kalibangan : Traces of a ploughed field\n2. Dholavira : A series of large reservoirs for storing water\n3. Chanhudaro : The Great Bath\n4. Lothal : Located on the bank of the river Ravi\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {"text": "Only one", "why": "Two pairs are correct: Kalibangan and Dholavira."},
+        {"text": "Only two", "why": "Correct. Pairs 1 and 2 are right. The Great Bath is at Mohenjodaro, not Chanhudaro, and the site on the Ravi is Harappa. Lothal is in Gujarat, near the Gulf of Khambhat."},
+        {"text": "Only three", "why": "Only two pairs are correct. Chanhudaro is known for craft production such as bead-making, not the Great Bath."},
+        {"text": "All four", "why": "Pairs 3 and 4 are wrong: the Great Bath is at Mohenjodaro, and Harappa, not Lothal, lies on the Ravi."}
+      ],
+      "answer": 1,
+      "card": "Kalibangan: ploughed field. Dholavira: water reservoirs. Mohenjodaro: Great Bath. Harappa: on the Ravi. Chanhudaro: bead-making. Lothal: Gujarat coast.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 1; UNESCO World Heritage List, Dholavira: a Harappan City",
+      "mapTopic": "hrsite",
+      "trap": "similar_names"
+    },
+    {
+      "id": "his-002",
+      "section": "pv",
+      "topic": "Rigvedic age",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Rigveda:\n1. It is arranged in ten books called mandalas.\n2. The Gayatri mantra, addressed to the sun deity Savitr, is part of it.\n3. Its hymns show that iron, called 'krishna ayas', was in wide use.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 and 2 only", "why": "Correct. The Rigveda has ten mandalas, and the Gayatri mantra is in its third mandala. In the Rigveda, 'ayas' most likely meant copper or bronze; iron, called krishna or shyama ayas, appears in later Vedic texts."},
+        {"text": "2 and 3 only", "why": "Statement 3 is wrong: iron belongs to the later Vedic period. Statement 1 is correct."},
+        {"text": "1 and 3 only", "why": "Statement 3 is wrong, and statement 2 is correct."},
+        {"text": "1, 2 and 3", "why": "Statement 3 is wrong: 'krishna ayas' (black metal, iron) is a later Vedic term."}
+      ],
+      "answer": 0,
+      "card": "Rigveda: 10 mandalas; Gayatri mantra in Mandala III. Rigvedic 'ayas' = copper or bronze. Iron (krishna or shyama ayas) appears in later Vedic texts.",
+      "source": "R.S. Sharma, Ancient India (old NCERT Class XI), chapters on the Rigvedic and later Vedic phases",
+      "mapTopic": "vedic",
+      "trap": "partially_true"
+    },
+    {
+      "id": "his-003",
+      "section": "pv",
+      "topic": "Harappan civilisation",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Harappan civilisation:\n1. Most Harappan seals carry a short line of script along with an animal motif.\n2. The Harappan script has not yet been convincingly deciphered.\n3. Harappan weights were usually cubes of chert, and the lower denominations followed a binary pattern.\n4. The Harappans generally cremated their dead.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Three statements are correct."},
+        {"text": "Only two", "why": "Three statements are correct. Only statement 4 is wrong."},
+        {"text": "Only three", "why": "Correct. Statements 1, 2 and 3 are true. Statement 4 is wrong: at Harappan sites the dead were generally laid in pits, that is, buried."},
+        {"text": "All four", "why": "Statement 4 is wrong: Harappan burials, not cremation, are the usual finding."}
+      ],
+      "answer": 2,
+      "card": "Harappan seals: script plus animal motif. Script undeciphered, likely right to left. Weights: chert cubes, binary in lower values (1, 2, 4, 8...). Dead buried in pits.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 1",
+      "mapTopic": "hrp"
+    },
+    {
+      "id": "his-004",
+      "section": "em",
+      "topic": "Mahajanapadas",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Which one of the following was NOT among the sixteen mahajanapadas listed in the Buddhist text Anguttara Nikaya?",
+      "options": [
+        {"text": "Avanti", "why": "Avanti, with its capital at Ujjayini, is in the list."},
+        {"text": "Gandhara", "why": "Gandhara, in the north-west, is in the list."},
+        {"text": "Vatsa", "why": "Vatsa (Vamsa), with its capital at Kaushambi, is in the list."},
+        {"text": "Kalinga", "why": "Correct. Kalinga does not appear among the sixteen. It is best known from Ashoka's conquest in the 3rd century BCE."}
+      ],
+      "answer": 3,
+      "card": "The 16 mahajanapadas include Magadha, Kosala, Vajji, Avanti, Vatsa, Gandhara, Kamboja and Assaka. Kalinga is not in the list.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 2; Anguttara Nikaya",
+      "mapTopic": "mjp",
+      "trap": "negation"
+    },
+    {
+      "id": "his-005",
+      "section": "em",
+      "topic": "Ashoka's inscriptions",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the inscriptions of Ashoka:\n1. Most of them are in Prakrit and written in the Brahmi script.\n2. Some of those in the north-west of the subcontinent use the Kharosthi script.\n3. Major Rock Edict XIII, which describes the Kalinga war, is engraved at Dhauli and Jaugada in Odisha.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 only", "why": "Statement 2 is also correct: inscriptions at Shahbazgarhi and Mansehra use Kharosthi."},
+        {"text": "1 and 2 only", "why": "Correct. Statement 3 is wrong. At Dhauli and Jaugada, inside Kalinga itself, Rock Edicts XI to XIII are left out and two Separate Rock Edicts appear instead."},
+        {"text": "2 and 3 only", "why": "Statement 1 is correct and statement 3 is wrong."},
+        {"text": "1, 2 and 3", "why": "Statement 3 is wrong. The account of the Kalinga war in Edict XIII is not engraved at the two Kalinga sites."}
+      ],
+      "answer": 1,
+      "card": "Ashokan scripts: Brahmi mostly; Kharosthi in the north-west; Greek and Aramaic in Afghanistan. Dhauli and Jaugada omit Rock Edict XIII (Kalinga war).",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 2; E. Hultzsch, Corpus Inscriptionum Indicarum Vol. I (Inscriptions of Asoka)",
+      "mapTopic": "ashoka",
+      "trap": "partially_true"
+    },
+    {
+      "id": "his-006",
+      "section": "em",
+      "topic": "Sources on the Mauryas",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: What we know of Megasthenes' account of Mauryan India comes from passages quoted by later Greek and Roman writers.\nStatement-II: The original text of Megasthenes' Indica has not survived.\nWhich one of the following is correct?",
+      "options": [
+        {"text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Correct. Because the Indica itself is lost, historians rely on fragments preserved by later writers such as Strabo and Arrian."},
+        {"text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "The loss of the original is exactly why we depend on later quotations."},
+        {"text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct: no copy of the original Indica survives."},
+        {"text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct."}
+      ],
+      "answer": 0,
+      "card": "Megasthenes, envoy of Seleucus Nicator to Chandragupta Maurya, wrote the Indica. It is lost; only fragments quoted by later writers survive.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 2",
+      "mapTopic": "msrc"
+    },
+    {
+      "id": "his-007",
+      "section": "em",
+      "topic": "Sangam age and trade",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Ashoka's inscriptions name the Cholas and the Pandyas among peoples living beyond the borders of his empire.\n2. Muziris, a port mentioned in Tamil and Roman sources, lay on the east coast of India.\n3. Arikamedu, near present-day Puducherry, has yielded evidence of trade with the Roman world.\n4. Tamil Sangam texts use the term 'muvendar' for the heads of three ruling lineages: the Cheras, Cholas and Pandyas.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Three statements are correct."},
+        {"text": "Only two", "why": "Three statements are correct. Only statement 2 is wrong."},
+        {"text": "Only three", "why": "Correct. Statement 2 is wrong: Muziris was on the west (Malabar) coast, in present-day Kerala. Arikamedu is the east-coast site."},
+        {"text": "All four", "why": "Statement 2 is wrong: Muziris was a west-coast port."}
+      ],
+      "answer": 2,
+      "card": "Muvendar: Chera, Chola, Pandya. Muziris: west coast (Kerala). Arikamedu: east coast near Puducherry. Both traded with Rome.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 2; Ashoka's Rock Edicts II and XIII",
+      "mapTopic": "sangam"
+    },
+    {
+      "id": "his-008",
+      "section": "em",
+      "topic": "Inscriptions as sources",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nInscription : Ruler it chiefly celebrates\n1. Prayaga prashasti (Allahabad pillar) : Samudragupta\n2. Junagadh rock inscription : Rudradaman I\n3. Hathigumpha inscription : Kharavela\n4. Nasik inscription of Gautami Balashri : Kanishka\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {"text": "Only one", "why": "Three pairs are correct."},
+        {"text": "Only two", "why": "Three pairs are correct. Only pair 4 is wrong."},
+        {"text": "Only three", "why": "Correct. Pair 4 is wrong: Gautami Balashri's Nasik inscription praises her son, the Satavahana ruler Gautamiputra Satakarni, not the Kushana ruler Kanishka."},
+        {"text": "All four", "why": "Pair 4 is wrong: the Nasik inscription celebrates Gautamiputra Satakarni."}
+      ],
+      "answer": 2,
+      "card": "Prayaga prashasti (Harishena): Samudragupta. Junagadh: Rudradaman I. Hathigumpha: Kharavela of Kalinga. Nasik (Gautami Balashri): Gautamiputra Satakarni.",
+      "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 2 and Ch. 3",
+      "mapTopic": "insc",
+      "trap": "similar_names"
+    },
+    {
+      "id": "his-009",
+      "section": "gs",
+      "topic": "Guptas and foreign travellers",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements:\n1. The Gupta era is generally reckoned from 319–320 CE.\n2. The Chinese pilgrim Faxian visited India during the reign of Chandragupta II.\n3. The Chinese pilgrim Xuanzang visited India during the reign of Skandagupta.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 only", "why": "Statement 2 is also correct: Faxian travelled in India in the early 5th century, under Chandragupta II."},
+        {"text": "3 only", "why": "Statement 3 is wrong. Xuanzang came in the 7th century, during Harsha's reign."},
+        {"text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct."},
+        {"text": "1 and 2 only", "why": "Correct. The Gupta era begins in 319–320 CE, linked to Chandragupta I. Xuanzang visited in the 7th century, when Harsha ruled, not Skandagupta (5th century)."}
+      ],
+      "answer": 3,
+      "card": "Gupta era: 319–320 CE. Faxian: Chandragupta II (early 5th century). Xuanzang: Harsha (7th century).",
+      "source": "R.S. Sharma, Ancient India (old NCERT Class XI), chapters on the Guptas and Harsha; NCERT Class XII, Themes in Indian History Part II, Ch. 5",
+      "mapTopic": "travel",
+      "trap": "chronology"
+    },
+    {
+      "id": "his-010",
+      "section": "gs",
+      "topic": "Harsha and the Chalukyas",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: Harsha's attempt to extend his power south of the Narmada was checked by the Chalukya ruler Pulakeshin II.\nStatement-II: The Aihole inscription was composed by Ravikirti, the court poet of Pulakeshin II.\nWhich one of the following is correct?",
+      "options": [
+        {"text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Who wrote the Aihole inscription is a fact about the source. It does not explain why Harsha was stopped."},
+        {"text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Correct. Both are true. The Aihole prashasti records Pulakeshin II's victory over Harsha, but the authorship of the inscription does not explain the outcome."},
+        {"text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct: Ravikirti composed the Aihole prashasti."},
+        {"text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct: Pulakeshin II stopped Harsha's march into the Deccan."}
+      ],
+      "answer": 1,
+      "card": "Pulakeshin II (Chalukyas of Vatapi) checked Harsha at the Narmada. Source: Aihole prashasti by court poet Ravikirti.",
+      "source": "NCERT Class VI, Our Pasts I (2006 edition), Ch. 11; Aihole inscription of Pulakeshin II",
+      "mapTopic": "harsha"
+    },
+    {
+      "id": "his-011",
+      "section": "rk",
+      "topic": "Chola village assemblies",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: The Uttaramerur inscriptions state that members of the village sabha were chosen by a show of hands among all adult villagers.\nStatement-II: In Chola times, the sabha was the assembly of prominent brahmin landholders in brahmadeya villages.\nWhich one of the following is correct?",
+      "options": [
+        {"text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Statement-I is wrong, so this cannot be the answer."},
+        {"text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-I is wrong: members were chosen by lot, not by a show of hands."},
+        {"text": "Statement-I is correct, but Statement-II is incorrect", "why": "It is the other way round: Statement-I is wrong and Statement-II is correct."},
+        {"text": "Statement-I is incorrect, but Statement-II is correct", "why": "Correct. The Uttaramerur inscriptions describe choosing members by lot: names of eligible men were written on palm-leaf tickets and drawn from a pot. Eligibility was also limited by land, house and learning, so it was never all adult villagers."}
+      ],
+      "answer": 3,
+      "card": "Uttaramerur (Chola, 10th century): sabha members chosen by lot from palm-leaf tickets, with rules on property and learning. Sabha = brahmin landholders of a brahmadeya.",
+      "source": "NCERT Class VII, Our Pasts II, Ch. 2 (New Kings and Kingdoms)",
+      "mapTopic": "chola"
+    },
+    {
+      "id": "his-012",
+      "section": "rk",
+      "topic": "Tripartite struggle",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The long contest among the Gurjara-Pratiharas, the Palas and the Rashtrakutas in the 8th to 10th centuries was mainly for control of which city?",
+      "options": [
+        {"text": "Kannauj", "why": "Correct. Kannauj in the Ganga valley was the prize in this 'tripartite struggle'."},
+        {"text": "Pataliputra", "why": "Pataliputra was the Mauryan and early Gupta capital, but it was not the focus of this contest."},
+        {"text": "Vatapi", "why": "Vatapi (Badami) was the capital of the early Chalukyas in the Deccan."},
+        {"text": "Ujjain", "why": "Ujjain was important in Malwa, but the three powers fought over Kannauj."}
+      ],
+      "answer": 0,
+      "card": "Tripartite struggle: Gurjara-Pratiharas, Palas, Rashtrakutas, fighting over Kannauj (c. 8th to 10th centuries).",
+      "source": "NCERT Class VII, Our Pasts II, Ch. 2 (New Kings and Kingdoms)",
+      "mapTopic": "tri"
+    },
+    {
+      "id": "his-013",
+      "section": "ds",
+      "topic": "Delhi Sultans and their measures",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nSultan : Measure associated with him\n1. Iltutmish : Silver tanka and copper jital\n2. Balban : Court rituals of sijda and paibos\n3. Alauddin Khalji : Control of prices in the markets of Delhi\n4. Muhammad bin Tughluq : Token currency\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {"text": "Only one", "why": "All four pairs are correct."},
+        {"text": "Only two", "why": "All four pairs are correct."},
+        {"text": "Only three", "why": "All four pairs are correct. Check each one: none is mismatched."},
+        {"text": "All four", "why": "Correct. Iltutmish standardised the silver tanka and copper jital; Balban required prostration (sijda) and kissing the monarch's feet (paibos); Alauddin fixed market prices; Muhammad bin Tughluq issued token coins of base metal."}
+      ],
+      "answer": 3,
+      "card": "Iltutmish: tanka and jital. Balban: sijda and paibos. Alauddin Khalji: market price control. Muhammad bin Tughluq: token currency, capital to Daulatabad.",
+      "source": "NCERT Class VII, Our Pasts II, Ch. 3 (The Delhi Sultans); Satish Chandra, Medieval India (old NCERT Class XI)",
+      "mapTopic": "sultan"
+    },
+    {
+      "id": "his-014",
+      "section": "ds",
+      "topic": "Vijayanagara",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Vijayanagara empire:\n1. Its founders, Harihara and Bukka, began the Saluva dynasty.\n2. Krishnadeva Raya belonged to the Sangama dynasty.\n3. Amara-nayakas were military commanders who were given territories to govern by the raya.\n4. In 1565, its army was defeated by the combined forces of the Deccan sultanates at the battle of Rakshasi-Tangadi (Talikota).\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Two statements, 3 and 4, are correct."},
+        {"text": "Only two", "why": "Correct. Statements 1 and 2 swap the dynasties. Harihara and Bukka founded the Sangama dynasty (1336); Krishnadeva Raya belonged to the Tuluva dynasty. The Saluvas came in between."},
+        {"text": "Only three", "why": "Both statements 1 and 2 are wrong."},
+        {"text": "All four", "why": "Statements 1 and 2 are wrong. The order of dynasties was Sangama, Saluva, Tuluva, Aravidu."}
+      ],
+      "answer": 1,
+      "card": "Vijayanagara dynasties in order: Sangama (founded 1336), Saluva, Tuluva (Krishnadeva Raya), Aravidu. Defeated at Rakshasi-Tangadi (Talikota), 1565.",
+      "source": "NCERT Class XII, Themes in Indian History Part II, Ch. 7 (An Imperial Capital: Vijayanagara)",
+      "mapTopic": "vijay",
+      "trap": "similar_names"
+    },
+    {
+      "id": "his-015",
+      "section": "mg",
+      "topic": "Mughal administration",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about Mughal administration:\n1. A mansabdar's sawar rank fixed his personal status and salary, while his zat rank fixed the number of horsemen he had to maintain.\n2. The revenue system worked out under Akbar by Todar Mal, based on a survey of crop yields and prices, is known as zabt.\n3. Mansabdars were mostly paid through revenue assignments called jagirs, which were not hereditary and could be transferred.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 only", "why": "Statement 1 is wrong: it swaps zat and sawar."},
+        {"text": "1 and 2 only", "why": "Statement 1 is wrong, and statement 3 is correct."},
+        {"text": "2 and 3 only", "why": "Correct. Zat fixed rank and salary; sawar fixed the number of cavalrymen. Todar Mal's survey led to the zabt system, and jagirs were transferable revenue assignments."},
+        {"text": "1, 2 and 3", "why": "Statement 1 is wrong: zat is personal rank, sawar is cavalry."}
+      ],
+      "answer": 2,
+      "card": "Zat = personal rank and salary. Sawar = horsemen to maintain. Jagir = transferable revenue assignment. Zabt = Todar Mal's survey-based revenue system.",
+      "source": "NCERT Class VII, Our Pasts II, Ch. 4 (The Mughal Empire)",
+      "mapTopic": "madmin",
+      "trap": "similar_names"
+    },
+    {
+      "id": "his-016",
+      "section": "mg",
+      "topic": "Marathas",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Chauth was a Maratha claim to one-fourth of the land revenue of an area.\n2. Sardeshmukhi was a Maratha claim to one-fourth of the land revenue, collected in addition to chauth.\n3. The Third Battle of Panipat (1761) was fought between the Marathas and Nadir Shah.\n4. Shivaji was crowned at Pune in 1674.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Correct. Only statement 1 is right. Sardeshmukhi was about 9 to 10 per cent, not one-fourth. Panipat (1761) was fought against Ahmad Shah Abdali; Nadir Shah had raided Delhi in 1739. Shivaji was crowned at Raigad."},
+        {"text": "Only two", "why": "Only statement 1 is correct. Statement 2 wrongly gives sardeshmukhi the same rate as chauth."},
+        {"text": "Only three", "why": "Statements 2, 3 and 4 are all wrong."},
+        {"text": "All four", "why": "Only statement 1 is correct."}
+      ],
+      "answer": 0,
+      "card": "Chauth = 25% of land revenue; sardeshmukhi = 9 to 10%. Panipat III (1761): Marathas vs Ahmad Shah Abdali. Shivaji crowned at Raigad, 1674.",
+      "source": "NCERT Class VII, Our Pasts II, Ch. 10 (Eighteenth-Century Political Formations)",
+      "mapTopic": "maratha",
+      "trap": "number_detail"
+    },
+    {
+      "id": "his-017",
+      "section": "bc",
+      "topic": "British expansion",
+      "pattern": "single",
+      "difficulty": 2,
+      "stem": "Consider the following events:\n1. Treaty of Allahabad\n2. Battle of Plassey\n3. Treaty of Salbai\n4. Nizam of Hyderabad accepts Wellesley's subsidiary alliance\nWhat is the correct chronological order of the above events, starting from the earliest?",
+      "options": [
+        {"text": "2-1-3-4", "why": "Correct. Plassey (1757), Treaty of Allahabad granting the diwani (1765), Treaty of Salbai ending the First Anglo-Maratha War (1782), Hyderabad's subsidiary alliance (1798)."},
+        {"text": "1-2-3-4", "why": "Plassey (1757) came before the Treaty of Allahabad (1765)."},
+        {"text": "2-1-4-3", "why": "Salbai (1782) came before Wellesley, who arrived as Governor-General in 1798."},
+        {"text": "2-3-1-4", "why": "The Treaty of Allahabad (1765) came well before Salbai (1782)."}
+      ],
+      "answer": 0,
+      "card": "Plassey 1757, Buxar 1764, Allahabad (diwani) 1765, Salbai 1782, subsidiary alliance with Hyderabad 1798.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 2 (From Trade to Territory)",
+      "mapTopic": "exp",
+      "trap": "chronology"
+    },
+    {
+      "id": "his-018",
+      "section": "bc",
+      "topic": "Land revenue settlements",
+      "pattern": "pairs",
+      "difficulty": 1,
+      "stem": "Consider the following pairs:\nRevenue system : Party with whom revenue was settled\n1. Permanent Settlement : Zamindars\n2. Ryotwari : Village headmen, on behalf of the whole village\n3. Mahalwari : The village or group of villages (mahal), through the headman\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {"text": "Only one", "why": "Two pairs are correct: the Permanent Settlement and the Mahalwari system."},
+        {"text": "Only two", "why": "Correct. Pair 2 is wrong. Under the ryotwari system, developed by Alexander Read and Thomas Munro in the south, revenue was settled directly with individual cultivators (ryots)."},
+        {"text": "All three", "why": "Pair 2 is wrong: ryotwari settled directly with cultivators, not village headmen."},
+        {"text": "None", "why": "Pairs 1 and 3 are correct."}
+      ],
+      "answer": 1,
+      "card": "Permanent Settlement (1793, Bengal): zamindars. Mahalwari (Holt Mackenzie, 1822, North Western Provinces): village or mahal. Ryotwari (Read, Munro, South): cultivators.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 3 (Ruling the Countryside)",
+      "mapTopic": "land"
+    },
+    {
+      "id": "his-019",
+      "section": "bc",
+      "topic": "Acts of Company rule",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Regulating Act of 1773 made the Governor of Bengal the Governor-General of Bengal.\n2. Pitt's India Act of 1784 set up a Board of Control in Britain to oversee the Company's political affairs in India.\n3. The Charter Act of 1813 ended the Company's monopoly of trade with India, but left it the monopoly of the tea trade and of trade with China.\n4. The Charter Act of 1833 made the Governor-General of Bengal the Governor-General of India.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "All four statements are correct."},
+        {"text": "Only two", "why": "All four statements are correct."},
+        {"text": "Only three", "why": "All four statements are correct. Statement 3 is often wrongly thought to cover China; the 1813 Act did keep the China and tea monopolies."},
+        {"text": "All four", "why": "Correct. Warren Hastings became the first Governor-General of Bengal under the 1773 Act, and William Bentinck the first Governor-General of India under the 1833 Act, which also ended the Company's remaining trade."}
+      ],
+      "answer": 3,
+      "card": "1773: Governor-General of Bengal. 1784: Board of Control. 1813: Indian trade opened, tea and China kept. 1833: Governor-General of India, Company trade ended.",
+      "source": "Bipan Chandra, Modern India (old NCERT Class XII); NCERT Class XI, Indian Constitution at Work (background)",
+      "mapTopic": "acts",
+      "trap": "number_detail"
+    },
+    {
+      "id": "his-020",
+      "section": "bc",
+      "topic": "Decline of Indian textiles",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: In the first half of the 19th century, exports of Indian cotton textiles fell sharply.\nStatement-II: Cheap machine-made cotton goods from Britain entered Indian markets, while Indian textiles faced heavy import duties in Britain.\nWhich one of the following is correct?",
+      "options": [
+        {"text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Correct. Tariffs shut Indian cloth out of Britain, and cheaper Manchester goods took over both export and home markets, so Indian textile exports collapsed."},
+        {"text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-II gives the main reasons for the decline described in Statement-I."},
+        {"text": "Statement-I is correct, but Statement-II is incorrect", "why": "Statement-II is correct: British industry was protected by duties on Indian cloth."},
+        {"text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct: Indian textile exports declined steeply in this period."}
+      ],
+      "answer": 0,
+      "card": "Deindustrialisation: British tariffs on Indian cloth plus cheap Manchester imports led to a sharp fall in Indian textile exports after about 1800.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 7 (Weavers, Iron Smelters and Factory Owners)",
+      "mapTopic": "econ"
+    },
+    {
+      "id": "his-021",
+      "section": "bc",
+      "topic": "Doctrine of Lapse",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following:\n1. Satara\n2. Punjab\n3. Awadh\n4. Sindh\nHow many of the above were annexed by the British by applying the Doctrine of Lapse?",
+      "options": [
+        {"text": "Only one", "why": "Correct. Only Satara (1848) was taken under the Doctrine of Lapse. Punjab was annexed after the Second Anglo-Sikh War (1849), Sindh was conquered (1843), and Awadh was annexed in 1856 on the charge of misgovernment."},
+        {"text": "Only two", "why": "Only Satara fits. Awadh is a common trap: its ruler had heirs, and the stated ground was misgovernment."},
+        {"text": "Only three", "why": "Only Satara was annexed by lapse."},
+        {"text": "All four", "why": "Punjab and Sindh were taken by war, and Awadh for alleged misgovernment."}
+      ],
+      "answer": 0,
+      "card": "Doctrine of Lapse (Dalhousie): Satara 1848, Sambalpur 1850, Udaipur 1852, Nagpur 1853, Jhansi 1854. Awadh 1856 was annexed for 'misgovernment'.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 2 (From Trade to Territory)",
+      "mapTopic": "exp",
+      "trap": "partially_true"
+    },
+    {
+      "id": "his-022",
+      "section": "sr",
+      "topic": "Social reform movements",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements:\n1. Raja Rammohun Roy campaigned against sati, which was banned in 1829.\n2. Ishwar Chandra Vidyasagar's efforts led to the law permitting widow remarriage in 1856.\n3. The Satyashodhak Samaj was founded by Jyotirao Phule.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 and 2 only", "why": "Statement 3 is also correct: Phule founded the Satyashodhak Samaj in 1873."},
+        {"text": "2 and 3 only", "why": "Statement 1 is also correct: sati was banned under Governor-General William Bentinck in 1829."},
+        {"text": "1 and 3 only", "why": "Statement 2 is also correct: the Hindu Widows' Remarriage Act was passed in 1856."},
+        {"text": "1, 2 and 3", "why": "Correct. All three statements are true."}
+      ],
+      "answer": 3,
+      "card": "Sati banned 1829 (Rammohun Roy's campaign). Widow Remarriage Act 1856 (Vidyasagar). Satyashodhak Samaj 1873 (Jyotirao Phule).",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 8 (Women, Caste and Reform)",
+      "mapTopic": "reform"
+    },
+    {
+      "id": "his-023",
+      "section": "sr",
+      "topic": "Revolt of 1857",
+      "pattern": "pairs",
+      "difficulty": 1,
+      "stem": "Consider the following pairs:\nCentre of the 1857 revolt : Leader\n1. Kanpur : Nana Saheb\n2. Lucknow : Begum Hazrat Mahal\n3. Arrah : Kunwar Singh\n4. Bareilly : Khan Bahadur Khan\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {"text": "Only one", "why": "All four pairs are correct."},
+        {"text": "Only two", "why": "All four pairs are correct."},
+        {"text": "Only three", "why": "All four pairs are correct."},
+        {"text": "All four", "why": "Correct. Nana Saheb (adopted son of Peshwa Baji Rao II) led at Kanpur, Begum Hazrat Mahal at Lucknow, the zamindar Kunwar Singh in the Arrah area of Bihar, and Khan Bahadur Khan at Bareilly."}
+      ],
+      "answer": 3,
+      "card": "1857: Kanpur, Nana Saheb; Lucknow, Begum Hazrat Mahal; Arrah, Kunwar Singh; Bareilly, Khan Bahadur Khan; Jhansi, Rani Lakshmibai; Faizabad, Maulvi Ahmadullah Shah.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 5 (When People Rebel); NCERT Class XII, Themes in Indian History Part III, Ch. 11",
+      "mapTopic": "r1857"
+    },
+    {
+      "id": "his-024",
+      "section": "sr",
+      "topic": "Early Congress",
+      "pattern": "how_many",
+      "difficulty": 1,
+      "stem": "Consider the following statements about the Indian National Congress:\n1. Its first session was held in Bombay in 1885, presided over by W.C. Bonnerjee.\n2. A.O. Hume, a retired British civil servant, played a part in founding it.\n3. Its early leaders demanded that the civil service examination be held in India as well as in London.\n4. From its founding, it demanded complete independence from British rule.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Three statements are correct."},
+        {"text": "Only two", "why": "Three statements are correct. Only statement 4 is wrong."},
+        {"text": "Only three", "why": "Correct. Statement 4 is wrong. The early Congress sought reforms within British rule; complete independence (Purna Swaraj) became its goal only at the Lahore session in 1929."},
+        {"text": "All four", "why": "Statement 4 is wrong: the demand for Purna Swaraj came in 1929."}
+      ],
+      "answer": 2,
+      "card": "INC: first session Bombay 1885, president W.C. Bonnerjee; A.O. Hume involved. Early demands were moderate reforms. Purna Swaraj: Lahore, 1929.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 9 (The Making of the National Movement: 1870s–1947)",
+      "mapTopic": "inc",
+      "trap": "chronology"
+    },
+    {
+      "id": "his-025",
+      "section": "sr",
+      "topic": "Drain of wealth",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about Dadabhai Naoroji:\n1. In 'Poverty and Un-British Rule in India', he argued that British rule was draining India's wealth to Britain.\n2. He was elected to the British House of Commons as a candidate of the Conservative Party.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {"text": "1 only", "why": "Correct. Naoroji set out the drain theory in this book. He was elected in 1892 from Finsbury Central as a Liberal, not a Conservative."},
+        {"text": "2 only", "why": "Statement 2 is wrong: he was a Liberal. Statement 1 is correct."},
+        {"text": "Both 1 and 2", "why": "Statement 2 is wrong: Naoroji won as a Liberal Party candidate."},
+        {"text": "Neither 1 nor 2", "why": "Statement 1 is correct: this book is the classic statement of the drain theory."}
+      ],
+      "answer": 0,
+      "card": "Dadabhai Naoroji: drain theory in 'Poverty and Un-British Rule in India'; elected to the House of Commons from Finsbury Central in 1892 as a Liberal.",
+      "source": "Bipan Chandra, Modern India (old NCERT Class XII); NCERT Class VIII, Our Pasts III, Ch. 9",
+      "mapTopic": "drain"
+    },
+    {
+      "id": "his-026",
+      "section": "fs",
+      "topic": "Partition of Bengal and Swadeshi",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The partition of Bengal, ordered under Viceroy Curzon, took effect in October 1905.\n2. The Swadeshi movement called for a boycott of British goods and set up national schools and colleges.\n3. The Congress split into Moderates and Extremists at its Surat session in 1907.\n4. The partition of Bengal was annulled by the Indian Councils Act of 1909.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Three statements are correct."},
+        {"text": "Only two", "why": "Three statements are correct. Only statement 4 is wrong."},
+        {"text": "Only three", "why": "Correct. Statement 4 is wrong. The partition was annulled in 1911, announced at the Delhi Durbar along with the shift of the capital to Delhi. The 1909 Act (Morley-Minto Reforms) introduced separate electorates for Muslims."},
+        {"text": "All four", "why": "Statement 4 is wrong: annulment came in 1911, not through the 1909 Act."}
+      ],
+      "answer": 2,
+      "card": "Partition of Bengal: effective 16 October 1905 (Curzon). Surat split 1907. Morley-Minto Act 1909: separate electorates. Partition annulled 1911.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 9; Bipan Chandra, Modern India (old NCERT Class XII)",
+      "mapTopic": "swadeshi",
+      "trap": "chronology"
+    },
+    {
+      "id": "his-027",
+      "section": "fs",
+      "topic": "Gandhi's early satyagrahas",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Consider the following events:\n1. Launch of the Non-Cooperation Movement\n2. Champaran Satyagraha\n3. Jallianwala Bagh massacre\n4. Kheda Satyagraha\nWhat is the correct chronological order of the above events, starting from the earliest?",
+      "options": [
+        {"text": "4-2-3-1", "why": "Champaran (1917) came before Kheda (1918)."},
+        {"text": "2-4-1-3", "why": "The Jallianwala Bagh massacre (April 1919) came before the Non-Cooperation Movement (1920)."},
+        {"text": "2-3-4-1", "why": "Kheda (1918) came before Jallianwala Bagh (1919)."},
+        {"text": "2-4-3-1", "why": "Correct. Champaran (1917), Kheda (1918), Jallianwala Bagh (13 April 1919), Non-Cooperation Movement (1920)."}
+      ],
+      "answer": 3,
+      "card": "Champaran 1917, Kheda and Ahmedabad mill strike 1918, Rowlatt Satyagraha and Jallianwala Bagh 1919, Non-Cooperation 1920.",
+      "source": "NCERT Class VIII, Our Pasts III, Ch. 9; NCERT Class XII, Themes in Indian History Part III, Ch. 13 (Mahatma Gandhi and the Nationalist Movement)",
+      "mapTopic": "gandhi",
+      "trap": "chronology"
+    },
+    {
+      "id": "his-028",
+      "section": "fs",
+      "topic": "Non-Cooperation Movement",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: The Non-Cooperation Movement was withdrawn in February 1922.\nStatement-II: The Gandhi–Irwin Pact required the Congress to suspend the Non-Cooperation Movement.\nWhich one of the following is correct?",
+      "options": [
+        {"text": "Both statements are correct, and Statement-II explains Statement-I", "why": "Statement-II is wrong, so it cannot explain Statement-I."},
+        {"text": "Both statements are correct, but Statement-II does not explain Statement-I", "why": "Statement-II is wrong: the Gandhi–Irwin Pact came in 1931 and concerned the Civil Disobedience Movement."},
+        {"text": "Statement-I is correct, but Statement-II is incorrect", "why": "Correct. Gandhiji called off Non-Cooperation in February 1922 after the violence at Chauri Chaura. The Gandhi–Irwin Pact of March 1931 suspended the Civil Disobedience Movement."},
+        {"text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct and Statement-II is wrong."}
+      ],
+      "answer": 2,
+      "card": "Non-Cooperation withdrawn February 1922 (Chauri Chaura). Gandhi–Irwin Pact, March 1931, suspended Civil Disobedience.",
+      "source": "NCERT Class XII, Themes in Indian History Part III, Ch. 13 (Mahatma Gandhi and the Nationalist Movement)",
+      "mapTopic": "ncm",
+      "trap": "chronology"
+    },
+    {
+      "id": "his-029",
+      "section": "fs",
+      "topic": "Civil Disobedience Movement",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. Gandhiji began the Dandi march from Sabarmati Ashram on 12 March 1930.\n2. The Congress sent delegates to the First Round Table Conference in London.\n3. Under the Gandhi–Irwin Pact, the government agreed to release political prisoners not convicted of violence.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 and 2 only", "why": "Statement 2 is wrong: the Congress boycotted the First Round Table Conference (1930–31)."},
+        {"text": "3 only", "why": "Statement 1 is also correct."},
+        {"text": "1 and 3 only", "why": "Correct. The Congress stayed away from the First Round Table Conference. Gandhiji attended only the Second (1931) as its sole representative, after the Gandhi–Irwin Pact."},
+        {"text": "1, 2 and 3", "why": "Statement 2 is wrong: the Congress did not attend the First Round Table Conference."}
+      ],
+      "answer": 2,
+      "card": "Dandi march: 12 March to 6 April 1930. Congress boycotted the First Round Table Conference; Gandhiji attended the Second (1931) after the Gandhi–Irwin Pact.",
+      "source": "NCERT Class XII, Themes in Indian History Part III, Ch. 13 (Mahatma Gandhi and the Nationalist Movement)",
+      "mapTopic": "cdm",
+      "trap": "partially_true"
+    },
+    {
+      "id": "his-030",
+      "section": "fs",
+      "topic": "Cripps to Cabinet Mission",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Cripps Mission of 1942 was sent by the Labour government of Clement Attlee.\n2. The Quit India resolution was passed at the Bombay meeting of the All India Congress Committee in August 1942.\n3. The Cabinet Mission of 1946 proposed grouping the provinces into three sections.\n4. The Cabinet Mission recommended the creation of two sovereign states, India and Pakistan.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Two statements, 2 and 3, are correct."},
+        {"text": "Only two", "why": "Correct. Statement 1 is wrong: in 1942 Churchill led a wartime coalition; Attlee became Prime Minister in 1945. Statement 4 is wrong: the Cabinet Mission rejected a separate Pakistan and proposed a loose federation with groups of provinces."},
+        {"text": "Only three", "why": "Both statements 1 and 4 are wrong."},
+        {"text": "All four", "why": "Statements 1 and 4 are wrong."}
+      ],
+      "answer": 1,
+      "card": "Cripps 1942 (Churchill's wartime government). Quit India: AICC Bombay, 8 August 1942. Cabinet Mission 1946 (Attlee): united India, provinces in three groups, no Pakistan.",
+      "source": "NCERT Class XII, Themes in Indian History Part III, Ch. 13 and Ch. 14 (Understanding Partition)",
+      "mapTopic": "qim"
+    },
+    {
+      "id": "his-031",
+      "section": "fs",
+      "topic": "Revolutionaries and the INA",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Hindustan Socialist Republican Association was formed in 1928 at a meeting at Ferozeshah Kotla in Delhi.\n2. Bhagat Singh and Batukeshwar Dutt threw bombs in the Central Legislative Assembly in 1929.\n3. The Indian National Army was first raised by Subhas Chandra Bose in Germany.\nWhich of the statements given above are correct?",
+      "options": [
+        {"text": "1 only", "why": "Statement 2 is also correct: the Assembly bomb incident took place on 8 April 1929."},
+        {"text": "1 and 2 only", "why": "Correct. Statement 3 is wrong. The INA was first formed in South-East Asia in 1942 under Mohan Singh, with Japanese support. Bose took it over in 1943. In Germany, Bose had raised the separate Free India Legion."},
+        {"text": "2 and 3 only", "why": "Statement 3 is wrong, and statement 1 is correct."},
+        {"text": "1, 2 and 3", "why": "Statement 3 is wrong: the INA was first raised under Mohan Singh in South-East Asia."}
+      ],
+      "answer": 1,
+      "card": "HSRA: Ferozeshah Kotla, 1928. Assembly bombs: 8 April 1929. INA: first under Mohan Singh (1942); Bose took command in 1943 in Singapore.",
+      "source": "Bipan Chandra and others, India's Struggle for Independence; NCERT Class VIII, Our Pasts III, Ch. 9",
+      "mapTopic": "revol",
+      "trap": "partially_true"
+    },
+    {
+      "id": "his-032",
+      "section": "fs",
+      "topic": "Constitutional reforms",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Government of India Act 1919 introduced dyarchy in the provinces.\n2. The Government of India Act 1935 introduced dyarchy in the provinces.\n3. The Communal Award of 1932 was announced by the British Prime Minister Ramsay MacDonald.\n4. The Poona Pact gave the depressed classes separate electorates.\nHow many of the statements given above are correct?",
+      "options": [
+        {"text": "Only one", "why": "Two statements, 1 and 3, are correct."},
+        {"text": "Only two", "why": "Correct. Statement 2 is wrong: the 1935 Act ended provincial dyarchy and gave provincial autonomy; it proposed dyarchy at the Centre instead. Statement 4 is wrong: the Poona Pact replaced separate electorates with reserved seats in a joint electorate."},
+        {"text": "Only three", "why": "Both statements 2 and 4 are wrong."},
+        {"text": "All four", "why": "Statements 2 and 4 are wrong."}
+      ],
+      "answer": 1,
+      "card": "1919 Act: dyarchy in provinces. 1935 Act: provincial autonomy, dyarchy proposed at Centre. Poona Pact 1932: reserved seats in joint electorate, not separate electorates.",
+      "source": "NCERT Class XII, Themes in Indian History Part III, Ch. 13; Government of India Acts 1919 and 1935",
+      "mapTopic": "const",
+      "trap": "similar_names"
+    }
+  ]
+}

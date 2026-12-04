@@ -1,6 +1,9 @@
 export type Confidence = 'sure' | 'fairly' | 'guess';
 export type Reason = 'didnt_know' | 'confused' | 'misread' | 'guessed';
-export type Mode = 'diagnostic' | 'practice' | 'review';
+export type Mode = 'diagnostic' | 'practice' | 'review' | 'checkpoint' | 'mock';
+
+/** The kinds of exam trap a question is built around. */
+export type TrapId = 'extreme_word' | 'partially_true' | 'similar_names' | 'chronology' | 'scope_swap' | 'negation' | 'number_detail';
 
 export interface Option {
   text: string;
@@ -9,9 +12,11 @@ export interface Option {
 
 export interface Question {
   id: string;
+  subject: string; // set by the catalog loader
   section: string;
   topic: string;
   pattern: string;
+  trap?: TrapId;
   difficulty: number;
   stem: string;
   options: Option[];
@@ -21,6 +26,24 @@ export interface Question {
   mapTopic: string;
   year?: number;
   paper?: string;
+}
+
+export interface Subject {
+  id: string;
+  name: string;
+  short: string;
+  weight: number; // share of GS Paper I
+  order: number;
+  status: 'live' | 'coming';
+  bank: Bank | null;
+  map: SyllabusMap | null;
+}
+
+export interface Catalog {
+  subjects: Subject[];
+  live: Subject[];
+  questions: Question[]; // questions of live subjects
+  byId: Record<string, Question>;
 }
 
 export interface Section {
@@ -48,10 +71,14 @@ export interface Profile {
   hours: string;
   medium: 'English' | 'Hindi';
   working: boolean;
+  name?: string;
 }
 
 export interface Answer {
   qid: string;
+  subject: string;
+  changes: number; // times the option was changed before submitting
+  eliminated: number[]; // options the student struck out
   chosen: number | null; // null = skipped
   correct: boolean;
   confidence: Confidence | null;
@@ -70,18 +97,69 @@ export interface Card {
   graduated: boolean;
 }
 
+export interface AppSettings {
+  theme: 'system' | 'light' | 'dark';
+  textSize: 'normal' | 'large';
+  timed: boolean;
+  language: 'en' | 'hi';
+}
+
+export interface QuestionReport {
+  qid: string;
+  reason: 'wrong_answer' | 'unclear' | 'outdated' | 'typo' | 'other';
+  note: string;
+  ts: number;
+}
+
+export interface MockResult {
+  ts: number;
+  qids: string[];
+  correct: number;
+  wrong: number;
+  skipped: number;
+  net: number;
+  durationMs: number;
+}
+
+export interface CheckpointResult {
+  ts: number;
+  qids: string[];
+  correct: number;
+  estimateAfter: number | null;
+}
+
+/** xAPI-inspired learning event; the actor is always the userId. */
+export interface LearningEvent {
+  id: string;
+  ts: number;
+  verb: string;
+  object: string;
+  result?: Record<string, unknown>;
+  context?: Record<string, unknown>;
+}
+
 export interface AppState {
-  version: 1;
+  version: 2;
   userId: string;
   profile: Profile | null;
-  diagnosticDone: boolean;
+  firstRunDone: boolean;
+  startPath: 'check' | 'practice' | 'learn' | null;
+  consent: { analytics: boolean | null };
+  settings: AppSettings;
+  focusSubjects: string[];
   answers: Answer[];
   cards: Record<string, Card>;
-  bandHistory: { ts: number; band: Band | null; accuracy: number }[];
-  plan: StudyPlan;
   sessions: SessionLog[];
+  plan: StudyPlan;
   lessonsDone: string[];
-  events: { name: string; ts: number; props?: Record<string, unknown> }[];
+  bookmarks: string[];
+  reports: QuestionReport[];
+  mocks: MockResult[];
+  checkpoints: CheckpointResult[];
+  interest: string | null;
+  savePromptDismissed: boolean;
+  events: LearningEvent[];
+  updatedAt: number;
 }
 
 export type Band = 'building' | 'within_reach' | 'competitive';
@@ -92,6 +170,7 @@ export interface MapTopic {
   name: string;
   ref: string;
   desc: string;
+  facts?: string[];
 }
 
 export interface SyllabusMap {
@@ -102,7 +181,7 @@ export interface SyllabusMap {
 
 export type TopicStatus = 'empty' | 'none' | 'weak' | 'learning' | 'strong';
 
-export type SessionKind = 'daily' | 'quick' | 'deep' | 'topic' | 'pattern';
+export type SessionKind = 'check' | 'daily' | 'quick' | 'deep' | 'topic' | 'pattern' | 'saved' | 'revise' | 'checkpoint' | 'mock';
 
 export interface SessionLog {
   ts: number;
