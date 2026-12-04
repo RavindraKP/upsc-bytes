@@ -1432,7 +1432,7 @@
       "topic": "Panchayati Raj",
       "pattern": "how_many",
       "difficulty": 3,
-      "stem": "Consider the following statements about Part IX of the Constitution:\n1. A panchayat dissolved before its term ends must be reconstituted through elections within six months of the dissolution.\n2. The Governor constitutes a Finance Commission to review the finances of panchayats.\n3. The three-tier structure is compulsory in every State, whatever its population.\n4. The minimum age to contest a panchayat election is 25 years.\nHow many of the statements given above are correct?",
+      "stem": "Consider the following statements about Part IX of the Constitution:\n1. A panchayat dissolved before its term ends must be reconstituted through elections within six months of the dissolution, unless less than six months of its term remained.\n2. The Governor constitutes a Finance Commission to review the finances of panchayats.\n3. The three-tier structure is compulsory in every State, whatever its population.\n4. The minimum age to contest a panchayat election is 25 years.\nHow many of the statements given above are correct?",
       "options": [
         {
           "text": "Only one",
@@ -1832,7 +1832,7 @@
       "topic": "Anti-defection law",
       "pattern": "statement_pair",
       "difficulty": 3,
-      "stem": "Statement-I: A nominated member of the Lok Sabha is disqualified if he joins a political party at any time after taking his seat.\nStatement-II: A member elected as an independent candidate is disqualified if he joins any political party after the election.\nWhich one of the following is correct in respect of the above statements?",
+      "stem": "Statement-I: A nominated member of the Rajya Sabha is disqualified if he joins a political party at any time after taking his seat.\nStatement-II: A member elected as an independent candidate is disqualified if he joins any political party after the election.\nWhich one of the following is correct in respect of the above statements?",
       "options": [
         {
           "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
@@ -2082,7 +2082,7 @@
       "options": [
         {
           "text": "Only one pair",
-          "why": "Correct. Only pair 1 is right. The Charter Act 1833 created the Governor-General of India; the 1919 Act brought provincial dyarchy (the 1935 Act replaced it with provincial autonomy); separate electorates came in 1909."
+          "why": "Correct. Only pair 1 is right. The Charter Act 1833 created the Governor-General of India; the 1919 Act brought provincial dyarchy (the 1935 Act replaced it with provincial autonomy and proposed dyarchy only at the Centre, which never took effect); separate electorates came in 1909."
         },
         {
           "text": "Only two pairs",

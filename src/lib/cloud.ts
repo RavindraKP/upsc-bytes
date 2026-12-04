@@ -80,6 +80,19 @@ export async function signOut(): Promise<void> {
 }
 
 /** The saved state for this user, or null when none exists or the cloud is off. */
+/** Like loadCloud, but tells a failed read (ok: false) apart from "no saved progress yet"
+ *  (ok: true, state: null), so callers never overwrite cloud data after a transient error. */
+export async function loadCloudChecked(userId: string): Promise<{ ok: boolean; state: AppState | null }> {
+  if (!client) return { ok: false, state: null };
+  try {
+    const { data, error } = await client.from('progress').select('state').eq('user_id', userId).maybeSingle();
+    if (error) return { ok: false, state: null };
+    return { ok: true, state: data?.state ? migrate(data.state) : null };
+  } catch {
+    return { ok: false, state: null };
+  }
+}
+
 export async function loadCloud(userId: string): Promise<AppState | null> {
   if (!client) return null;
   try {
