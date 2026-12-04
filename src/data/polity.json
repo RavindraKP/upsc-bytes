@@ -109,7 +109,8 @@
       "answer": 1,
       "card": "Adopted 26 Nov 1949; in force 26 Jan 1950. Citizenship and a few other provisions applied from 26 Nov 1949.",
       "source": "Constitution of India, Article 394",
-      "mapTopic": "ca"
+      "mapTopic": "ca",
+      "trap": "chronology"
     },
     {
       "id": "pol-002",
@@ -139,7 +140,8 @@
       "answer": 3,
       "card": "Preamble amended only once (42nd, 1976: Socialist, Secular, Integrity). Kesavananda (1973): Preamble is part of the Constitution; Berubari (1960) had said it was not.",
       "source": "Constitution of India, Preamble; Kesavananda Bharati v State of Kerala (1973)",
-      "mapTopic": "pre"
+      "mapTopic": "pre",
+      "trap": "extreme_word"
     },
     {
       "id": "pol-003",
@@ -199,7 +201,8 @@
       "answer": 3,
       "card": "Citizenship Act 1955: birth, descent, registration, naturalisation, incorporation of territory. Not property.",
       "source": "Citizenship Act, 1955",
-      "mapTopic": "cit"
+      "mapTopic": "cit",
+      "trap": "negation"
     },
     {
       "id": "pol-005",
@@ -259,7 +262,8 @@
       "answer": 2,
       "card": "Art 19 now has six freedoms. 19(1)(f) property was deleted by the 44th Amendment (1978).",
       "source": "Constitution of India, Article 19; 44th Amendment",
-      "mapTopic": "fre"
+      "mapTopic": "fre",
+      "trap": "chronology"
     },
     {
       "id": "pol-007",
@@ -289,7 +293,8 @@
       "answer": 0,
       "card": "Puttaswamy (2017): NINE-judge bench; privacy is a fundamental right, mainly under Art 21.",
       "source": "K.S. Puttaswamy v Union of India (2017)",
-      "mapTopic": "priv"
+      "mapTopic": "priv",
+      "trap": "number_detail"
     },
     {
       "id": "pol-008",
@@ -319,7 +324,8 @@
       "answer": 2,
       "card": "Prohibition = stop a pending case (preventive). Certiorari = quash an order already passed (curative).",
       "source": "Constitution of India, Articles 32 and 226",
-      "mapTopic": "writ"
+      "mapTopic": "writ",
+      "trap": "similar_names"
     },
     {
       "id": "pol-009",
@@ -349,7 +355,8 @@
       "answer": 0,
       "card": "Art 226 (High Courts): writs for Fundamental Rights AND 'any other purpose'. Art 32 (Supreme Court): only Fundamental Rights. So HC writ power is wider.",
       "source": "Constitution of India, Articles 32 and 226",
-      "mapTopic": "writ"
+      "mapTopic": "writ",
+      "trap": "scope_swap"
     },
     {
       "id": "pol-010",
@@ -469,7 +476,8 @@
       "answer": 1,
       "card": "Right to property: no longer a Fundamental Right since the 44th Amendment (1978); now a constitutional right under Art 300A.",
       "source": "Constitution of India, Article 300A; 44th Amendment",
-      "mapTopic": "prop"
+      "mapTopic": "prop",
+      "trap": "scope_swap"
     },
     {
       "id": "pol-014",
@@ -529,7 +537,8 @@
       "answer": 1,
       "card": "Art 368 amendment bill: either House; President must assent (24th Amendment); no joint sitting.",
       "source": "Constitution of India, Article 368",
-      "mapTopic": "amp"
+      "mapTopic": "amp",
+      "trap": "extreme_word"
     },
     {
       "id": "pol-016",
@@ -553,7 +562,7 @@
         },
         {
           "text": "61st Amendment",
-          "why": "The 61st Amendment (1989) lowered the voting age from 21 to 18."
+          "why": "The 61st Amendment Act, 1988 (in force from 1989) lowered the voting age from 21 to 18."
         }
       ],
       "answer": 1,
@@ -619,7 +628,8 @@
       "answer": 2,
       "card": "Finance Commission (Art 280): every 5 years or earlier, set up by the President; recommendations are ADVISORY.",
       "source": "Constitution of India, Article 280",
-      "mapTopic": "fc"
+      "mapTopic": "fc",
+      "trap": "extreme_word"
     },
     {
       "id": "pol-019",
@@ -649,7 +659,8 @@
       "answer": 2,
       "card": "Concurrent List: education and forests (moved by 42nd Amendment), marriage and divorce. Police and public order: State List.",
       "source": "Constitution of India, Seventh Schedule",
-      "mapTopic": "leg"
+      "mapTopic": "leg",
+      "trap": "scope_swap"
     },
     {
       "id": "pol-020",
@@ -853,7 +864,7 @@
         },
         {
           "text": "61st Amendment",
-          "why": "The 61st Amendment (1989) lowered the voting age."
+          "why": "The 61st Amendment Act, 1988 (in force from 1989) lowered the voting age."
         }
       ],
       "answer": 2,
@@ -889,7 +900,8 @@
       "answer": 2,
       "card": "Rajya Sabha: President nominates 12 (literature, science, art, social service), Art 80.",
       "source": "Constitution of India, Article 80",
-      "mapTopic": "parl"
+      "mapTopic": "parl",
+      "trap": "number_detail"
     },
     {
       "id": "pol-028",
@@ -979,7 +991,8 @@
       "answer": 1,
       "card": "74th Amendment: municipalities, Part IXA, Twelfth Schedule. 73rd: panchayats, Part IX, Eleventh Schedule.",
       "source": "Constitution of India, Part IXA",
-      "mapTopic": "ulb"
+      "mapTopic": "ulb",
+      "trap": "similar_names"
     },
     {
       "id": "pol-031",
@@ -1069,7 +1082,8 @@
       "answer": 2,
       "card": "NITI Aayog: executive (Cabinet) resolution, January 2015; neither constitutional nor statutory.",
       "source": "Government of India resolution, 1 January 2015",
-      "mapTopic": "niti"
+      "mapTopic": "niti",
+      "trap": "scope_swap"
     },
     {
       "id": "pol-034",
@@ -1099,7 +1113,8 @@
       "answer": 0,
       "card": "Lokpal (Act of 2013): PM IS covered, except matters like international relations, security, public order, atomic energy and space; inquiry needs special approval.",
       "source": "Lokpal and Lokayuktas Act, 2013",
-      "mapTopic": "lok"
+      "mapTopic": "lok",
+      "trap": "extreme_word"
     },
     {
       "id": "pol-035",
@@ -1129,7 +1144,8 @@
       "answer": 1,
       "card": "NHRC: statutory body under the Protection of Human Rights Act 1993.",
       "source": "Protection of Human Rights Act, 1993",
-      "mapTopic": "nhrc"
+      "mapTopic": "nhrc",
+      "trap": "scope_swap"
     },
     {
       "id": "pyq-2024-gs1-001",
@@ -1162,6 +1178,1051 @@
       "card": "Four Delimitation Commissions: 1952, 1963, 1973, 2002. The freeze on readjusting seats runs until the first Census after 2026 (84th Amendment).",
       "source": "UPSC CSE Prelims 2024, GS Paper I (official answer: D)",
       "mapTopic": "del"
+    },
+    {
+      "id": "pol-037",
+      "section": "ju",
+      "topic": "Original jurisdiction of the Supreme Court",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following disputes:\n1. A dispute between the Government of India and one or more States\n2. A dispute between two or more States\n3. A dispute between the Government of India and a State on one side and one or more other States on the other\n4. A dispute between a private citizen and the Government of India over a contract\nHow many of the above fall within the original jurisdiction of the Supreme Court under Article 131?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Items 1, 2 and 3 are all federal disputes covered by Article 131."
+        },
+        {
+          "text": "Only two",
+          "why": "Item 3, with the Union and a State on the same side, is also expressly covered."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Article 131 covers only disputes between governments in the federation. A citizen's dispute with the Union goes to the ordinary courts or, for Fundamental Rights, to the writ courts."
+        },
+        {
+          "text": "All four",
+          "why": "Item 4 is wrong: a private party cannot invoke Article 131, which is limited to disputes between the Union and States."
+        }
+      ],
+      "answer": 2,
+      "card": "Art 131: only Union–State and State–State disputes. Not citizens. Excludes disputes under pre-1950 treaties and similar instruments (proviso).",
+      "source": "Constitution of India, Article 131",
+      "mapTopic": "sc",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-038",
+      "section": "ju",
+      "topic": "Qualifications of Supreme Court judges",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: A citizen of India who has been a judge of a High Court for at least five years is qualified for appointment as a judge of the Supreme Court.\nStatement-II: The Constitution prescribes a minimum age of 45 years for appointment as a judge of the Supreme Court.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Statement-II is incorrect: the Constitution sets no minimum age for Supreme Court judges."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is incorrect, so 'both correct' cannot be the answer."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Correct. Article 124(3) lists five years as a High Court judge, ten years as a High Court advocate, or being a distinguished jurist in the President's opinion. No minimum age is laid down."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: it is the first qualification listed in Article 124(3)."
+        }
+      ],
+      "answer": 2,
+      "card": "Art 124(3): SC judge needs 5 years as HC judge, 10 years as HC advocate, or be a distinguished jurist. No minimum age.",
+      "source": "Constitution of India, Article 124(3)",
+      "mapTopic": "sc",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-039",
+      "section": "ju",
+      "topic": "Powers of the Supreme Court",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nPower of the Supreme Court : Article\n1. Advisory opinion on a question referred by the President : Article 143\n2. Review of its own judgments and orders : Article 137\n3. Court of record with power to punish for contempt of itself : Article 129\n4. Orders necessary for doing complete justice in any cause : Article 142\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "No pair is wrong here; each Article is matched to its own power."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Correct. Article 143 advisory jurisdiction, 137 review, 129 court of record and contempt, 142 complete justice."
+        }
+      ],
+      "answer": 3,
+      "card": "SC powers: 129 court of record; 137 review; 142 complete justice; 143 advisory opinion on the President's reference.",
+      "source": "Constitution of India, Articles 129, 137, 142 and 143",
+      "mapTopic": "sc",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-040",
+      "section": "ju",
+      "topic": "High Courts",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about High Court judges:\n1. A High Court judge is appointed by the President after consulting the Chief Justice of India and the Governor of the State.\n2. A High Court judge holds office until the age of 65 years.\n3. The Chief Justice of India can, on his own, transfer a judge from one High Court to another.\n4. A person who has retired as a permanent High Court judge can plead in any court in India.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Correct. Only statement 1 is true. The retirement age is 62, transfers are made by the President after consulting the Chief Justice of India, and a retired judge may plead only in the Supreme Court and other High Courts."
+        },
+        {
+          "text": "Only two",
+          "why": "Statement 2 is wrong: High Court judges retire at 62; 65 applies to the Supreme Court."
+        },
+        {
+          "text": "Only three",
+          "why": "Statements 2, 3 and 4 are all wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 2, 3 and 4 are all wrong."
+        }
+      ],
+      "answer": 0,
+      "card": "HC judge: retires at 62 (Art 217); transferred by the President (Art 222); after retirement pleads only in SC and other HCs (Art 220).",
+      "source": "Constitution of India, Articles 217, 220 and 222",
+      "mapTopic": "hc",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "pol-041",
+      "section": "ju",
+      "topic": "Removal of judges",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the removal of a judge of the Supreme Court:\n1. A motion for removal can be initiated only in the Lok Sabha.\n2. The address for removal must be passed by each House by a majority of its total membership and by two-thirds of the members present and voting, in the same session.\n3. The procedure for investigating and proving misbehaviour or incapacity is laid down in a law made by Parliament.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 1 is wrong: the motion can start in either House (100 Lok Sabha members or 50 Rajya Sabha members must sign the notice)."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 1 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 1 is wrong: the motion can be moved in either House."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Correct. Article 124(4) sets the special majority in each House in the same session, and Article 124(5) led to the Judges (Inquiry) Act, 1968."
+        }
+      ],
+      "answer": 3,
+      "card": "SC judge removal (Art 124(4)): proved misbehaviour or incapacity; special majority in EACH House, same session; motion in either House; Judges (Inquiry) Act 1968.",
+      "source": "Constitution of India, Article 124(4) and (5); Judges (Inquiry) Act, 1968",
+      "mapTopic": "sc",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "pol-042",
+      "section": "el",
+      "topic": "Representation of the People Act, 1951",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the Representation of the People Act, 1951:\n1. A person convicted of an offence and sentenced to imprisonment for two years or more is disqualified from the date of conviction and for a further six years after release.\n2. The Act governs the preparation and revision of electoral rolls.\n3. An election petition challenging an election to Parliament is tried by the High Court.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: electoral rolls are governed by the 1950 Act, not the 1951 Act."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong, and statement 1 is correct under Section 8(3)."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: electoral rolls fall under the Representation of the People Act, 1950."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. Section 8(3) sets the conviction disqualification and Section 80A gives election petitions to the High Court. Electoral rolls are under the 1950 Act."
+        }
+      ],
+      "answer": 3,
+      "card": "RPA 1950: seat allocation, constituencies, electoral rolls. RPA 1951: conduct of elections, disqualifications, corrupt practices, election petitions (High Court).",
+      "source": "Representation of the People Act, 1951, Sections 8 and 80A; Representation of the People Act, 1950",
+      "mapTopic": "rpa",
+      "trap": "similar_names"
+    },
+    {
+      "id": "pol-043",
+      "section": "el",
+      "topic": "Electoral reforms",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nElectoral change : Source\n1. 'None of the above' (NOTA) option for voters : Supreme Court judgment in PUCL v Union of India (2013)\n2. Immediate disqualification of sitting legislators on conviction : Supreme Court judgment in Lily Thomas v Union of India (2013)\n3. Electoral bond scheme struck down : Supreme Court judgment in Association for Democratic Reforms v Union of India (2024)\n4. Voting age lowered from 21 to 18 years : 61st Constitutional Amendment\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "None of the four pairs is wrong."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Correct. Each change is matched with the judgment or amendment that brought it about."
+        }
+      ],
+      "answer": 3,
+      "card": "NOTA: PUCL (2013). Lily Thomas (2013) ended protection for convicted sitting MPs/MLAs. Electoral bonds struck down: ADR (2024). Voting age 18: 61st Amendment.",
+      "source": "PUCL v Union of India (2013); Lily Thomas v Union of India (2013); ADR v Union of India (2024); Constitution of India, Article 326",
+      "mapTopic": "erf"
+    },
+    {
+      "id": "pol-044",
+      "section": "el",
+      "topic": "Delimitation",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: The number of Lok Sabha seats allotted to each State is still based on the 1971 Census.\nStatement-II: Article 82, as amended, does not require the allocation of Lok Sabha seats among States to be readjusted until the figures of the first Census taken after 2026 are published.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Correct. The freeze on inter-State allocation, extended by the 84th Amendment, is the reason the 1971 figures still apply. Constituency boundaries within States were redrawn on 2001 figures."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is the direct reason for Statement-I."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: it reflects the third proviso to Article 82."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: inter-State seat allocation still rests on the 1971 Census."
+        }
+      ],
+      "answer": 0,
+      "card": "Lok Sabha seats per State: frozen on 1971 Census until the first Census after 2026 (84th Amendment). Constituency boundaries: 2001 Census.",
+      "source": "Constitution of India, Article 82",
+      "mapTopic": "del",
+      "trap": "chronology"
+    },
+    {
+      "id": "pol-045",
+      "section": "lg",
+      "topic": "Panchayati Raj",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about Part IX of the Constitution:\n1. A panchayat dissolved before its term ends must be reconstituted through elections within six months of the dissolution.\n2. The Governor constitutes a Finance Commission to review the finances of panchayats.\n3. The three-tier structure is compulsory in every State, whatever its population.\n4. The minimum age to contest a panchayat election is 25 years.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1 and 2 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Statements 1 and 2 are correct. States with a population of 20 lakh or less need not have the intermediate tier, and the minimum age is 21."
+        },
+        {
+          "text": "Only three",
+          "why": "Statements 3 and 4 are both wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Statement 3 is wrong (Article 243B(2)) and statement 4 is wrong (21 years, Article 243F)."
+        }
+      ],
+      "answer": 1,
+      "card": "Part IX: intermediate tier optional if population ≤ 20 lakh; contest age 21; fresh election within 6 months of early dissolution.",
+      "source": "Constitution of India, Articles 243B, 243E, 243F and 243I",
+      "mapTopic": "pr",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-046",
+      "section": "lg",
+      "topic": "Urban local bodies",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about Part IXA of the Constitution:\n1. It provides for a Nagar Panchayat for an area in transition from rural to urban, a Municipal Council for a smaller urban area and a Municipal Corporation for a larger urban area.\n2. Every State must constitute a District Planning Committee at the district level.\n3. Wards Committees must be constituted in a municipality with a population of three lakh or more.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 3 is also correct under Article 243S."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 1 is also correct under Article 243Q."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 2 is also correct: Article 243ZD requires a District Planning Committee in every State."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Correct. All three reflect Articles 243Q, 243ZD and 243S. Note that the District Planning Committee sits in Part IXA, though it plans for panchayats too."
+        }
+      ],
+      "answer": 3,
+      "card": "Part IXA: 3 municipal types (243Q); Wards Committees if population ≥ 3 lakh (243S); District Planning Committee (243ZD) and Metropolitan Planning Committee (243ZE).",
+      "source": "Constitution of India, Articles 243Q, 243S and 243ZD",
+      "mapTopic": "ulb",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-047",
+      "section": "lg",
+      "topic": "State Election Commission",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: The State Election Commissioner can be removed from office only in the manner and on the grounds applicable to a judge of a High Court.\nStatement-II: The State Election Commissioner is appointed by the Governor.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Both are correct, but the appointing authority does not explain the removal safeguard. If anything, the safeguard exists so that the Governor cannot remove him at will."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Correct. Article 243K(1) gives appointment to the Governor and Article 243K(2) protects the Commissioner by tying removal to the High Court judge procedure. The second fact does not explain the first."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct under Article 243K(1)."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct under Article 243K(2)."
+        }
+      ],
+      "answer": 1,
+      "card": "State Election Commissioner (Art 243K): appointed by the Governor; removable only like a High Court judge. Conducts panchayat and municipal elections, not ECI.",
+      "source": "Constitution of India, Article 243K",
+      "mapTopic": "pr"
+    },
+    {
+      "id": "pol-048",
+      "section": "cb",
+      "topic": "Public Service Commissions",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. A member of the Union Public Service Commission holds office for six years or until the age of 65, whichever is earlier.\n2. On ceasing to hold office, the Chairman of the UPSC is ineligible for any further employment under the Government of India or a State government.\n3. A member can be removed on the ground of misbehaviour only after an inquiry by the Supreme Court.\n4. A member of a State Public Service Commission is appointed by the Governor but can be removed only by the President.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Statement 4 is also correct: Article 317 gives removal to the President even for State Commission members."
+        },
+        {
+          "text": "All four",
+          "why": "Correct. These follow Articles 316, 317 and 319. The scope swap in statement 4 (Governor appoints, President removes) is a common trap."
+        }
+      ],
+      "answer": 3,
+      "card": "PSC members: 6 years or age 65 (UPSC), 62 (SPSC). Only the President removes, even SPSC members, after SC inquiry for misbehaviour.",
+      "source": "Constitution of India, Articles 316, 317 and 319",
+      "mapTopic": "upsc",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-049",
+      "section": "cb",
+      "topic": "Commissions for SCs, STs and BCs",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nBody : Article\n1. National Commission for Scheduled Castes : Article 338\n2. National Commission for Scheduled Tribes : Article 338B\n3. National Commission for Backward Classes : Article 338A\n4. Special Officer for Linguistic Minorities : Article 350A\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "Correct. Only pair 1 is right. The ST Commission is under 338A, the Backward Classes Commission under 338B, and the Special Officer under 350B; 350A covers instruction in the mother tongue at the primary stage."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "Pairs 2 and 3 are swapped, and pair 4 is wrong."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "Three of the four pairs are wrong."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Pairs 2, 3 and 4 are wrong."
+        }
+      ],
+      "answer": 0,
+      "card": "338 NCSC; 338A NCST (89th Amendment); 338B NCBC (102nd Amendment); 350A mother-tongue instruction; 350B Special Officer for Linguistic Minorities.",
+      "source": "Constitution of India, Articles 338, 338A, 338B, 350A and 350B",
+      "mapTopic": "ncsc",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-050",
+      "section": "cb",
+      "topic": "Election Commission",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the Election Commission of India:\n1. The Constitution does not fix the number of Election Commissioners.\n2. The Chief Election Commissioner can be removed only in the manner and on the grounds applicable to a judge of the Supreme Court.\n3. An Election Commissioner other than the Chief Election Commissioner cannot be removed except on the recommendation of the Chief Election Commissioner.\n4. The Constitution bars retired Election Commissioners from any further appointment by the government.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1, 2 and 3 are all correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Statements 1, 2 and 3 are all correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Statement 4 is wrong: unlike the UPSC Chairman or the CAG, the Constitution places no bar on post-retirement appointment of Election Commissioners."
+        },
+        {
+          "text": "All four",
+          "why": "Statement 4 is wrong: Article 324 contains no such bar."
+        }
+      ],
+      "answer": 2,
+      "card": "Art 324: President fixes number of ECs; CEC removed like an SC judge; other ECs only on CEC's recommendation.",
+      "source": "Constitution of India, Article 324",
+      "mapTopic": "eci"
+    },
+    {
+      "id": "pol-051",
+      "section": "ue",
+      "topic": "Election of the President",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the election of the President of India:\n1. Nominated members of the Rajya Sabha vote in the election.\n2. Elected members of the Legislative Assemblies of Delhi and Puducherry are part of the electoral college.\n3. Members of State Legislative Councils vote in the election.\n4. Disputes about the election are decided by the Supreme Court.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 2 and 4 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Only elected MPs and elected MLAs (including Delhi and Puducherry, added by the 70th Amendment) vote. Article 71 gives election disputes to the Supreme Court."
+        },
+        {
+          "text": "Only three",
+          "why": "Statements 1 and 3 are wrong: nominated members and Legislative Council members do not vote."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 1 and 3 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "President's electors (Art 54): elected MPs and elected MLAs, including Delhi and Puducherry. No nominated members or MLCs. Disputes: Supreme Court.",
+      "source": "Constitution of India, Articles 54 and 71",
+      "mapTopic": "pres",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-052",
+      "section": "ue",
+      "topic": "Pardoning power",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the President's power under Article 72:\n1. It extends to sentences passed by a court martial.\n2. It extends to all cases where the sentence is one of death.\n3. Its exercise is completely beyond judicial review.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. Article 72(1)(a) and (c) cover court-martial and death sentences. The Supreme Court has held that a pardon decision can be reviewed on limited grounds, such as being arbitrary, mala fide or made without applying the mind."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: limited judicial review is available (Kehar Singh 1989; Epuru Sudhakar 2006)."
+        }
+      ],
+      "answer": 0,
+      "card": "Art 72: President can pardon court-martial sentences, Union-law offences and all death sentences. Exercised on ministerial advice; limited judicial review.",
+      "source": "Constitution of India, Article 72; Epuru Sudhakar v Government of AP (2006)",
+      "mapTopic": "pres",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "pol-053",
+      "section": "ue",
+      "topic": "Prime Minister and Council of Ministers",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nArticle : Subject\n1. Article 74 : Council of Ministers headed by the Prime Minister to aid and advise the President\n2. Article 75 : Size of the Council of Ministers capped at 15% of the strength of the Lok Sabha\n3. Article 77 : Conduct of business of the Government of India\n4. Article 78 : Duties of the Prime Minister to keep the President informed\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "None of the pairs is wrong. The 15% cap is in Article 75(1A)."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Correct. 74 aid and advice; 75 appointment, size cap (clause 1A, 91st Amendment) and collective responsibility; 77 conduct of business; 78 duties of the PM."
+        }
+      ],
+      "answer": 3,
+      "card": "Art 74 aid and advise; 75 appointment, 15% cap (75(1A)), collective responsibility to Lok Sabha; 77 business rules; 78 PM informs the President.",
+      "source": "Constitution of India, Articles 74, 75, 77 and 78",
+      "mapTopic": "pm",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-054",
+      "section": "ue",
+      "topic": "Removal of the Vice-President",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: The Vice-President of India can be removed from office without a formal impeachment.\nStatement-II: The Vice-President can be removed by a resolution of the Rajya Sabha passed by a majority of all its then members and agreed to by the Lok Sabha.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Correct. Article 67(b) provides this simpler procedure, which is why no impeachment is needed. At least 14 days' notice is required, and the resolution can only start in the Rajya Sabha."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is exactly why Statement-I is true."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct under Article 67(b)."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: impeachment applies only to the President (Article 61)."
+        }
+      ],
+      "answer": 0,
+      "card": "VP removal (Art 67(b)): Rajya Sabha resolution by majority of ALL members, Lok Sabha agrees, 14 days' notice. No impeachment.",
+      "source": "Constitution of India, Article 67",
+      "mapTopic": "vp"
+    },
+    {
+      "id": "pol-055",
+      "section": "pa",
+      "topic": "Charged expenditure",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following:\n1. Emoluments and allowances of the President\n2. Salaries of judges of the Supreme Court\n3. Salaries of judges of the High Courts\n4. Salaries of Union Ministers\nHow many of the above are charged on the Consolidated Fund of India?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Items 1 and 2 are both charged on the Consolidated Fund of India."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Items 1 and 2 are listed in Article 112(3). High Court judges' salaries are charged on the Consolidated Fund of the State (Article 202(3)(d)); only their pensions fall on the Consolidated Fund of India. Ministers' salaries are voted expenditure."
+        },
+        {
+          "text": "Only three",
+          "why": "Item 3 is wrong: High Court judges' salaries are charged on the State's Consolidated Fund."
+        },
+        {
+          "text": "All four",
+          "why": "Items 3 and 4 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "Charged on CFI (Art 112(3)): President, presiding officers, SC judges' salaries, HC judges' PENSIONS, CAG. HC judges' SALARIES: State Consolidated Fund.",
+      "source": "Constitution of India, Articles 112(3) and 202(3)",
+      "mapTopic": "bud",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-056",
+      "section": "pa",
+      "topic": "Parliamentary committees",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The Public Accounts Committee examines the audit reports of the Comptroller and Auditor General.\n2. The Estimates Committee has members from both Houses of Parliament.\n3. A minister cannot be elected a member of the Public Accounts Committee.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: all members of the Estimates Committee come from the Lok Sabha."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. The PAC has 15 Lok Sabha and 7 Rajya Sabha members and no ministers. The Estimates Committee has 30 members, all from the Lok Sabha."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: the Estimates Committee is drawn only from the Lok Sabha."
+        }
+      ],
+      "answer": 2,
+      "card": "PAC: 22 (15 LS + 7 RS), no ministers, examines CAG reports. Estimates Committee: 30, all Lok Sabha.",
+      "source": "Rules of Procedure and Conduct of Business in Lok Sabha",
+      "mapTopic": "comm",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-057",
+      "section": "pa",
+      "topic": "Sessions of Parliament",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nTerm : Meaning\n1. Prorogation : Ending of a session of a House by order of the Speaker\n2. Adjournment sine die : Ending a sitting without fixing a day for the next sitting\n3. Dissolution : Ends the life of both the Lok Sabha and the Rajya Sabha\n4. Lame-duck session : The first session of a newly elected Lok Sabha\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "Correct. Only pair 2 is right. Prorogation is ordered by the President (Article 85), the Rajya Sabha is permanent and is never dissolved, and a lame-duck session is the last session of an outgoing Lok Sabha."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "Pairs 1, 3 and 4 are all wrong."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "Only one pair is correct."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Only one pair is correct."
+        }
+      ],
+      "answer": 0,
+      "card": "Adjournment sine die: by presiding officer. Prorogation: by the President. Dissolution: Lok Sabha only. Lame duck: last session of outgoing Lok Sabha.",
+      "source": "Constitution of India, Articles 83 and 85",
+      "mapTopic": "parl",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-058",
+      "section": "pa",
+      "topic": "Anti-defection law",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: A nominated member of the Lok Sabha is disqualified if he joins a political party at any time after taking his seat.\nStatement-II: A member elected as an independent candidate is disqualified if he joins any political party after the election.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Statement-I is incorrect: a nominated member has six months to join a party."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-I is incorrect, so this option fails."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-I is the incorrect one; Statement-II is correct."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Correct. Paragraph 2(3) of the Tenth Schedule disqualifies a nominated member only if he joins a party after six months from taking his seat. Paragraph 2(2) bars an independent from joining any party."
+        }
+      ],
+      "answer": 3,
+      "card": "Tenth Schedule: independent joins any party → disqualified. Nominated member → may join a party within 6 months of taking seat.",
+      "source": "Constitution of India, Tenth Schedule, paragraph 2",
+      "mapTopic": "adl",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-059",
+      "section": "fe",
+      "topic": "Parliament and State List",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following situations:\n1. The Rajya Sabha passes a resolution, supported by two-thirds of members present and voting, that it is necessary in the national interest\n2. A Proclamation of national emergency is in operation\n3. The legislatures of two or more States pass resolutions asking Parliament to legislate\n4. Parliament needs to implement an international treaty or agreement\nIn how many of the above situations can Parliament make laws on a matter in the State List?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "All four are recognised situations."
+        },
+        {
+          "text": "Only two",
+          "why": "All four are recognised situations."
+        },
+        {
+          "text": "Only three",
+          "why": "Item 4 is also valid: Article 253 lets Parliament legislate on any subject to implement a treaty, without State consent."
+        },
+        {
+          "text": "All four",
+          "why": "Correct. Articles 249, 250, 252 and 253 respectively. A law under Article 252 applies only to States that pass or adopt the resolution."
+        }
+      ],
+      "answer": 3,
+      "card": "Parliament on State List: Art 249 (RS resolution, 2/3), 250 (national emergency), 252 (2+ States request), 253 (treaties), 357 (President's rule in a State).",
+      "source": "Constitution of India, Articles 249–253",
+      "mapTopic": "leg"
+    },
+    {
+      "id": "pol-060",
+      "section": "fe",
+      "topic": "Governor",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Governor:\n1. The Constitution lays down the grounds on which a Governor may be removed.\n2. The same person may be appointed Governor of two or more States.\n3. The Governor holds office during the pleasure of the President.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 1 is wrong: the Constitution lists no grounds for removal."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 1 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 1 is wrong. In B.P. Singhal (2010) the Supreme Court said removal cannot be arbitrary, but the Constitution itself names no grounds."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Correct. Article 153 allows one Governor for two or more States (added by the 7th Amendment), and Article 156(1) makes the tenure subject to the President's pleasure."
+        }
+      ],
+      "answer": 3,
+      "card": "Governor: one person for 2+ States allowed (Art 153); holds office at President's pleasure (Art 156); no constitutional grounds for removal.",
+      "source": "Constitution of India, Articles 153 and 156",
+      "mapTopic": "gov",
+      "trap": "partially_true"
+    },
+    {
+      "id": "pol-061",
+      "section": "fe",
+      "topic": "Financial relations",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nArticle : Subject\n1. Article 268 : Duties levied by the Union but collected and appropriated by the States\n2. Article 270 : Taxes levied and distributed between the Union and the States\n3. Article 275 : Grants from the Union to certain States\n4. Article 293 : Borrowing by the Government of India\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "Pairs 1, 2 and 3 are correct."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "Pairs 1, 2 and 3 are correct."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "Correct. Pair 4 is wrong: Article 292 covers borrowing by the Government of India; Article 293 covers borrowing by States."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Pair 4 is wrong: Article 293 deals with borrowing by States."
+        }
+      ],
+      "answer": 2,
+      "card": "268 Union levies, States collect; 270 shared taxes; 275 statutory grants; 282 discretionary grants; 292 Union borrowing; 293 State borrowing.",
+      "source": "Constitution of India, Articles 268–293",
+      "mapTopic": "finr",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-062",
+      "section": "am",
+      "topic": "Ratification by States",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following:\n1. The manner of election of the President\n2. Any of the Lists in the Seventh Schedule\n3. Creation or abolition of a Legislative Council in a State\n4. Any of the Fundamental Rights in Part III\nAn amendment affecting how many of the above requires ratification by the legislatures of at least half the States?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Items 1 and 2 both need ratification."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Items 1 and 2 are in the proviso to Article 368(2). A Legislative Council is created or abolished by an ordinary law under Article 169, and Fundamental Rights are amended by special majority without State ratification."
+        },
+        {
+          "text": "Only three",
+          "why": "Item 3 is wrong: Article 169 needs only a law of Parliament after the State Assembly's resolution."
+        },
+        {
+          "text": "All four",
+          "why": "Items 3 and 4 do not need ratification."
+        }
+      ],
+      "answer": 1,
+      "card": "Half the States must ratify changes to: President's election, executive powers, higher judiciary, Seventh Schedule, States' representation, GST Council, Art 368.",
+      "source": "Constitution of India, Articles 169 and 368",
+      "mapTopic": "amp",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-063",
+      "section": "am",
+      "topic": "42nd Amendment and judicial review",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: In Minerva Mills (1980), the Supreme Court struck down clauses (4) and (5) of Article 368, which had been added by the 42nd Amendment.\nStatement-II: Those clauses sought to bar courts from questioning any constitutional amendment and to declare Parliament's amending power unlimited.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Correct. Because the clauses removed all limits and all review, they destroyed the basic structure. Limited amending power and judicial review are themselves basic features."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II gives the very reason the clauses were struck down."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: that is what clauses (4) and (5) attempted."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: Minerva Mills struck down both clauses."
+        }
+      ],
+      "answer": 0,
+      "card": "Minerva Mills (1980) struck down Art 368(4) and (5). Limited amending power and judicial review are basic features.",
+      "source": "Minerva Mills v Union of India (1980)",
+      "mapTopic": "a42"
+    },
+    {
+      "id": "pol-064",
+      "section": "nb",
+      "topic": "Right to Information",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the Right to Information Act, 2005:\n1. The Central Information Commission is a statutory body set up under this Act.\n2. After the 2019 amendment, the term and salary of Information Commissioners are as prescribed by the Central Government.\n3. Information concerning the life or liberty of a person must be supplied within 24 hours of the request.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong (the limit is 48 hours), and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong: the limit is 48 hours."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. The 2019 amendment replaced the fixed five-year term and salary parity with terms set by the Central Government. Life-or-liberty requests must be answered within 48 hours."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: the Act says 48 hours, not 24."
+        }
+      ],
+      "answer": 2,
+      "card": "RTI: CIC is statutory; Centre sets term and salary since 2019; reply in 30 days, or 48 hours for life or liberty.",
+      "source": "Right to Information Act, 2005, Sections 7 and 13; RTI (Amendment) Act, 2019",
+      "mapTopic": "rti",
+      "trap": "number_detail"
+    },
+    {
+      "id": "pol-065",
+      "section": "nb",
+      "topic": "Nature of bodies",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following bodies:\n1. National Human Rights Commission\n2. Central Vigilance Commission\n3. NITI Aayog\n4. National Commission for Women\nHow many of the above are statutory bodies?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three of the four are statutory."
+        },
+        {
+          "text": "Only two",
+          "why": "Three of the four are statutory."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. NHRC (Protection of Human Rights Act 1993), CVC (Central Vigilance Commission Act 2003) and NCW (National Commission for Women Act 1990) are statutory. NITI Aayog was set up by a Cabinet resolution."
+        },
+        {
+          "text": "All four",
+          "why": "NITI Aayog is not statutory: it was created by an executive resolution in 2015."
+        }
+      ],
+      "answer": 2,
+      "card": "Statutory: NHRC (1993 Act), CVC (2003 Act; began as executive body in 1964), NCW (1990 Act). Executive: NITI Aayog (2015).",
+      "source": "Protection of Human Rights Act, 1993; Central Vigilance Commission Act, 2003; National Commission for Women Act, 1990",
+      "mapTopic": "nhrc",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-066",
+      "section": "cf",
+      "topic": "Historical background",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nAct : Provision\n1. Regulating Act, 1773 : Provided for a Supreme Court at Calcutta\n2. Pitt's India Act, 1784 : Made the Governor-General of Bengal the Governor-General of India\n3. Government of India Act, 1935 : Introduced dyarchy in the provinces\n4. Indian Councils Act, 1892 : Introduced separate electorates for Muslims\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one pair",
+          "why": "Correct. Only pair 1 is right. The Charter Act 1833 created the Governor-General of India; the 1919 Act brought provincial dyarchy (the 1935 Act replaced it with provincial autonomy); separate electorates came in 1909."
+        },
+        {
+          "text": "Only two pairs",
+          "why": "Pairs 2, 3 and 4 are each one step off in time."
+        },
+        {
+          "text": "Only three pairs",
+          "why": "Only pair 1 is correct."
+        },
+        {
+          "text": "All four pairs",
+          "why": "Only pair 1 is correct."
+        }
+      ],
+      "answer": 0,
+      "card": "1773 Regulating Act: SC at Calcutta. 1833 Charter: GG of India. 1909: separate electorates. 1919: provincial dyarchy. 1935: provincial autonomy.",
+      "source": "NCERT Class XI, Indian Constitution at Work, Ch. 1; Laws of British India",
+      "mapTopic": "hist",
+      "trap": "chronology"
+    },
+    {
+      "id": "pol-067",
+      "section": "cf",
+      "topic": "Constituent Assembly",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about the Constituent Assembly:\n1. Most of its members were elected indirectly by members of the provincial legislative assemblies.\n2. Dr. Sachchidananda Sinha presided over its first meeting as temporary President.\n3. Dr. Rajendra Prasad was elected its permanent President.\n4. After independence, it also functioned as the legislature of the Dominion of India.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "All four are correct. Statement 4 surprises many: the Assembly sat both as a constitution-making body and as the Dominion legislature."
+        },
+        {
+          "text": "All four",
+          "why": "Correct. Provincial members were elected in 1946 by the provincial assemblies; the first meeting was on 9 December 1946 under Sinha; Prasad became permanent President; it also served as the Dominion legislature until 1950."
+        }
+      ],
+      "answer": 3,
+      "card": "Constituent Assembly: indirectly elected (1946); first met 9 Dec 1946 under Sachchidananda Sinha; Rajendra Prasad President; also Dominion legislature after 1947.",
+      "source": "NCERT Class XI, Indian Constitution at Work, Ch. 1",
+      "mapTopic": "ca"
+    },
+    {
+      "id": "pol-068",
+      "section": "rd",
+      "topic": "Rights of citizens and foreigners",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following Articles:\n1. Article 14\n2. Article 20\n3. Article 21\n4. Article 29\nHow many of the above confer rights only on citizens of India?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Correct. Only Article 29 is limited to citizens ('any section of the citizens'). Articles 14, 20 and 21 protect every person, including foreigners."
+        },
+        {
+          "text": "Only two",
+          "why": "Articles 14, 20 and 21 all apply to 'any person'."
+        },
+        {
+          "text": "Only three",
+          "why": "Only Article 29 is citizens-only."
+        },
+        {
+          "text": "All four",
+          "why": "Only Article 29 is citizens-only."
+        }
+      ],
+      "answer": 0,
+      "card": "Citizens only: Arts 15, 16, 19, 29, 30. All persons: 14, 20, 21, 21A, 22, 23–28.",
+      "source": "Constitution of India, Part III",
+      "mapTopic": "fr",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "pol-069",
+      "section": "rd",
+      "topic": "EWS reservation",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The 103rd Amendment added Articles 15(6) and 16(6) for economically weaker sections.\n2. In Janhit Abhiyan v Union of India (2022), the Supreme Court struck down the reservation for economically weaker sections.\n3. Reservation for economically weaker sections is in addition to existing reservations and is subject to a maximum of ten per cent.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: the Court upheld the amendment by a 3:2 majority."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: the EWS amendment was upheld."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. The 103rd Amendment (2019) allows up to 10% EWS reservation over and above existing quotas, and Janhit Abhiyan (2022) upheld it."
+        }
+      ],
+      "answer": 3,
+      "card": "EWS: 103rd Amendment (2019), Arts 15(6) and 16(6), up to 10% on top of existing quotas; upheld 3:2 in Janhit Abhiyan (2022).",
+      "source": "Constitution of India, Articles 15(6) and 16(6); Janhit Abhiyan v Union of India (2022)",
+      "mapTopic": "res"
+    },
+    {
+      "id": "pol-070",
+      "section": "rd",
+      "topic": "Rights during emergency",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: Even during a national emergency, the right to move a court to enforce the protection given by Article 20 cannot be suspended.\nStatement-II: The 44th Amendment excluded Articles 20 and 21 from the rights whose enforcement the President may suspend under Article 359.\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        {
+          "text": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+          "why": "Correct. After the 44th Amendment, an order under Article 359 can cover Part III 'except articles 20 and 21', which is exactly why Statement-I holds."
+        },
+        {
+          "text": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is the direct reason for Statement-I."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: the words 'except articles 20 and 21' are in Article 359(1)."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: Article 20 stays enforceable in an emergency."
+        }
+      ],
+      "answer": 0,
+      "card": "Art 359: President can suspend enforcement of FRs in an emergency, EXCEPT Arts 20 and 21 (44th Amendment, 1978).",
+      "source": "Constitution of India, Article 359; 44th Amendment",
+      "mapTopic": "fre"
     }
   ]
 }

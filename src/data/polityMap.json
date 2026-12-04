@@ -59,462 +59,816 @@
    "section": "cf",
    "name": "Historical background",
    "ref": "Regulating Act 1773 to Indian Independence Act 1947",
-   "desc": "Acts that shaped British India's administration and fed into the Constitution, especially the Government of India Act 1935."
+   "desc": "Acts that shaped British India's administration and fed into the Constitution, especially the Government of India Act 1935.",
+   "facts": [
+    "Regulating Act 1773: first step to control the East India Company; a Supreme Court was set up at Calcutta in 1774.",
+    "Charter Act 1833 made the Governor-General of Bengal the Governor-General of India.",
+    "Indian Councils Act 1909 brought separate electorates for Muslims; the 1919 Act brought dyarchy in the provinces.",
+    "Government of India Act 1935 gave provincial autonomy and is the largest single source of the Constitution's text."
+   ]
   },
   {
    "id": "ca",
    "section": "cf",
    "name": "Making of the Constitution",
    "ref": "Constituent Assembly, 1946–1949",
-   "desc": "Composition, committees and working of the Constituent Assembly. Adopted on 26 November 1949; in force from 26 January 1950."
+   "desc": "Composition, committees and working of the Constituent Assembly. Adopted on 26 November 1949; in force from 26 January 1950.",
+   "facts": [
+    "Members were chosen in 1946 under the Cabinet Mission Plan, mostly by indirect election from provincial assemblies.",
+    "First meeting on 9 December 1946 under Sachchidananda Sinha; Rajendra Prasad became permanent President.",
+    "B.R. Ambedkar chaired the Drafting Committee; B.N. Rau was the constitutional adviser.",
+    "Adopted 26 November 1949; in force 26 January 1950."
+   ]
   },
   {
    "id": "feat",
    "section": "cf",
    "name": "Salient features",
    "ref": "Parts and Schedules",
-   "desc": "A long written constitution, parliamentary government, federal structure with a unitary bias, and an independent judiciary."
+   "desc": "A long written constitution, parliamentary government, federal structure with a unitary bias, and an independent judiciary.",
+   "facts": [
+    "Parliamentary system borrowed largely from Britain; Fundamental Rights and judicial review draw on the US model.",
+    "A federation with a strong Centre: single citizenship, all-India services and emergency powers.",
+    "Partly rigid, partly flexible: some provisions change by simple majority, others need State ratification.",
+    "An integrated, independent judiciary with the Supreme Court at the top."
+   ]
   },
   {
    "id": "pre",
    "section": "cf",
    "name": "Preamble",
    "ref": "Preamble; 42nd Amendment",
-   "desc": "Sovereign, socialist, secular, democratic republic. 'Socialist', 'secular' and 'integrity' were added in 1976."
+   "desc": "Sovereign, socialist, secular, democratic republic. 'Socialist', 'secular' and 'integrity' were added in 1976.",
+   "facts": [
+    "Declares India a sovereign, socialist, secular, democratic republic.",
+    "Amended only once, by the 42nd Amendment (1976): 'socialist', 'secular' and 'integrity'.",
+    "Kesavananda Bharati (1973) held it is part of the Constitution; it is not enforceable in courts."
+   ]
   },
   {
    "id": "terr",
    "section": "cf",
    "name": "Union and its territory",
    "ref": "Articles 1–4",
-   "desc": "India as a Union of States, and Parliament's power to form new states and alter boundaries."
+   "desc": "India as a Union of States, and Parliament's power to form new states and alter boundaries.",
+   "facts": [
+    "Article 1 calls India a 'Union of States', not a federation of States.",
+    "Article 3 lets Parliament form new States or change boundaries and names by simple majority.",
+    "A Bill under Article 3 needs the President's recommendation and a reference to the affected State Legislature, whose views do not bind Parliament."
+   ]
   },
   {
    "id": "cit",
    "section": "cf",
    "name": "Citizenship",
    "ref": "Articles 5–11; Citizenship Act 1955",
-   "desc": "Citizenship at the commencement of the Constitution, and its acquisition and loss under law."
+   "desc": "Citizenship at the commencement of the Constitution, and its acquisition and loss under law.",
+   "facts": [
+    "Articles 5 to 11 deal with citizenship; Article 11 lets Parliament regulate it by law.",
+    "India has single citizenship for the whole country.",
+    "The Citizenship Act 1955 provides acquisition by birth, descent, registration, naturalisation and incorporation of territory.",
+    "Loss of citizenship: renunciation, termination and deprivation."
+   ]
   },
   {
    "id": "fr",
    "section": "rd",
    "name": "Fundamental Rights",
    "ref": "Part III, Articles 12–35",
-   "desc": "Justiciable rights against the State, subject to reasonable restrictions."
+   "desc": "Justiciable rights against the State, subject to reasonable restrictions.",
+   "facts": [
+    "Part III (Articles 12 to 35) contains the Fundamental Rights; they are justiciable.",
+    "Some rights are for citizens only (Articles 15, 16, 19, 29, 30); others protect every person.",
+    "Article 13 voids laws that take away or abridge Fundamental Rights.",
+    "Article 32, the right to constitutional remedies, is itself a Fundamental Right."
+   ]
   },
   {
    "id": "eq",
    "section": "rd",
    "name": "Right to equality",
    "ref": "Articles 14–18",
-   "desc": "Equality before law, non-discrimination, equal opportunity in public employment, and abolition of untouchability and titles."
+   "desc": "Equality before law, non-discrimination, equal opportunity in public employment, and abolition of untouchability and titles.",
+   "facts": [
+    "Article 14: equality before law and equal protection of laws, for every person.",
+    "Article 17 abolishes untouchability; Article 18 abolishes titles except military and academic distinctions.",
+    "Article 16 guarantees equal opportunity in public employment."
+   ]
   },
   {
    "id": "res",
    "section": "rd",
    "name": "Reservation",
    "ref": "Articles 15(4), 16(4); 103rd Amendment",
-   "desc": "Special provisions for backward classes, SCs and STs. A 10% quota for economically weaker sections was added in 2019."
+   "desc": "Special provisions for backward classes, SCs and STs. A 10% quota for economically weaker sections was added in 2019.",
+   "facts": [
+    "Articles 15(4) and 16(4) enable reservation for backward classes, SCs and STs.",
+    "Indra Sawhney (1992) upheld OBC reservation, excluded the creamy layer and set a general 50% ceiling.",
+    "The 103rd Amendment (2019) allows up to 10% reservation for economically weaker sections; upheld in 2022."
+   ]
   },
   {
    "id": "fre",
    "section": "rd",
    "name": "Right to freedom",
    "ref": "Articles 19–22",
-   "desc": "The six freedoms of Article 19, protection in respect of conviction, life and liberty, and safeguards on arrest."
+   "desc": "The six freedoms of Article 19, protection in respect of conviction, life and liberty, and safeguards on arrest.",
+   "facts": [
+    "Article 19 now lists six freedoms; the property freedom was deleted in 1978.",
+    "Article 20 protects against retrospective criminal laws, double jeopardy and self-incrimination.",
+    "Article 22 gives safeguards on arrest and limits on preventive detention.",
+    "Articles 20 and 21 cannot be suspended even during a national emergency."
+   ]
   },
   {
    "id": "a21",
    "section": "rd",
    "name": "Article 21: life and liberty",
    "ref": "Article 21",
-   "desc": "No person shall be deprived of life or personal liberty except by procedure established by law. Courts have read many rights into it."
+   "desc": "No person shall be deprived of life or personal liberty except by procedure established by law. Courts have read many rights into it.",
+   "facts": [
+    "Protects the life and personal liberty of every person, citizen or not.",
+    "Maneka Gandhi (1978): the procedure that limits liberty must be fair, just and reasonable.",
+    "Courts have read rights to privacy, livelihood, health and a clean environment into it.",
+    "Article 21A (86th Amendment, 2002) adds free and compulsory education for children aged 6 to 14."
+   ]
   },
   {
    "id": "priv",
    "section": "rd",
    "name": "Right to privacy",
    "ref": "K.S. Puttaswamy v Union of India, 2017",
-   "desc": "A nine-judge bench held privacy to be a fundamental right under Article 21."
+   "desc": "A nine-judge bench held privacy to be a fundamental right under Article 21.",
+   "facts": [
+    "K.S. Puttaswamy (2017): a nine-judge bench held privacy to be a fundamental right.",
+    "It overruled the earlier view in M.P. Sharma (1954) and Kharak Singh (1962).",
+    "Privacy is not absolute; limits must pass tests of legality, legitimate aim and proportionality."
+   ]
   },
   {
    "id": "cer",
    "section": "rd",
    "name": "Cultural and educational rights",
    "ref": "Articles 29–30",
-   "desc": "Protection of the language, script and culture of minorities, and their right to run educational institutions."
+   "desc": "Protection of the language, script and culture of minorities, and their right to run educational institutions.",
+   "facts": [
+    "Article 29 protects the language, script and culture of any section of citizens.",
+    "Article 30 lets religious and linguistic minorities set up and run educational institutions.",
+    "Minority status is judged State by State (T.M.A. Pai, 2002)."
+   ]
   },
   {
    "id": "writ",
    "section": "rd",
    "name": "Constitutional remedies and writs",
    "ref": "Articles 32 and 226",
-   "desc": "Habeas corpus, mandamus, prohibition, certiorari and quo warranto."
+   "desc": "Habeas corpus, mandamus, prohibition, certiorari and quo warranto.",
+   "facts": [
+    "Article 32 (Supreme Court) covers only Fundamental Rights; Article 226 (High Courts) also covers 'any other purpose'.",
+    "Prohibition stops a pending case; certiorari quashes an order already made.",
+    "Quo warranto tests a person's right to hold a public office; mandamus orders a public duty to be done.",
+    "Habeas corpus can be sought against both public authorities and private persons."
+   ]
   },
   {
    "id": "dpsp",
    "section": "rd",
    "name": "Directive Principles",
    "ref": "Part IV, Articles 36–51",
-   "desc": "Non-justiciable principles for governance, often grouped as socialist, Gandhian and liberal-intellectual."
+   "desc": "Non-justiciable principles for governance, often grouped as socialist, Gandhian and liberal-intellectual.",
+   "facts": [
+    "Part IV (Articles 36 to 51) is not enforceable in courts but is fundamental to governance (Article 37).",
+    "Idea borrowed from the Irish Constitution.",
+    "Article 40 village panchayats, 44 uniform civil code, 45 early childhood care, 50 separation of judiciary from executive.",
+    "Minerva Mills (1980): Fundamental Rights and Directive Principles must be kept in balance."
+   ]
   },
   {
    "id": "fd",
    "section": "rd",
    "name": "Fundamental Duties",
    "ref": "Article 51A",
-   "desc": "Added in 1976 on the Swaran Singh Committee's advice; the eleventh duty was added in 2002."
+   "desc": "Added in 1976 on the Swaran Singh Committee's advice; the eleventh duty was added in 2002.",
+   "facts": [
+    "Article 51A, added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice.",
+    "There are now eleven duties; the eleventh (education for children 6 to 14) came in 2002.",
+    "Not enforceable by courts; they apply only to citizens.",
+    "Idea drawn from the Constitution of the former USSR."
+   ]
   },
   {
    "id": "prop",
    "section": "rd",
    "name": "Right to property",
    "ref": "Article 300A; 44th Amendment",
-   "desc": "Removed from Fundamental Rights in 1978. It is now a constitutional right."
+   "desc": "Removed from Fundamental Rights in 1978. It is now a constitutional right.",
+   "facts": [
+    "The 44th Amendment (1978) removed property from Part III.",
+    "Article 300A: no person can be deprived of property except by authority of law.",
+    "Property is now a constitutional right, enforceable through High Courts but not Article 32."
+   ]
   },
   {
    "id": "amp",
    "section": "am",
    "name": "Amendment procedure",
    "ref": "Article 368",
-   "desc": "Amendment by simple majority, special majority, or special majority with ratification by half the states."
+   "desc": "Amendment by simple majority, special majority, or special majority with ratification by half the states.",
+   "facts": [
+    "Article 368: a Bill can start in either House, but not in a State Legislature.",
+    "Special majority: majority of total membership plus two-thirds of members present and voting, in each House.",
+    "Federal provisions also need ratification by half the State Legislatures.",
+    "No joint sitting for amendment Bills; the President must give assent (24th Amendment)."
+   ]
   },
   {
    "id": "bs",
    "section": "am",
    "name": "Basic structure doctrine",
    "ref": "Kesavananda Bharati, 1973",
-   "desc": "Parliament can amend the Constitution but cannot destroy its basic structure."
+   "desc": "Parliament can amend the Constitution but cannot destroy its basic structure.",
+   "facts": [
+    "Kesavananda Bharati (1973), 13 judges: Parliament can amend any part but not the basic structure.",
+    "Golaknath (1967) had earlier held that Fundamental Rights could not be amended.",
+    "Judicial review, secularism, federalism, free and fair elections and the rule of law are among the basic features."
+   ]
   },
   {
    "id": "a42",
    "section": "am",
    "name": "42nd Amendment, 1976",
    "ref": "The 'mini-constitution'",
-   "desc": "Changed the Preamble, added Fundamental Duties, and curbed judicial review during the Emergency."
+   "desc": "Changed the Preamble, added Fundamental Duties, and curbed judicial review during the Emergency.",
+   "facts": [
+    "Passed in 1976 during the Emergency; often called the 'mini-constitution'.",
+    "Added 'socialist', 'secular' and 'integrity' to the Preamble, and Fundamental Duties.",
+    "Moved education, forests and three other subjects to the Concurrent List.",
+    "Its bar on judicial review of amendments was struck down in Minerva Mills (1980)."
+   ]
   },
   {
    "id": "a44",
    "section": "am",
    "name": "44th Amendment, 1978",
    "ref": "Post-Emergency safeguards",
-   "desc": "Replaced 'internal disturbance' with 'armed rebellion' and moved the right to property out of Part III."
+   "desc": "Replaced 'internal disturbance' with 'armed rebellion' and moved the right to property out of Part III.",
+   "facts": [
+    "Passed in 1978 to undo Emergency-era changes.",
+    "Replaced 'internal disturbance' with 'armed rebellion' as a ground for national emergency.",
+    "Removed property from Fundamental Rights and protected Articles 20 and 21 during emergencies.",
+    "National emergency now needs the Cabinet's written advice to the President."
+   ]
   },
   {
    "id": "fedf",
    "section": "fe",
    "name": "Federal features",
    "ref": "Seventh Schedule; Article 1",
-   "desc": "Dual polity, division of powers and a written constitution, alongside strong unitary features."
+   "desc": "Dual polity, division of powers and a written constitution, alongside strong unitary features.",
+   "facts": [
+    "Dual polity, written constitution, division of powers and an independent judiciary are federal features.",
+    "Single citizenship, a strong Centre, all-India services and emergency powers are unitary features.",
+    "The Supreme Court in S.R. Bommai (1994) held federalism to be part of the basic structure."
+   ]
   },
   {
    "id": "leg",
    "section": "fe",
    "name": "Legislative relations",
    "ref": "Articles 245–255; Seventh Schedule",
-   "desc": "Union, State and Concurrent Lists, and when Parliament can legislate on State subjects."
+   "desc": "Union, State and Concurrent Lists, and when Parliament can legislate on State subjects.",
+   "facts": [
+    "The Seventh Schedule has three lists: Union, State and Concurrent.",
+    "Residuary powers lie with Parliament (Article 248).",
+    "On a conflict in the Concurrent List, Union law generally prevails (Article 254).",
+    "Parliament can legislate on State subjects under Articles 249, 250, 252, 253 and during President's rule."
+   ]
   },
   {
    "id": "adm",
    "section": "fe",
    "name": "Administrative relations",
    "ref": "Articles 256–263",
-   "desc": "Union directions to states, all-India services and cooperation between governments."
+   "desc": "Union directions to states, all-India services and cooperation between governments.",
+   "facts": [
+    "Article 256: States must comply with Union laws.",
+    "Article 312: the Rajya Sabha can resolve to create new all-India services.",
+    "Article 365: failure to follow Union directions can be treated as breakdown of constitutional machinery."
+   ]
   },
   {
    "id": "finr",
    "section": "fe",
    "name": "Financial relations",
    "ref": "Articles 268–293",
-   "desc": "Distribution of taxes, grants-in-aid and borrowing powers."
+   "desc": "Distribution of taxes, grants-in-aid and borrowing powers.",
+   "facts": [
+    "Article 292 covers Union borrowing; Article 293 covers State borrowing.",
+    "Article 275 provides statutory grants; Article 282 allows discretionary grants.",
+    "GST was introduced by the 101st Amendment (2016), with Article 246A for concurrent taxing power."
+   ]
   },
   {
    "id": "fc",
    "section": "fe",
    "name": "Finance Commission",
    "ref": "Article 280",
-   "desc": "Recommends how central taxes are shared between the Union and the states, every five years."
+   "desc": "Recommends how central taxes are shared between the Union and the states, every five years.",
+   "facts": [
+    "Constituted by the President under Article 280, every five years or earlier.",
+    "A chairman and four other members.",
+    "Recommends the States' share of central taxes and grants-in-aid; its advice is not binding."
+   ]
   },
   {
    "id": "gstc",
    "section": "fe",
    "name": "GST Council",
    "ref": "Article 279A; 101st Amendment",
-   "desc": "A joint Union–state forum that recommends GST rates and rules."
+   "desc": "A joint Union–state forum that recommends GST rates and rules.",
+   "facts": [
+    "Created by Article 279A (101st Amendment, 2016).",
+    "Chaired by the Union Finance Minister; State Finance Ministers are members.",
+    "Decisions need three-fourths of weighted votes: the Centre has one-third, the States two-thirds.",
+    "Mohit Minerals (2022): its recommendations are persuasive, not binding."
+   ]
   },
   {
    "id": "isr",
    "section": "fe",
    "name": "Inter-state relations",
    "ref": "Articles 261–263",
-   "desc": "Inter-state water disputes and the Inter-State Council."
+   "desc": "Inter-state water disputes and the Inter-State Council.",
+   "facts": [
+    "Article 262: Parliament may bar courts from hearing inter-State river water disputes.",
+    "Article 263: the President may set up an Inter-State Council; one was created in 1990.",
+    "Zonal Councils are statutory bodies under the States Reorganisation Act 1956."
+   ]
   },
   {
    "id": "emg",
    "section": "fe",
    "name": "Emergency provisions",
    "ref": "Articles 352, 356, 360",
-   "desc": "National emergency, President's rule in states, and financial emergency."
+   "desc": "National emergency, President's rule in states, and financial emergency.",
+   "facts": [
+    "Article 352 national emergency: grounds are war, external aggression or armed rebellion.",
+    "Parliament must approve a national emergency within one month by special majority.",
+    "Article 356 President's rule needs approval within two months; it normally lasts up to three years with renewals.",
+    "Financial emergency (Article 360) has never been declared."
+   ]
   },
   {
    "id": "pres",
    "section": "ue",
    "name": "President",
    "ref": "Articles 52–62",
-   "desc": "Election by an electoral college, powers, impeachment, and role as constitutional head."
+   "desc": "Election by an electoral college, powers, impeachment, and role as constitutional head.",
+   "facts": [
+    "Elected by elected MPs and elected MLAs of States, Delhi and Puducherry, by proportional representation with single transferable vote.",
+    "Impeached under Article 61 for 'violation of the Constitution', by two-thirds of the total membership of each House.",
+    "Article 72 gives pardoning power, including over death sentences and court-martial sentences."
+   ]
   },
   {
    "id": "vp",
    "section": "ue",
    "name": "Vice-President",
    "ref": "Articles 63–71",
-   "desc": "Ex officio Chairman of the Rajya Sabha; election and removal."
+   "desc": "Ex officio Chairman of the Rajya Sabha; election and removal.",
+   "facts": [
+    "Elected by all members of both Houses, including nominated members.",
+    "Ex officio Chairman of the Rajya Sabha.",
+    "Removed by a Rajya Sabha resolution passed by an effective majority and agreed to by the Lok Sabha; no impeachment."
+   ]
   },
   {
    "id": "pm",
    "section": "ue",
    "name": "Prime Minister and Council of Ministers",
    "ref": "Articles 74–75",
-   "desc": "The real executive, collectively responsible to the Lok Sabha."
+   "desc": "The real executive, collectively responsible to the Lok Sabha.",
+   "facts": [
+    "Article 74: Council of Ministers aids and advises the President, who must act on that advice.",
+    "Article 75(1A): ministers cannot exceed 15% of the Lok Sabha's strength (91st Amendment, 2003).",
+    "The Council of Ministers is collectively responsible to the Lok Sabha.",
+    "A non-member minister must enter Parliament within six months."
+   ]
   },
   {
    "id": "ag",
    "section": "ue",
    "name": "Attorney General",
    "ref": "Article 76",
-   "desc": "The highest law officer of the Union government."
+   "desc": "The highest law officer of the Union government.",
+   "facts": [
+    "Appointed by the President under Article 76; must be qualified to be a Supreme Court judge.",
+    "Holds office at the President's pleasure; no fixed term.",
+    "Can speak in either House and its committees but cannot vote (Article 88)."
+   ]
   },
   {
    "id": "ord",
    "section": "ue",
    "name": "Ordinance power",
    "ref": "Article 123",
-   "desc": "The President can make law when Parliament is not in session. An ordinance lapses six weeks after Parliament reassembles unless approved."
+   "desc": "The President can make law when Parliament is not in session. An ordinance lapses six weeks after Parliament reassembles unless approved.",
+   "facts": [
+    "Article 123: issued when either House is not in session.",
+    "Lapses six weeks after Parliament reassembles unless approved earlier.",
+    "Cannot amend the Constitution; open to judicial review (Krishna Kumar Singh, 2017)."
+   ]
   },
   {
    "id": "parl",
    "section": "pa",
    "name": "Composition of Parliament",
    "ref": "Articles 79–88",
-   "desc": "The President, Lok Sabha and Rajya Sabha; qualifications and duration of the Houses."
+   "desc": "The President, Lok Sabha and Rajya Sabha; qualifications and duration of the Houses.",
+   "facts": [
+    "Parliament is the President, the Rajya Sabha and the Lok Sabha (Article 79).",
+    "The Rajya Sabha is permanent; one-third of its members retire every second year.",
+    "Minimum age: 25 for the Lok Sabha, 30 for the Rajya Sabha.",
+    "Quorum is one-tenth of the total members of a House (Article 100)."
+   ]
   },
   {
    "id": "lp",
    "section": "pa",
    "name": "Legislative procedure",
    "ref": "Articles 107–111",
-   "desc": "Ordinary, money and financial bills, and joint sittings under Article 108."
+   "desc": "Ordinary, money and financial bills, and joint sittings under Article 108.",
+   "facts": [
+    "An ordinary Bill can start in either House; a Money Bill only in the Lok Sabha.",
+    "The Speaker decides whether a Bill is a Money Bill (Article 110(3)).",
+    "Joint sittings (Article 108) are not available for Money Bills or Constitution Amendment Bills."
+   ]
   },
   {
    "id": "bud",
    "section": "pa",
    "name": "Budget process",
    "ref": "Articles 112–117",
-   "desc": "Annual financial statement, appropriation bill and finance bill."
+   "desc": "Annual financial statement, appropriation bill and finance bill.",
+   "facts": [
+    "Article 112 calls the Budget the 'annual financial statement'.",
+    "Charged expenditure, such as the President's emoluments, is not voted upon but may be discussed.",
+    "No money can be withdrawn from the Consolidated Fund without an Appropriation Act (Article 114).",
+    "Cut motions include policy cut, economy cut and token cut."
+   ]
   },
   {
    "id": "comm",
    "section": "pa",
    "name": "Parliamentary committees",
    "ref": "PAC, Estimates, DRSCs",
-   "desc": "Financial and departmental committees that scrutinise the executive."
+   "desc": "Financial and departmental committees that scrutinise the executive.",
+   "facts": [
+    "Public Accounts Committee: 22 members (15 Lok Sabha, 7 Rajya Sabha); no ministers; examines CAG reports.",
+    "Estimates Committee: 30 members, all from the Lok Sabha.",
+    "Departmentally related standing committees were introduced in 1993."
+   ]
   },
   {
    "id": "adl",
    "section": "pa",
    "name": "Anti-defection law",
    "ref": "Tenth Schedule; 52nd Amendment, 1985",
-   "desc": "Disqualification of members for defection, decided by the Speaker or Chairman."
+   "desc": "Disqualification of members for defection, decided by the Speaker or Chairman.",
+   "facts": [
+    "Tenth Schedule, added by the 52nd Amendment (1985).",
+    "The Speaker or Chairman decides on disqualification; the decision is open to judicial review (Kihoto Hollohan, 1992).",
+    "A merger needs two-thirds of the legislature party; the 91st Amendment removed the one-third split exception.",
+    "A nominated member may join a party within six months of taking the seat."
+   ]
   },
   {
    "id": "privp",
    "section": "pa",
    "name": "Parliamentary privileges",
    "ref": "Article 105",
-   "desc": "Freedom of speech in Parliament and immunity from court proceedings for it."
+   "desc": "Freedom of speech in Parliament and immunity from court proceedings for it.",
+   "facts": [
+    "Article 105 gives MPs freedom of speech in Parliament and immunity from court proceedings for it.",
+    "Privileges have not been fully codified by law.",
+    "Sita Soren (2024): bribery for a vote or speech is not protected by parliamentary privilege."
+   ]
   },
   {
    "id": "sc",
    "section": "ju",
    "name": "Supreme Court",
    "ref": "Articles 124–147",
-   "desc": "Composition, jurisdiction and powers of the apex court."
+   "desc": "Composition, jurisdiction and powers of the apex court.",
+   "facts": [
+    "Article 124: judges retire at 65; removal needs a special majority in each House.",
+    "Original jurisdiction (Article 131) covers only Union–State and inter-State disputes.",
+    "Article 143 advisory opinions are not binding on the President.",
+    "Article 142 lets the Court pass orders to do 'complete justice'."
+   ]
   },
   {
    "id": "hc",
    "section": "ju",
    "name": "High Courts",
    "ref": "Articles 214–231",
-   "desc": "State-level courts with wide writ jurisdiction under Article 226."
+   "desc": "State-level courts with wide writ jurisdiction under Article 226.",
+   "facts": [
+    "Judges retire at 62 and are appointed by the President (Article 217).",
+    "Article 226 writ power is wider than the Supreme Court's under Article 32.",
+    "Parliament may set up a common High Court for two or more States (Article 231)."
+   ]
   },
   {
    "id": "jr",
    "section": "ju",
    "name": "Judicial review",
    "ref": "Articles 13, 32, 226",
-   "desc": "Courts can strike down laws and executive actions that violate the Constitution."
+   "desc": "Courts can strike down laws and executive actions that violate the Constitution.",
+   "facts": [
+    "Article 13 makes laws inconsistent with Fundamental Rights void.",
+    "Judicial review is part of the basic structure (Minerva Mills, L. Chandra Kumar).",
+    "Laws in the Ninth Schedule after 24 April 1973 can be reviewed against the basic structure (I.R. Coelho, 2007)."
+   ]
   },
   {
    "id": "coll",
    "section": "ju",
    "name": "Appointment of judges",
    "ref": "Collegium system; NJAC struck down in 2015",
-   "desc": "The collegium system came from the Judges cases. The 99th Amendment creating the NJAC was held unconstitutional."
+   "desc": "The collegium system came from the Judges cases. The 99th Amendment creating the NJAC was held unconstitutional.",
+   "facts": [
+    "The collegium came from the Second (1993) and Third (1998) Judges cases.",
+    "The 99th Amendment and NJAC Act were struck down in 2015.",
+    "For the Supreme Court, the collegium is the Chief Justice of India and the four senior-most judges."
+   ]
   },
   {
    "id": "pil",
    "section": "ju",
    "name": "Public interest litigation",
    "ref": "Judicial activism",
-   "desc": "Relaxed rules of standing let anyone approach the courts on behalf of the public."
+   "desc": "Relaxed rules of standing let anyone approach the courts on behalf of the public.",
+   "facts": [
+    "Relaxed standing lets any public-spirited person approach the court for those who cannot.",
+    "Pioneered by Justices P.N. Bhagwati and V.R. Krishna Iyer in the late 1970s and 1980s.",
+    "Letters to judges have been treated as petitions (epistolary jurisdiction)."
+   ]
   },
   {
    "id": "gov",
    "section": "sg",
    "name": "Governor",
    "ref": "Articles 153–162",
-   "desc": "Appointment, discretionary powers, and role in President's rule."
+   "desc": "Appointment, discretionary powers, and role in President's rule.",
+   "facts": [
+    "Appointed by the President and holds office at the President's pleasure (Article 156).",
+    "One person can be Governor of two or more States (Article 153).",
+    "Can reserve State Bills for the President's consideration (Article 200).",
+    "B.P. Singhal (2010): removal cannot be arbitrary or for political reasons alone."
+   ]
   },
   {
    "id": "cm",
    "section": "sg",
    "name": "Chief Minister and state legislature",
    "ref": "Articles 163–212",
-   "desc": "The state executive, legislative assemblies and councils."
+   "desc": "The state executive, legislative assemblies and councils.",
+   "facts": [
+    "The Chief Minister is appointed by the Governor and the ministry is collectively responsible to the Assembly.",
+    "A Legislative Council is created or abolished by a law of Parliament after an Assembly resolution (Article 169).",
+    "Ministers in a State cannot exceed 15% of the Assembly's strength, with a minimum of 12."
+   ]
   },
   {
    "id": "pr",
    "section": "lg",
    "name": "Panchayati Raj",
    "ref": "Part IX; 73rd Amendment, 1992",
-   "desc": "Three-tier rural local government, with reservations and a State Finance Commission."
+   "desc": "Three-tier rural local government, with reservations and a State Finance Commission.",
+   "facts": [
+    "Part IX and the Eleventh Schedule (29 subjects) came from the 73rd Amendment (1992).",
+    "At least one-third of seats are reserved for women.",
+    "States with a population of 20 lakh or less may skip the intermediate tier.",
+    "State Election Commissions and State Finance Commissions are mandatory."
+   ]
   },
   {
    "id": "ulb",
    "section": "lg",
    "name": "Urban local bodies",
    "ref": "Part IXA; 74th Amendment, 1992",
-   "desc": "Municipalities, ward committees and metropolitan planning committees."
+   "desc": "Municipalities, ward committees and metropolitan planning committees.",
+   "facts": [
+    "Part IXA and the Twelfth Schedule (18 subjects) came from the 74th Amendment (1992).",
+    "Three types: nagar panchayat, municipal council and municipal corporation.",
+    "Wards Committees are required where population is three lakh or more."
+   ]
   },
   {
    "id": "pesa",
    "section": "lg",
    "name": "PESA Act 1996",
    "ref": "Fifth Schedule areas",
-   "desc": "Extends Panchayati Raj to scheduled areas and gives gram sabhas special powers."
+   "desc": "Extends Panchayati Raj to scheduled areas and gives gram sabhas special powers.",
+   "facts": [
+    "Part IX does not apply to Fifth Schedule areas by itself (Article 243M).",
+    "PESA 1996 extends it to those areas with changes that strengthen the gram sabha.",
+    "Gram sabhas are given a say over minor forest produce, land alienation and local plans."
+   ]
   },
   {
    "id": "eci",
    "section": "cb",
    "name": "Election Commission",
    "ref": "Article 324",
-   "desc": "Superintends elections to Parliament, state legislatures, and the offices of President and Vice-President."
+   "desc": "Superintends elections to Parliament, state legislatures, and the offices of President and Vice-President.",
+   "facts": [
+    "Article 324; the number of Election Commissioners is fixed by the President.",
+    "The Chief Election Commissioner can be removed only like a Supreme Court judge.",
+    "Conducts elections to Parliament, State Legislatures and the offices of President and Vice-President; not to local bodies."
+   ]
   },
   {
    "id": "upsc",
    "section": "cb",
    "name": "Public Service Commissions",
    "ref": "Articles 315–323",
-   "desc": "The UPSC and state commissions: independence and functions."
+   "desc": "The UPSC and state commissions: independence and functions.",
+   "facts": [
+    "Article 315 provides for the UPSC and State Public Service Commissions.",
+    "UPSC members serve six years or until 65; State members until 62.",
+    "Removal is by the President, after a Supreme Court inquiry for misbehaviour.",
+    "The UPSC Chairman cannot take further government employment."
+   ]
   },
   {
    "id": "cag",
    "section": "cb",
    "name": "Comptroller and Auditor General",
    "ref": "Articles 148–151",
-   "desc": "Audits Union and state accounts. Reports go to Parliament and state legislatures."
+   "desc": "Audits Union and state accounts. Reports go to Parliament and state legislatures.",
+   "facts": [
+    "Appointed by the President under Article 148; removed only like a Supreme Court judge.",
+    "Not eligible for further office under the Union or any State after retirement.",
+    "Union audit reports go to the President; State reports go to the Governor (Article 151)."
+   ]
   },
   {
    "id": "ncsc",
    "section": "cb",
    "name": "National Commissions for SCs and STs",
    "ref": "Articles 338, 338A",
-   "desc": "Investigate and monitor safeguards for Scheduled Castes and Tribes."
+   "desc": "Investigate and monitor safeguards for Scheduled Castes and Tribes.",
+   "facts": [
+    "NCSC under Article 338; NCST under Article 338A (89th Amendment, 2003).",
+    "The National Commission for Backward Classes got constitutional status under Article 338B (102nd Amendment, 2018).",
+    "The National Commission for Minorities is statutory, not constitutional."
+   ]
   },
   {
    "id": "niti",
    "section": "nb",
    "name": "NITI Aayog",
    "ref": "Executive resolution, 2015",
-   "desc": "Policy think tank that replaced the Planning Commission."
+   "desc": "Policy think tank that replaced the Planning Commission.",
+   "facts": [
+    "Set up by a Cabinet resolution on 1 January 2015, replacing the Planning Commission.",
+    "Neither constitutional nor statutory.",
+    "Chaired by the Prime Minister; its Governing Council includes Chief Ministers."
+   ]
   },
   {
    "id": "nhrc",
    "section": "nb",
    "name": "National Human Rights Commission",
    "ref": "Protection of Human Rights Act 1993",
-   "desc": "Inquires into violations of human rights."
+   "desc": "Inquires into violations of human rights.",
+   "facts": [
+    "Statutory body under the Protection of Human Rights Act, 1993.",
+    "Its recommendations are advisory.",
+    "Generally cannot look into a matter more than one year after the alleged violation."
+   ]
   },
   {
    "id": "rti",
    "section": "nb",
    "name": "RTI and Information Commissions",
    "ref": "Right to Information Act 2005",
-   "desc": "Citizens' right to information from public authorities."
+   "desc": "Citizens' right to information from public authorities.",
+   "facts": [
+    "Right to Information Act 2005; Central and State Information Commissions are statutory.",
+    "Reply within 30 days, or 48 hours where life or liberty is involved.",
+    "The 2019 amendment lets the Central Government set the term and salary of Information Commissioners."
+   ]
   },
   {
    "id": "lok",
    "section": "nb",
    "name": "Lokpal and Lokayuktas",
    "ref": "Lokpal and Lokayuktas Act 2013",
-   "desc": "Anti-corruption ombudsman for public servants."
+   "desc": "Anti-corruption ombudsman for public servants.",
+   "facts": [
+    "Lokpal and Lokayuktas Act 2013; the first Lokpal was appointed in 2019.",
+    "A chairperson and up to eight members, half of them judicial.",
+    "The Prime Minister is covered, with exclusions and special safeguards for inquiry."
+   ]
   },
   {
    "id": "rpa",
    "section": "el",
    "name": "Representation of the People Acts",
    "ref": "RPA 1950 and 1951",
-   "desc": "Electoral rolls, conduct of elections, disqualifications and election disputes."
+   "desc": "Electoral rolls, conduct of elections, disqualifications and election disputes.",
+   "facts": [
+    "RPA 1950: seat allocation, constituencies and electoral rolls.",
+    "RPA 1951: conduct of elections, disqualifications, corrupt practices and election disputes.",
+    "Election petitions are tried by the High Court, with appeal to the Supreme Court."
+   ]
   },
   {
    "id": "erf",
    "section": "el",
    "name": "Electoral reforms",
    "ref": "Campaign finance, criminal candidates, EVMs",
-   "desc": "Reforms to election funding, the entry of candidates with criminal cases, and voting technology."
+   "desc": "Reforms to election funding, the entry of candidates with criminal cases, and voting technology.",
+   "facts": [
+    "The voting age was lowered from 21 to 18 by the 61st Amendment.",
+    "NOTA was introduced after the PUCL judgment (2013).",
+    "The Supreme Court struck down the electoral bond scheme in 2024 (ADR v Union of India)."
+   ]
   },
   {
    "id": "del",
    "section": "el",
    "name": "Delimitation",
    "ref": "Articles 82, 170",
-   "desc": "Readjustment of constituencies after each census."
+   "desc": "Readjustment of constituencies after each census.",
+   "facts": [
+    "Delimitation Commissions were set up in 1952, 1963, 1973 and 2002.",
+    "Their orders have the force of law once published in the Gazette.",
+    "Lok Sabha seats per State stay frozen on the 1971 Census until the first Census after 2026."
+   ]
   },
   {
    "id": "tra",
    "section": "gv",
    "name": "Transparency and accountability",
    "ref": "GS Paper II",
-   "desc": "Mechanisms such as RTI, social audit and citizen charters."
+   "desc": "Mechanisms such as RTI, social audit and citizen charters.",
+   "facts": [
+    "Social audit is mandatory under the rural employment guarantee law (MGNREGA).",
+    "Citizen's charters state service standards and grievance routes.",
+    "The CAG, CVC, Lokpal and RTI together form the main accountability system."
+   ]
   },
   {
    "id": "egov",
    "section": "gv",
    "name": "E-governance",
    "ref": "GS Paper II",
-   "desc": "Digital delivery of public services: applications, models and limits."
+   "desc": "Digital delivery of public services: applications, models and limits.",
+   "facts": [
+    "Moves service delivery online: G2C, G2B, G2G and G2E models.",
+    "The Information Technology Act 2000 gives legal recognition to electronic records and signatures.",
+    "Benefits are speed and transparency; limits include the digital divide and data protection."
+   ]
   },
   {
    "id": "civ",
    "section": "gv",
    "name": "Role of civil services",
    "ref": "GS Paper II",
-   "desc": "The role of civil services in a democracy, and reforms to them."
+   "desc": "The role of civil services in a democracy, and reforms to them.",
+   "facts": [
+    "Article 311 protects civil servants from dismissal without inquiry, except in specified cases.",
+    "Article 312 lets the Rajya Sabha create new all-India services.",
+    "Only the IAS and IPS were named as existing all-India services when the Constitution began."
+   ]
   },
   {
    "id": "ngo",
    "section": "gv",
    "name": "Pressure groups and NGOs",
    "ref": "GS Paper II",
-   "desc": "The role of self-help groups, NGOs, donors and associations in development."
+   "desc": "The role of self-help groups, NGOs, donors and associations in development.",
+   "facts": [
+    "Pressure groups try to influence policy without contesting elections.",
+    "The Foreign Contribution (Regulation) Act governs foreign funding of NGOs.",
+    "Self-help groups are central to rural livelihood programmes through bank linkage."
+   ]
   },
   {
    "id": "wel",
    "section": "gv",
    "name": "Welfare of vulnerable sections",
    "ref": "GS Paper II",
-   "desc": "Schemes, laws and bodies for vulnerable groups, and how well they work."
+   "desc": "Schemes, laws and bodies for vulnerable groups, and how well they work.",
+   "facts": [
+    "Article 46 directs the State to promote the educational and economic interests of weaker sections.",
+    "The Rights of Persons with Disabilities Act 2016 recognises 21 types of disability.",
+    "Constitutional commissions for SCs, STs and backward classes monitor safeguards."
+   ]
   }
  ],
  "links": [
