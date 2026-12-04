@@ -1,0 +1,1063 @@
+{
+  "subject": "economy",
+  "subjectName": "Economy",
+  "sections": [
+    {
+      "id": "bc",
+      "name": "Basic concepts and national income",
+      "weight": 0.1
+    },
+    {
+      "id": "mb",
+      "name": "Money and banking",
+      "weight": 0.14
+    },
+    {
+      "id": "rbi",
+      "name": "RBI and monetary policy",
+      "weight": 0.12
+    },
+    {
+      "id": "inf",
+      "name": "Inflation",
+      "weight": 0.08
+    },
+    {
+      "id": "fp",
+      "name": "Fiscal policy and budget",
+      "weight": 0.12
+    },
+    {
+      "id": "tax",
+      "name": "Taxation",
+      "weight": 0.08
+    },
+    {
+      "id": "ext",
+      "name": "External sector and balance of payments",
+      "weight": 0.12
+    },
+    {
+      "id": "iei",
+      "name": "International economic institutions",
+      "weight": 0.07
+    },
+    {
+      "id": "agr",
+      "name": "Agriculture economics",
+      "weight": 0.07
+    },
+    {
+      "id": "ind",
+      "name": "Industry and infrastructure",
+      "weight": 0.05
+    },
+    {
+      "id": "ig",
+      "name": "Inclusive growth and poverty",
+      "weight": 0.05
+    }
+  ],
+  "patterns": [
+    {
+      "id": "single",
+      "name": "Single fact"
+    },
+    {
+      "id": "statements",
+      "name": "Which statements are correct"
+    },
+    {
+      "id": "how_many",
+      "name": "How many of the above"
+    },
+    {
+      "id": "pairs",
+      "name": "Matched pairs"
+    },
+    {
+      "id": "statement_pair",
+      "name": "Statement I and Statement II"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eco-001",
+      "section": "bc",
+      "topic": "National income aggregates",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "In national income accounting, which one of the following is called 'national income' in the narrow sense?",
+      "options": [
+        {
+          "text": "Gross Domestic Product at market prices",
+          "why": "GDP at market prices measures output within the country and includes depreciation and net indirect taxes."
+        },
+        {
+          "text": "Gross National Product at market prices",
+          "why": "GNP still includes depreciation and net indirect taxes, so it is wider than national income."
+        },
+        {
+          "text": "Net National Product at factor cost",
+          "why": "Correct. NNP at factor cost is the income earned by a country's normal residents as wages, rent, interest and profit, after depreciation and without net indirect taxes."
+        },
+        {
+          "text": "Net Domestic Product at market prices",
+          "why": "NDP is a domestic measure and leaves out net factor income from abroad; at market prices it also includes net indirect taxes."
+        }
+      ],
+      "answer": 2,
+      "card": "National income = NNP at factor cost = GDP + net factor income from abroad - depreciation - net indirect taxes.",
+      "source": "NCERT Class XII, Introductory Macroeconomics, Ch. 2",
+      "mapTopic": "ni"
+    },
+    {
+      "id": "eco-002",
+      "section": "bc",
+      "topic": "What counts in GDP",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following transactions that take place in India during a year:\n1. Commission earned by a broker for arranging the sale of a second-hand car\n2. Old-age pension paid by the government to a retired person\n3. Value of a new house built during the year\n4. Money spent by an investor on buying existing shares of a company\nHow many of the above are counted in India's GDP for that year?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Two of the four are counted."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. The broker's commission pays for a service produced this year, and a new house is current output. A pension is a transfer payment, and buying existing shares only changes who owns an asset."
+        },
+        {
+          "text": "Only three",
+          "why": "Either the pension (a transfer payment) or the share purchase (a financial transfer) has been wrongly counted."
+        },
+        {
+          "text": "All four",
+          "why": "Transfer payments and purchases of existing financial assets do not add to current output."
+        }
+      ],
+      "answer": 1,
+      "card": "GDP counts only current production. Transfer payments and second-hand or financial asset sales are excluded; brokerage on them is included.",
+      "source": "NCERT Class XII, Introductory Macroeconomics, Ch. 2",
+      "mapTopic": "ni",
+      "trap": "partially_true"
+    },
+    {
+      "id": "eco-003",
+      "section": "bc",
+      "topic": "GVA and GDP",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. GDP at market prices equals GVA at basic prices plus product taxes minus product subsidies.\n2. GVA at basic prices equals GVA at factor cost plus production taxes minus production subsidies.\n3. Net Domestic Product is obtained by adding depreciation to GDP.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Leaves out statement 2, which is also correct."
+        },
+        {
+          "text": "3 only",
+          "why": "Statement 3 is wrong: depreciation is subtracted from GDP to get NDP."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong: NDP = GDP minus depreciation (consumption of fixed capital)."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. Production taxes (such as land revenue or stamp duty) are added to factor cost to reach basic prices; product taxes (such as GST) are then added to reach market prices. NDP is GDP minus depreciation."
+        }
+      ],
+      "answer": 3,
+      "card": "Factor cost + production taxes - production subsidies = basic prices. Basic prices + product taxes - product subsidies = market prices.",
+      "source": "MoSPI (NSO), National Accounts Statistics: Sources and Methods",
+      "mapTopic": "gva",
+      "trap": "partially_true"
+    },
+    {
+      "id": "eco-004",
+      "section": "mb",
+      "topic": "Measures of money supply",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following:\n1. Currency held by the public\n2. Demand deposits with banks\n3. Time deposits with banks\n4. 'Other' deposits with the Reserve Bank of India\nHow many of the above are components of narrow money (M1)?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three of the four are part of M1."
+        },
+        {
+          "text": "Only two",
+          "why": "Three of the four are part of M1."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. M1 = currency with the public + demand deposits with banks + 'other' deposits with the RBI. Time deposits are added to M1 to get broad money (M3)."
+        },
+        {
+          "text": "All four",
+          "why": "Time deposits are not in M1; they are what turns M1 into M3."
+        }
+      ],
+      "answer": 2,
+      "card": "M1 = currency with public + demand deposits + other deposits with RBI. M3 = M1 + time deposits with banks (broad money).",
+      "source": "RBI, Handbook of Statistics on the Indian Economy (monetary aggregates); NCERT Class XII, Introductory Macroeconomics, Ch. 3",
+      "mapTopic": "money"
+    },
+    {
+      "id": "eco-005",
+      "section": "mb",
+      "topic": "Money multiplier and CRR",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: An increase in the Cash Reserve Ratio raises the money multiplier in the economy.\nStatement-II: Under the Cash Reserve Ratio, banks must keep a specified share of their net demand and time liabilities as cash balances with the Reserve Bank of India.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Statement-I is wrong, so this cannot be the answer."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-I is wrong, so this cannot be the answer."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-I is the incorrect one; Statement-II is a correct description of CRR."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Correct. A higher CRR locks up more of each deposit with the RBI, leaving banks less to lend and re-lend. This lowers the money multiplier, so Statement-I is wrong."
+        }
+      ],
+      "answer": 3,
+      "card": "Higher CRR or SLR = less lendable money = smaller money multiplier. Money multiplier = broad money / reserve money.",
+      "source": "RBI Act 1934, Section 42; NCERT Class XII, Introductory Macroeconomics, Ch. 3",
+      "mapTopic": "money"
+    },
+    {
+      "id": "eco-006",
+      "section": "mb",
+      "topic": "Payments banks",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about payments banks in India:\n1. A payments bank can accept savings and current account deposits.\n2. A payments bank can issue credit cards to its customers.\n3. A payments bank cannot undertake lending activities.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Leaves out statement 3, which is also correct."
+        },
+        {
+          "text": "2 only",
+          "why": "Statement 2 is wrong: payments banks may issue debit cards but not credit cards."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong: a credit card is a form of lending, which payments banks cannot do."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. Payments banks take demand deposits (subject to a per-customer balance cap set by the RBI), offer payments and remittance services, and issue debit cards, but they cannot lend or issue credit cards."
+        }
+      ],
+      "answer": 3,
+      "card": "Payments banks: deposits, payments, remittances, debit cards. No loans, no credit cards. Per-customer balance capped by RBI.",
+      "source": "RBI, Guidelines for Licensing of Payments Banks (November 2014)",
+      "mapTopic": "bank"
+    },
+    {
+      "id": "eco-007",
+      "section": "mb",
+      "topic": "Banking terms",
+      "pattern": "pairs",
+      "difficulty": 1,
+      "stem": "Consider the following pairs:\nTerm : Meaning\n1. Non-performing asset : A loan on which interest or principal has stayed overdue for more than 90 days\n2. Capital adequacy ratio : A bank's capital as a share of its risk-weighted assets\n3. Statutory Liquidity Ratio : The share of deposits a bank must keep as cash balances with the RBI\n4. Priority sector lending : A target share of bank credit for sectors such as agriculture and micro and small enterprises\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Pair 3 describes the Cash Reserve Ratio. The SLR is the share of liabilities a bank must hold in liquid assets such as cash, gold and approved government securities, kept with itself."
+        },
+        {
+          "text": "All four",
+          "why": "Pair 3 is wrong: cash kept with the RBI is the CRR, not the SLR."
+        }
+      ],
+      "answer": 2,
+      "card": "CRR = cash with RBI (RBI Act s.42). SLR = liquid assets (cash, gold, approved securities) held by the bank itself (BR Act s.24).",
+      "source": "RBI, Master Circular on Prudential Norms on Income Recognition and Asset Classification; Banking Regulation Act 1949, Section 24",
+      "mapTopic": "npa",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-008",
+      "section": "rbi",
+      "topic": "Establishment of the RBI",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The Reserve Bank of India was set up in 1935 on the recommendation of which one of the following?",
+      "options": [
+        {
+          "text": "Hilton Young Commission",
+          "why": "Correct. The Royal Commission on Indian Currency and Finance (1926), known as the Hilton Young Commission, proposed a central bank. The RBI Act followed in 1934 and the Bank began work on 1 April 1935."
+        },
+        {
+          "text": "Chamberlain Commission",
+          "why": "The Chamberlain Commission (1913-14) studied Indian finance and currency, but its report did not lead to the RBI's creation."
+        },
+        {
+          "text": "Narasimham Committee",
+          "why": "The Narasimham Committees (1991 and 1998) recommended banking-sector reforms, long after the RBI was set up."
+        },
+        {
+          "text": "Simon Commission",
+          "why": "The Simon Commission (1927) reviewed constitutional reforms, not central banking."
+        }
+      ],
+      "answer": 0,
+      "card": "RBI: recommended by Hilton Young Commission (1926), RBI Act 1934, started 1 April 1935, nationalised 1 January 1949.",
+      "source": "RBI, Brief History of the Reserve Bank of India",
+      "mapTopic": "rbi",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-009",
+      "section": "rbi",
+      "topic": "Monetary Policy Committee",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about the Monetary Policy Committee (MPC):\n1. The MPC has six members, three of whom are appointed by the Central Government.\n2. In case of a tie, the RBI Governor has a second or casting vote.\n3. The RBI Act requires the MPC to meet at least six times a year.\n4. The inflation target is fixed by the RBI in consultation with the Central Government.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1 and 2 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Statement 3 is wrong: the Act requires at least four meetings a year, though in practice the MPC meets six times. Statement 4 reverses the roles: the Central Government sets the target in consultation with the RBI."
+        },
+        {
+          "text": "Only three",
+          "why": "Only two are correct; statements 3 and 4 are wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 3 and 4 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "MPC: 6 members (3 appointed by Centre), Governor's casting vote, at least 4 meetings a year by law. Centre sets the target.",
+      "source": "RBI Act 1934, Sections 45ZA, 45ZB and 45ZI",
+      "mapTopic": "mpc",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "eco-010",
+      "section": "rbi",
+      "topic": "Liquidity adjustment facility",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Standing Deposit Facility lets the RBI absorb liquidity from banks without giving government securities as collateral in return.\n2. Under the Marginal Standing Facility, banks can borrow overnight from the RBI at a rate above the repo rate, using part of the securities they hold for SLR.\n3. The fixed-rate reverse repo rate is the floor of the liquidity adjustment facility (LAF) corridor today.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Leaves out statement 2, which is also correct."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is out of date: since April 2022 the SDF rate, not the reverse repo rate, is the floor of the corridor."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong; the reverse repo stopped being the floor in April 2022."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. The SDF, operational from April 2022, is collateral-free and sits 25 basis points below the repo rate as the floor. The MSF sits 25 basis points above the repo rate as the ceiling."
+        }
+      ],
+      "answer": 3,
+      "card": "LAF corridor: floor = SDF (repo - 25 bps, no collateral, since April 2022); ceiling = MSF (repo + 25 bps).",
+      "source": "RBI press release, 'RBI to operationalise Standing Deposit Facility' (8 April 2022); RBI Act 1934, Section 17",
+      "mapTopic": "tools",
+      "trap": "chronology"
+    },
+    {
+      "id": "eco-011",
+      "section": "rbi",
+      "topic": "Currency issue",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nItem : Issuing authority\n1. One-rupee note : Government of India\n2. Ten-rupee coin : Reserve Bank of India\n3. Hundred-rupee note : Reserve Bank of India\n4. Two-rupee coin : Government of India\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Pair 2 is wrong: all coins are issued by the Government of India. The RBI only puts them into circulation. One-rupee notes are also a Government of India issue."
+        },
+        {
+          "text": "All four",
+          "why": "Pair 2 is wrong: coins are issued by the Government of India, not the RBI."
+        }
+      ],
+      "answer": 2,
+      "card": "Coins and one-rupee notes: Government of India. All other notes: RBI, under a minimum reserve of Rs 200 crore (Rs 115 crore in gold).",
+      "source": "RBI Act 1934, Sections 22 and 33; Coinage Act 2011",
+      "mapTopic": "rbi",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "eco-012",
+      "section": "inf",
+      "topic": "Price indices",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The Wholesale Price Index does not cover services.\n2. The RBI's inflation target is defined in terms of the Consumer Price Index (Combined).\n3. The Consumer Price Index is compiled by the Office of the Economic Adviser, DPIIT.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. The WPI tracks goods traded in bulk and leaves out services. The target under the RBI Act uses headline CPI (Combined). The CPI is compiled by the National Statistics Office (MoSPI); the Office of the Economic Adviser, DPIIT, compiles the WPI."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong: the CPI is compiled by the NSO under MoSPI."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: the Economic Adviser's office compiles the WPI, not the CPI."
+        }
+      ],
+      "answer": 0,
+      "card": "CPI: NSO (MoSPI), covers services, used for RBI target. WPI: Office of the Economic Adviser, DPIIT, goods only.",
+      "source": "MoSPI, Consumer Price Index; Office of the Economic Adviser (DPIIT), Wholesale Price Index; RBI Act 1934, Section 45ZA",
+      "mapTopic": "infm",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-013",
+      "section": "inf",
+      "topic": "Who gains and loses from inflation",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: Unexpectedly high inflation tends to benefit borrowers at the expense of lenders.\nStatement-II: Inflation reduces the real value of a fixed sum of money to be repaid in the future.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Correct. When repayment is fixed in money terms, inflation means the lender gets back money that buys less. This transfer from lenders to borrowers is the reason Statement-I holds."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is the very reason for Statement-I."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: borrowers repay in money of lower purchasing power."
+        }
+      ],
+      "answer": 0,
+      "card": "Unanticipated inflation shifts wealth from lenders and fixed-income earners to borrowers, because fixed money repayments lose real value.",
+      "source": "NCERT Class IX/XII Economics; RBI, Monetary Policy Report (concept of real interest rate)",
+      "mapTopic": "infc"
+    },
+    {
+      "id": "eco-014",
+      "section": "inf",
+      "topic": "Controlling inflation",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following measures:\n1. Raising the policy repo rate\n2. Selling government securities through open market operations\n3. Raising the Cash Reserve Ratio\n4. Increasing government spending financed by borrowing from the RBI\nHow many of the above would normally help to reduce demand-pull inflation?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three of the four reduce demand."
+        },
+        {
+          "text": "Only two",
+          "why": "Three of the four reduce demand."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Measures 1 to 3 take money out of the system or make credit dearer. Measure 4 adds to demand and to the money supply, so it fuels inflation."
+        },
+        {
+          "text": "All four",
+          "why": "Measure 4 increases demand and money supply, which pushes prices up."
+        }
+      ],
+      "answer": 2,
+      "card": "Anti-inflation tools: higher repo rate, OMO sales, higher CRR or SLR, and tighter fiscal policy. Deficits financed by the central bank add to inflation.",
+      "source": "NCERT Class XII, Introductory Macroeconomics, Ch. 3 and 5; RBI, Monetary Policy Framework",
+      "mapTopic": "infe"
+    },
+    {
+      "id": "eco-015",
+      "section": "fp",
+      "topic": "Receipts in the budget",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following receipts of the Union Government:\n1. Dividends received from public sector enterprises\n2. Interest received on loans given to States\n3. Proceeds from disinvestment\n4. Fees and fines collected by government departments\nHow many of the above are capital receipts?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Correct. Only disinvestment proceeds are a capital receipt, because they reduce the government's assets. Dividends, interest, fees and fines are non-tax revenue receipts."
+        },
+        {
+          "text": "Only two",
+          "why": "Only one is a capital receipt. Interest received is revenue; it is the repayment of the loan principal that would be a capital receipt."
+        },
+        {
+          "text": "Only three",
+          "why": "Dividends, interest and fees are all revenue receipts."
+        },
+        {
+          "text": "All four",
+          "why": "Three of the four are non-tax revenue receipts."
+        }
+      ],
+      "answer": 0,
+      "card": "Capital receipts create a liability or reduce assets: borrowings, recovery of loans, disinvestment. Interest and dividends are revenue receipts.",
+      "source": "Ministry of Finance, Union Budget: Receipt Budget; NCERT Class XII, Introductory Macroeconomics, Ch. 5",
+      "mapTopic": "rec",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-016",
+      "section": "fp",
+      "topic": "Types of deficit",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Primary deficit equals fiscal deficit minus interest payments.\n2. Effective revenue deficit equals revenue deficit minus grants for the creation of capital assets.\n3. A zero primary deficit means the government has no need to borrow during the year.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. A zero primary deficit only means current borrowing equals interest payments on past debt; the government still borrows to pay that interest."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong, and statement 2 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: with zero primary deficit, borrowing equals interest payments, which is not zero."
+        }
+      ],
+      "answer": 0,
+      "card": "Fiscal deficit = total borrowing. Primary deficit = FD - interest. Zero primary deficit: borrowing just covers interest on past debt.",
+      "source": "Ministry of Finance, Union Budget documents; NCERT Class XII, Introductory Macroeconomics, Ch. 5",
+      "mapTopic": "def",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "eco-017",
+      "section": "fp",
+      "topic": "Constitutional provisions on finance",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nArticle of the Constitution : Subject\n1. Article 112 : Annual financial statement\n2. Article 266 : Contingency Fund of India\n3. Article 116 : Votes on account\n4. Article 293 : Grants-in-aid to States\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Pairs 1 and 3 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Article 266 deals with the Consolidated Fund and the Public Account; the Contingency Fund is in Article 267. Article 293 is about borrowing by States; grants-in-aid are in Article 275."
+        },
+        {
+          "text": "Only three",
+          "why": "Two pairs are wrong: 2 and 4."
+        },
+        {
+          "text": "All four",
+          "why": "Pairs 2 and 4 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "Art 112 budget, 266 Consolidated Fund and Public Account, 267 Contingency Fund, 116 vote on account, 275 grants-in-aid, 293 State borrowing.",
+      "source": "Constitution of India, Articles 112, 116, 266, 267, 275 and 293",
+      "mapTopic": "budget",
+      "trap": "number_detail"
+    },
+    {
+      "id": "eco-018",
+      "section": "fp",
+      "topic": "Finance Commission",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: The Finance Commission recommends how the net proceeds of shareable central taxes are divided between the Union and the States.\nStatement-II: The President constitutes a Finance Commission at the end of every fifth year or earlier.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Statement-II only says how often the Commission is set up. It does not explain what it recommends."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Correct. Both are true under Article 280, but the timing of the Commission's appointment does not explain its role in sharing taxes."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: Article 280(1) provides for a Commission every fifth year or earlier."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: this is the Commission's first duty under Article 280(3)(a)."
+        }
+      ],
+      "answer": 1,
+      "card": "Art 280: Finance Commission every 5 years or earlier; recommends Union-State tax sharing and grants-in-aid. Cesses and surcharges are outside the divisible pool.",
+      "source": "Constitution of India, Articles 270 and 280",
+      "mapTopic": "fc"
+    },
+    {
+      "id": "eco-019",
+      "section": "tax",
+      "topic": "Direct and indirect taxes",
+      "pattern": "how_many",
+      "difficulty": 1,
+      "stem": "Consider the following taxes:\n1. Customs duty\n2. Central Goods and Services Tax\n3. Corporation tax\n4. Union excise duty on petrol\nHow many of the above are direct taxes?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Correct. Only corporation tax is direct: it is paid by the company on its own profits. Customs, GST and excise are indirect taxes whose burden can be passed on to buyers."
+        },
+        {
+          "text": "Only two",
+          "why": "Only corporation tax is direct."
+        },
+        {
+          "text": "Only three",
+          "why": "Customs, CGST and excise duty are all indirect taxes."
+        },
+        {
+          "text": "All four",
+          "why": "Three of these are indirect taxes."
+        }
+      ],
+      "answer": 0,
+      "card": "Direct tax: the person taxed bears the burden (income tax, corporation tax). Indirect tax: burden can be shifted (GST, customs, excise).",
+      "source": "Ministry of Finance, Union Budget: Receipt Budget (CBDT and CBIC collections)",
+      "mapTopic": "taxc"
+    },
+    {
+      "id": "eco-020",
+      "section": "tax",
+      "topic": "GST Council",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Decisions of the GST Council need a majority of at least three-fourths of the weighted votes of the members present and voting.\n2. The vote of the Union Government carries a weight of one-half of the total votes cast.\n3. Alcoholic liquor for human consumption is kept outside GST by the Constitution itself.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Leaves out statement 3: Article 366(12A) defines GST to exclude alcoholic liquor for human consumption."
+        },
+        {
+          "text": "2 only",
+          "why": "Statement 2 is wrong: the Union's vote counts for one-third of the total; the States together have two-thirds."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. Under Article 279A the Union has one-third weight and the States two-thirds, and a decision needs three-fourths of the weighted votes. So neither side can pass a proposal alone."
+        }
+      ],
+      "answer": 3,
+      "card": "GST Council (Art 279A): Union 1/3 vote, States 2/3, decisions by 3/4 weighted majority. Alcohol for human consumption outside GST (Art 366(12A)).",
+      "source": "Constitution of India, Articles 279A and 366(12A); 101st Constitutional Amendment Act 2016",
+      "mapTopic": "gst",
+      "trap": "number_detail"
+    },
+    {
+      "id": "eco-021",
+      "section": "tax",
+      "topic": "Tax buoyancy",
+      "pattern": "single",
+      "difficulty": 2,
+      "stem": "The responsiveness of tax revenue to a change in GDP, including the effect of discretionary changes in tax rates and tax base, is called:",
+      "options": [
+        {
+          "text": "Tax elasticity",
+          "why": "Tax elasticity measures the same response but after removing the effect of discretionary changes in rates and base."
+        },
+        {
+          "text": "Tax buoyancy",
+          "why": "Correct. Buoyancy compares growth in actual tax collections with growth in GDP, so it captures both economic growth and policy changes."
+        },
+        {
+          "text": "Laffer effect",
+          "why": "The Laffer curve describes how, beyond a point, higher tax rates may reduce total revenue."
+        },
+        {
+          "text": "Fiscal drag",
+          "why": "Fiscal drag is when inflation or income growth pushes taxpayers into higher brackets, raising the tax burden without a rate change."
+        }
+      ],
+      "answer": 1,
+      "card": "Tax buoyancy includes discretionary changes; tax elasticity excludes them. Buoyancy above 1: tax revenue grows faster than GDP.",
+      "source": "Ministry of Finance, Economic Survey (fiscal developments chapter)",
+      "mapTopic": "taxc",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-022",
+      "section": "ext",
+      "topic": "Balance of payments",
+      "pattern": "how_many",
+      "difficulty": 1,
+      "stem": "Consider the following:\n1. Remittances sent home by Indian workers abroad\n2. Interest paid by Indian companies on external commercial borrowings\n3. Export of software services\n4. Foreign direct investment into Indian companies\nHow many of the above are recorded in the current account of India's balance of payments?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three of the four are current-account items."
+        },
+        {
+          "text": "Only two",
+          "why": "Three of the four are current-account items."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Remittances are transfers, interest is investment income, and software exports are services; all are current account. FDI is a capital flow."
+        },
+        {
+          "text": "All four",
+          "why": "FDI creates a claim on assets, so it goes in the capital (financial) account, not the current account."
+        }
+      ],
+      "answer": 2,
+      "card": "Current account: goods, services, income (interest, dividends), transfers (remittances). Capital account: FDI, FPI, loans, banking capital.",
+      "source": "RBI, India's Balance of Payments (quarterly release); NCERT Class XII, Introductory Macroeconomics, Ch. 6",
+      "mapTopic": "bop"
+    },
+    {
+      "id": "eco-023",
+      "section": "ext",
+      "topic": "Rupee convertibility",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. The rupee was made convertible on the current account in 1994, when India accepted Article VIII of the IMF's Articles of Agreement.\n2. The rupee is fully convertible on the capital account.\n3. The Foreign Exchange Management Act, 1999 replaced the Foreign Exchange Regulation Act, 1973.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Leaves out statement 3, which is also correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. Current account convertibility came in August 1994. Capital account convertibility is still partial: capital flows are allowed within limits set under FEMA."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong: the rupee is only partly convertible on the capital account."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "Rupee: current account convertible since August 1994 (IMF Article VIII). Capital account only partly convertible. FEMA 1999 replaced FERA 1973.",
+      "source": "RBI, History: Chronology of events 1991-2000",
+      "mapTopic": "fx",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "eco-024",
+      "section": "ext",
+      "topic": "Exchange rate",
+      "pattern": "statement_pair",
+      "difficulty": 1,
+      "stem": "Statement-I: A depreciation of the rupee tends to make Indian exports cheaper for foreign buyers.\nStatement-II: Depreciation of the rupee means a rise in its value against foreign currencies.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Statement-II is wrong, so it cannot explain Statement-I."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is wrong."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Correct. Depreciation is a fall in the rupee's value: each dollar buys more rupees, so Indian goods cost foreigners less. A rise in value is appreciation."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct and Statement-II is wrong, not the other way round."
+        }
+      ],
+      "answer": 2,
+      "card": "Depreciation = rupee loses value (market-driven); devaluation = official cut under a fixed rate. Depreciation tends to help exports and make imports dearer.",
+      "source": "NCERT Class XII, Introductory Macroeconomics, Ch. 6",
+      "mapTopic": "fx"
+    },
+    {
+      "id": "eco-025",
+      "section": "ext",
+      "topic": "Foreign capital instruments",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nTerm : Meaning\n1. Masala bond : Rupee-denominated bond issued outside India by an Indian entity\n2. External commercial borrowing : Commercial loan raised by an Indian entity from a recognised non-resident lender\n3. Hot money : Long-term foreign direct investment in manufacturing plants\n4. Nominal effective exchange rate (NEER) : Exchange rate index adjusted for inflation differences with trading partners\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Pairs 1 and 2 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Hot money is short-term capital that moves quickly in search of returns, the opposite of long-term FDI. An index adjusted for relative inflation is the real effective exchange rate (REER), not the NEER."
+        },
+        {
+          "text": "Only three",
+          "why": "Pairs 3 and 4 are both wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Pairs 3 and 4 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "Masala bond: rupee bond issued abroad, currency risk on the investor. NEER: weighted nominal rate; REER: NEER adjusted for relative prices.",
+      "source": "RBI, Master Direction on External Commercial Borrowings, Trade Credits and Structured Obligations; RBI, Handbook of Statistics (NEER and REER)",
+      "mapTopic": "cap",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-026",
+      "section": "iei",
+      "topic": "Special Drawing Rights",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following currencies:\n1. Chinese renminbi\n2. Japanese yen\n3. Pound sterling\n4. Euro\nHow many of the above are part of the basket used to value the IMF's Special Drawing Right (SDR)?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "All four are in the basket."
+        },
+        {
+          "text": "Only two",
+          "why": "All four are in the basket."
+        },
+        {
+          "text": "Only three",
+          "why": "All four are in the basket; the renminbi has been included since October 2016."
+        },
+        {
+          "text": "All four",
+          "why": "Correct. The SDR basket has five currencies: the US dollar, euro, renminbi, yen and pound sterling. The Indian rupee is not in it."
+        }
+      ],
+      "answer": 3,
+      "card": "SDR basket (five): US dollar, euro, Chinese renminbi, Japanese yen, pound sterling. Renminbi added in 2016; basket reviewed about every five years.",
+      "source": "IMF, SDR Valuation Review: Questions and Answers (2022 review)",
+      "mapTopic": "imf"
+    },
+    {
+      "id": "eco-027",
+      "section": "iei",
+      "topic": "World Bank Group",
+      "pattern": "statements",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The International Development Association gives concessional loans and grants to the poorest member countries.\n2. The International Finance Corporation finances private-sector projects in developing countries.\n3. India is a contracting state to the convention that set up the International Centre for Settlement of Investment Disputes (ICSID).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "2 only",
+          "why": "Leaves out statement 1, which is also correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong: India has not joined the ICSID Convention."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. IDA is the World Bank's concessional arm and IFC is its private-sector arm. India is a member of four of the five World Bank Group bodies, but not of ICSID."
+        }
+      ],
+      "answer": 3,
+      "card": "World Bank Group: IBRD, IDA, IFC, MIGA, ICSID. India is not a party to the ICSID Convention.",
+      "source": "World Bank Group, Member countries; ICSID, List of Contracting States",
+      "mapTopic": "wb"
+    },
+    {
+      "id": "eco-028",
+      "section": "iei",
+      "topic": "WTO Agreement on Agriculture",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: Under the WTO Agreement on Agriculture, Green Box support is not subject to reduction commitments.\nStatement-II: Green Box measures must cause no trade distortion or effect on production, or at most minimal ones.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Correct. Because Green Box measures, such as research, extension and public stockholding at market prices, barely distort trade, they are exempt from reduction. Statement-II is the reason for Statement-I."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is the very criterion that earns the exemption, so it does explain Statement-I."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct; it is the basic test in Annex 2 of the Agreement."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: Green Box support is exempt from reduction commitments."
+        }
+      ],
+      "answer": 0,
+      "card": "Amber Box: trade-distorting, capped (de minimis 10% for developing countries). Blue Box: production-limiting. Green Box: minimal distortion, uncapped.",
+      "source": "WTO, Agreement on Agriculture, Article 6 and Annex 2",
+      "mapTopic": "wto"
+    },
+    {
+      "id": "eco-029",
+      "section": "agr",
+      "topic": "MSP and CACP",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. The Commission for Agricultural Costs and Prices (CACP) is a statutory body created by an Act of Parliament.\n2. The Fair and Remunerative Price of sugarcane is fixed under the Sugarcane (Control) Order, 1966.\n3. Minimum Support Price is legally binding on private traders buying in regulated markets.\n4. The CACP considers the cost of production, among other factors, when recommending MSPs.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 2 and 4 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. The CACP is an attached office of the Ministry of Agriculture and Farmers Welfare, not a statutory body. MSP is a price at which government agencies procure; it has no legal force over private buyers."
+        },
+        {
+          "text": "Only three",
+          "why": "Statements 1 and 3 are wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 1 and 3 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "CACP: non-statutory attached office; recommends MSP for 22 crops. Sugarcane FRP: Sugarcane (Control) Order 1966. MSP has no statutory backing.",
+      "source": "PIB, Ministry of Agriculture and Farmers Welfare (MSP releases); Sugarcane (Control) Order 1966",
+      "mapTopic": "msp",
+      "trap": "scope_swap"
+    },
+    {
+      "id": "eco-030",
+      "section": "agr",
+      "topic": "Agricultural institutions",
+      "pattern": "pairs",
+      "difficulty": 1,
+      "stem": "Consider the following pairs:\nInstitution or scheme : Main purpose\n1. NABARD : Apex development finance institution for agriculture and rural development\n2. e-NAM : Online trading platform linking agricultural produce markets\n3. Kisan Credit Card : Insurance cover against crop yield loss\n4. Food Corporation of India : Procurement and storage of foodgrains for the central pool\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. The Kisan Credit Card gives farmers timely short-term credit for cultivation and allied needs. Crop yield insurance is the job of crop insurance schemes such as PMFBY."
+        },
+        {
+          "text": "All four",
+          "why": "Pair 3 is wrong: the Kisan Credit Card is a credit product, not insurance."
+        }
+      ],
+      "answer": 2,
+      "card": "NABARD (1982): rural development finance. KCC (1998): farm credit. e-NAM (2016): online mandi platform. FCI: procurement and storage.",
+      "source": "NABARD Act 1981; Ministry of Agriculture and Farmers Welfare (e-NAM, KCC); Food Corporations Act 1964",
+      "mapTopic": "acredit",
+      "trap": "similar_names"
+    },
+    {
+      "id": "eco-031",
+      "section": "ind",
+      "topic": "Infrastructure financing",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "Infrastructure Investment Trusts (InvITs) in India are regulated by:",
+      "options": [
+        {
+          "text": "Securities and Exchange Board of India",
+          "why": "Correct. InvITs, like Real Estate Investment Trusts (REITs), are pooled investment vehicles governed by SEBI regulations issued in 2014."
+        },
+        {
+          "text": "Reserve Bank of India",
+          "why": "The RBI regulates banks and NBFCs, not investment trusts traded on stock exchanges."
+        },
+        {
+          "text": "Insurance Regulatory and Development Authority of India",
+          "why": "IRDAI regulates insurance companies."
+        },
+        {
+          "text": "Department of Economic Affairs, Ministry of Finance",
+          "why": "The Department of Economic Affairs frames infrastructure policy but does not regulate InvITs."
+        }
+      ],
+      "answer": 0,
+      "card": "InvITs and REITs: SEBI regulations of 2014. They pool investor money into income-generating infrastructure or real-estate assets.",
+      "source": "SEBI (Infrastructure Investment Trusts) Regulations, 2014",
+      "mapTopic": "infra"
+    },
+    {
+      "id": "eco-032",
+      "section": "ig",
+      "topic": "Multidimensional poverty",
+      "pattern": "single",
+      "difficulty": 3,
+      "stem": "India's national Multidimensional Poverty Index, prepared by NITI Aayog, adds two indicators to those used in the global MPI. These two relate to:",
+      "options": [
+        {
+          "text": "Income and consumption expenditure",
+          "why": "Income and consumption are not MPI indicators; the MPI measures deprivations directly rather than through money."
+        },
+        {
+          "text": "Unemployment and wage rates",
+          "why": "Employment and wages are not among the MPI indicators."
+        },
+        {
+          "text": "Life expectancy and per capita income",
+          "why": "These are components of the Human Development Index, not the MPI."
+        },
+        {
+          "text": "Maternal health and bank accounts",
+          "why": "Correct. The national MPI keeps the global MPI's 10 indicators across health, education and living standards, and adds maternal health and bank accounts, giving 12."
+        }
+      ],
+      "answer": 3,
+      "card": "National MPI (NITI Aayog): 3 dimensions, 12 indicators = global MPI's 10 + maternal health + bank account. Based on NFHS data.",
+      "source": "NITI Aayog, National Multidimensional Poverty Index: Baseline Report (2021); PIB release, November 2021",
+      "mapTopic": "pov",
+      "trap": "similar_names"
+    }
+  ]
+}

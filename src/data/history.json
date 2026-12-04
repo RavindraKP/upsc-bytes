@@ -72,7 +72,7 @@
         {"text": "All four", "why": "Statement 4 is wrong: Harappan burials, not cremation, are the usual finding."}
       ],
       "answer": 2,
-      "card": "Harappan seals: script plus animal motif. Script undeciphered, likely right to left. Weights: chert cubes, binary in lower values (1, 2, 4, 8...). Dead buried in pits.",
+      "card": "Seals: script plus animal motif. Script undeciphered, likely right to left. Weights: chert cubes, binary in lower values. Dead buried in pits.",
       "source": "NCERT Class XII, Themes in Indian History Part I, Ch. 1",
       "mapTopic": "hrp"
     },
@@ -220,7 +220,7 @@
         {"text": "Statement-I is incorrect, but Statement-II is correct", "why": "Correct. The Uttaramerur inscriptions describe choosing members by lot: names of eligible men were written on palm-leaf tickets and drawn from a pot. Eligibility was also limited by land, house and learning, so it was never all adult villagers."}
       ],
       "answer": 3,
-      "card": "Uttaramerur (Chola, 10th century): sabha members chosen by lot from palm-leaf tickets, with rules on property and learning. Sabha = brahmin landholders of a brahmadeya.",
+      "card": "Uttaramerur (Chola, 10th century): sabha members chosen by lot from palm-leaf tickets. Sabha = brahmin landholders of a brahmadeya.",
       "source": "NCERT Class VII, Our Pasts II, Ch. 2 (New Kings and Kingdoms)",
       "mapTopic": "chola"
     },
@@ -479,7 +479,7 @@
         {"text": "Neither 1 nor 2", "why": "Statement 1 is correct: this book is the classic statement of the drain theory."}
       ],
       "answer": 0,
-      "card": "Dadabhai Naoroji: drain theory in 'Poverty and Un-British Rule in India'; elected to the House of Commons from Finsbury Central in 1892 as a Liberal.",
+      "card": "Naoroji: drain theory in 'Poverty and Un-British Rule in India'; elected to the House of Commons (Finsbury Central, 1892) as a Liberal.",
       "source": "Bipan Chandra, Modern India (old NCERT Class XII); NCERT Class VIII, Our Pasts III, Ch. 9",
       "mapTopic": "drain"
     },

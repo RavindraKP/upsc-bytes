@@ -293,7 +293,7 @@
       ],
       "answer": 0,
       "card": "Dhrupad: oldest Hindustani vocal form, four parts, Dagar lineage. Khayal: two parts, improvisational. Thumri: light-classical. Tappa: Punjab origin.",
-      "source": "CCRT, Hindustani music forms; NCERT Class XI, Living Craft Traditions of India / Fine Arts",
+      "source": "CCRT, Hindustani music forms; Sangeet Natak Akademi",
       "mapTopic": "hmusic"
     },
     {
@@ -366,7 +366,7 @@
       ],
       "answer": 2,
       "card": "Tolkappiyam: Tamil grammar. Silappadikaram: Ilango Adigal. Manimekalai: Sittalai Sattanar, Buddhist; its heroine is the daughter of Kovalan and Madhavi.",
-      "source": "NCERT Class XI, Themes in Indian History / Tamil Nadu State Board, Sangam literature",
+      "source": "NCERT Class VI, Our Pasts I; Tamil Nadu State Board History, Sangam literature",
       "mapTopic": "sangam",
       "trap": "similar_names"
     },
@@ -460,7 +460,7 @@
       ],
       "answer": 2,
       "card": "Six darshanas: Nyaya (Gautama), Vaisheshika (Kanada, atoms), Samkhya (Kapila), Yoga (Patanjali), Mimamsa (Jaimini), Vedanta (Badarayana).",
-      "source": "NCERT Class XI, Indian Knowledge Traditions / Ministry of Culture, Indian philosophical systems",
+      "source": "Ministry of Culture and CCRT, Indian philosophical systems",
       "mapTopic": "darsh",
       "trap": "similar_names"
     },

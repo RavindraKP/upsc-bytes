@@ -1,0 +1,710 @@
+{
+  "sections": [
+    {
+      "id": "bc",
+      "name": "Basic concepts and national income"
+    },
+    {
+      "id": "mb",
+      "name": "Money and banking"
+    },
+    {
+      "id": "rbi",
+      "name": "RBI and monetary policy"
+    },
+    {
+      "id": "inf",
+      "name": "Inflation"
+    },
+    {
+      "id": "fp",
+      "name": "Fiscal policy and budget"
+    },
+    {
+      "id": "tax",
+      "name": "Taxation"
+    },
+    {
+      "id": "ext",
+      "name": "External sector and balance of payments"
+    },
+    {
+      "id": "iei",
+      "name": "International economic institutions"
+    },
+    {
+      "id": "agr",
+      "name": "Agriculture economics"
+    },
+    {
+      "id": "ind",
+      "name": "Industry and infrastructure"
+    },
+    {
+      "id": "ig",
+      "name": "Inclusive growth and poverty"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ni",
+      "section": "bc",
+      "name": "National income aggregates",
+      "ref": "NCERT Class XII, Introductory Macroeconomics, Ch. 2",
+      "desc": "GDP, GNP, NDP and NNP at market prices and factor cost, and what is or is not counted; the base of most national income questions.",
+      "facts": [
+        "GNP = GDP + net factor income from abroad.",
+        "National income = NNP at factor cost.",
+        "Transfer payments and sales of second-hand or financial assets are not part of GDP.",
+        "Nominal GDP uses current prices; real GDP uses constant base-year prices."
+      ]
+    },
+    {
+      "id": "gva",
+      "section": "bc",
+      "name": "GVA and methods of measurement",
+      "ref": "MoSPI (NSO), National Accounts Statistics: Sources and Methods",
+      "desc": "Gross value added at basic prices and the production, income and expenditure methods of measuring output.",
+      "facts": [
+        "Basic prices = factor cost + production taxes - production subsidies.",
+        "Market prices = basic prices + product taxes - product subsidies.",
+        "GDP deflator = nominal GDP / real GDP x 100; it covers all goods and services produced."
+      ]
+    },
+    {
+      "id": "sec",
+      "section": "bc",
+      "name": "Sectors, growth and development",
+      "ref": "NCERT Class X, Understanding Economic Development, Ch. 1-2",
+      "desc": "Primary, secondary and tertiary sectors, organised and unorganised sectors, and the difference between growth and development.",
+      "facts": [
+        "Growth is a rise in output; development also covers health, education and well-being.",
+        "The services sector has the largest share of India's GVA.",
+        "Agriculture still employs the largest share of India's workforce."
+      ]
+    },
+    {
+      "id": "stats",
+      "section": "bc",
+      "name": "Economic data and agencies",
+      "ref": "MoSPI (NSO) and Office of the Economic Adviser, DPIIT",
+      "desc": "Who compiles India's key statistics such as GDP, CPI, IIP, PLFS and WPI, and why base years are revised.",
+      "facts": [
+        "NSO (MoSPI) compiles GDP, CPI, IIP and the Periodic Labour Force Survey.",
+        "The Office of the Economic Adviser, DPIIT, compiles the WPI.",
+        "Base years are revised periodically to reflect the current structure of the economy."
+      ]
+    },
+    {
+      "id": "money",
+      "section": "mb",
+      "name": "Money and money supply",
+      "ref": "NCERT Class XII, Introductory Macroeconomics, Ch. 3; RBI monetary aggregates",
+      "desc": "Functions of money, reserve money, narrow and broad money, and how banks create money through the money multiplier.",
+      "facts": [
+        "M0 (reserve money) = currency in circulation + bankers' deposits with RBI + other deposits with RBI.",
+        "M1 = currency with public + demand deposits + other deposits with RBI.",
+        "M3 (broad money) = M1 + time deposits with banks.",
+        "Higher reserve ratios lower the money multiplier."
+      ]
+    },
+    {
+      "id": "bank",
+      "section": "mb",
+      "name": "Banking structure",
+      "ref": "RBI, licensing guidelines for universal, small finance and payments banks",
+      "desc": "Types of banks in India: scheduled commercial banks, RRBs, cooperative banks, small finance banks and payments banks.",
+      "facts": [
+        "Payments banks cannot lend or issue credit cards.",
+        "Small finance banks focus on small businesses, farmers and the unbanked.",
+        "Regional Rural Banks were set up under the RRB Act 1976."
+      ]
+    },
+    {
+      "id": "npa",
+      "section": "mb",
+      "name": "Bank health and regulation",
+      "ref": "RBI prudential norms; Basel III framework; Banking Regulation Act 1949",
+      "desc": "Asset quality, capital adequacy, CRR and SLR as prudential tools, and resolution of bad loans.",
+      "facts": [
+        "A loan becomes an NPA when overdue for more than 90 days.",
+        "Capital adequacy ratio = capital / risk-weighted assets (Basel norms).",
+        "SLR assets are held by the bank itself; CRR is kept as cash with the RBI."
+      ]
+    },
+    {
+      "id": "dep",
+      "section": "mb",
+      "name": "Deposit insurance and financial inclusion",
+      "ref": "DICGC Act 1961; PM Jan Dhan Yojana",
+      "desc": "Protection of bank depositors and efforts to bring households into the formal financial system.",
+      "facts": [
+        "DICGC is a wholly owned subsidiary of the RBI.",
+        "DICGC covers commercial banks, including foreign bank branches in India, RRBs and cooperative banks, but not primary cooperative societies.",
+        "Insured banks, not depositors, pay the deposit insurance premium."
+      ]
+    },
+    {
+      "id": "fin",
+      "section": "mb",
+      "name": "Financial markets and regulators",
+      "ref": "SEBI Act 1992; IRDAI Act 1999; PFRDA Act 2013",
+      "desc": "Money market and capital market instruments and the regulators of securities, insurance and pensions.",
+      "facts": [
+        "Money market: short-term funds (up to one year), such as treasury bills and commercial paper.",
+        "Capital market: long-term funds, such as shares and bonds.",
+        "SEBI regulates securities markets; IRDAI insurance; PFRDA the National Pension System."
+      ]
+    },
+    {
+      "id": "rbi",
+      "section": "rbi",
+      "name": "RBI: history, functions and currency",
+      "ref": "RBI Act 1934; RBI, Brief History",
+      "desc": "Origin of the RBI and its roles as note issuer, banker to government and banks, regulator and lender of last resort.",
+      "facts": [
+        "Set up on 1 April 1935 on the Hilton Young Commission's advice; nationalised 1 January 1949.",
+        "Notes are issued under a minimum reserve system: Rs 200 crore of gold and foreign assets, at least Rs 115 crore in gold.",
+        "Coins and one-rupee notes are issued by the Government of India."
+      ]
+    },
+    {
+      "id": "mpc",
+      "section": "rbi",
+      "name": "Inflation targeting and the MPC",
+      "ref": "RBI Act 1934, Sections 45ZA to 45ZI",
+      "desc": "The flexible inflation targeting framework and how the Monetary Policy Committee sets the repo rate.",
+      "facts": [
+        "The Centre sets the CPI inflation target in consultation with the RBI; 4% with a 2-6% band, retained for April 2026 to March 2031.",
+        "MPC: six members, three appointed by the Centre; Governor has a casting vote.",
+        "The law requires at least four MPC meetings a year."
+      ]
+    },
+    {
+      "id": "tools",
+      "section": "rbi",
+      "name": "Monetary policy instruments",
+      "ref": "RBI, Monetary Policy Framework",
+      "desc": "Quantitative tools (repo, SDF, MSF, Bank Rate, CRR, SLR, OMO) and qualitative tools (margin requirements, moral suasion).",
+      "facts": [
+        "Repo rate is the key policy rate set by the MPC.",
+        "SDF (repo - 25 bps, no collateral) is the floor and MSF (repo + 25 bps) the ceiling of the LAF corridor.",
+        "OMO sales absorb liquidity; OMO purchases inject it."
+      ]
+    },
+    {
+      "id": "trans",
+      "section": "rbi",
+      "name": "Liquidity and monetary transmission",
+      "ref": "RBI, reports on monetary transmission; external benchmark lending rate circulars",
+      "desc": "How changes in the policy rate pass through to bank deposit and lending rates.",
+      "facts": [
+        "Since October 2019, new floating-rate retail and MSME loans are linked to an external benchmark such as the repo rate.",
+        "Transmission is faster when system liquidity is in surplus.",
+        "The weighted average call rate is the operating target of monetary policy."
+      ]
+    },
+    {
+      "id": "infc",
+      "section": "inf",
+      "name": "Inflation: types, causes and effects",
+      "ref": "NCERT Class XII, Introductory Macroeconomics; RBI Monetary Policy Report",
+      "desc": "Demand-pull and cost-push inflation, disinflation, deflation, stagflation, and who gains or loses from inflation.",
+      "facts": [
+        "Disinflation is a fall in the rate of inflation; deflation is a fall in the price level.",
+        "Stagflation combines high inflation with stagnant output and high unemployment.",
+        "Unexpected inflation helps borrowers and hurts lenders and fixed-income earners."
+      ]
+    },
+    {
+      "id": "infm",
+      "section": "inf",
+      "name": "Measuring inflation",
+      "ref": "MoSPI (CPI); Office of the Economic Adviser, DPIIT (WPI)",
+      "desc": "CPI, WPI and the GDP deflator: what each covers, who compiles it and which one guides monetary policy.",
+      "facts": [
+        "CPI covers goods and services; WPI covers goods only.",
+        "The RBI's target uses headline CPI (Combined).",
+        "Core inflation excludes volatile food and fuel prices."
+      ]
+    },
+    {
+      "id": "infe",
+      "section": "inf",
+      "name": "Controlling inflation",
+      "ref": "RBI, Monetary Policy Framework; Economic Survey",
+      "desc": "Monetary, fiscal and supply-side measures used to bring inflation down.",
+      "facts": [
+        "Raising the repo rate, CRR or SLR and selling securities in OMOs reduce demand.",
+        "Cutting the fiscal deficit eases demand pressure.",
+        "Supply-side steps such as buffer stock releases and import duty cuts address cost-push inflation."
+      ]
+    },
+    {
+      "id": "budget",
+      "section": "fp",
+      "name": "Budget and constitutional provisions",
+      "ref": "Constitution of India, Articles 112-117 and 266-267",
+      "desc": "The annual financial statement, the three government funds, and the stages of passing the budget.",
+      "facts": [
+        "The word 'budget' is not used in the Constitution; Article 112 calls it the annual financial statement.",
+        "Art 266: Consolidated Fund and Public Account; Art 267: Contingency Fund.",
+        "Charged expenditure is not voted on by Parliament; Art 116 provides for votes on account."
+      ]
+    },
+    {
+      "id": "rec",
+      "section": "fp",
+      "name": "Receipts and expenditure",
+      "ref": "Ministry of Finance, Receipt Budget and Expenditure Budget",
+      "desc": "Revenue versus capital receipts and expenditure, and why the distinction matters for fiscal health.",
+      "facts": [
+        "Capital receipts create liabilities or reduce assets: borrowings, loan recoveries, disinvestment.",
+        "Interest and dividends received are non-tax revenue.",
+        "Capital expenditure creates assets or reduces liabilities."
+      ]
+    },
+    {
+      "id": "def",
+      "section": "fp",
+      "name": "Deficits and fiscal discipline",
+      "ref": "Ministry of Finance budget documents; FRBM Act 2003",
+      "desc": "Revenue, fiscal, primary and effective revenue deficits and the FRBM framework for fiscal discipline.",
+      "facts": [
+        "Fiscal deficit = total expenditure - (revenue receipts + non-debt capital receipts).",
+        "Primary deficit = fiscal deficit - interest payments.",
+        "The FRBM Act was passed in 2003 to bind governments to fiscal targets."
+      ]
+    },
+    {
+      "id": "fc",
+      "section": "fp",
+      "name": "Finance Commission and fiscal federalism",
+      "ref": "Constitution of India, Articles 270, 275 and 280",
+      "desc": "How central taxes and grants are shared with States and how the divisible pool is defined.",
+      "facts": [
+        "The President constitutes a Finance Commission every five years or earlier.",
+        "It recommends vertical (Union-States) and horizontal (among States) tax sharing.",
+        "Cesses and surcharges are outside the divisible pool."
+      ]
+    },
+    {
+      "id": "debt",
+      "section": "fp",
+      "name": "Public debt and borrowing",
+      "ref": "Constitution of India, Articles 292-293; RBI as debt manager",
+      "desc": "Internal and external public debt, limits on State borrowing and the RBI's role in managing government debt.",
+      "facts": [
+        "Art 292 covers Union borrowing; Art 293 covers State borrowing.",
+        "A State indebted to the Centre needs its consent to borrow.",
+        "The RBI manages the market borrowing of the Centre and the States."
+      ]
+    },
+    {
+      "id": "taxc",
+      "section": "tax",
+      "name": "Tax concepts",
+      "ref": "Economic Survey; NCERT Class XII, Introductory Macroeconomics, Ch. 5",
+      "desc": "Direct and indirect taxes, progressive and regressive taxes, buoyancy, elasticity and the Laffer curve.",
+      "facts": [
+        "Direct taxes cannot be shifted; indirect taxes can.",
+        "A progressive tax takes a higher share of income as income rises.",
+        "Tax buoyancy includes discretionary changes; tax elasticity excludes them."
+      ]
+    },
+    {
+      "id": "dtax",
+      "section": "tax",
+      "name": "Direct taxes",
+      "ref": "Income-tax law; CBDT",
+      "desc": "Personal income tax, corporation tax and capital gains tax, administered by the Central Board of Direct Taxes.",
+      "facts": [
+        "CBDT administers direct taxes; CBIC administers indirect taxes.",
+        "Corporation tax is paid by companies on their profits.",
+        "Taxes on agricultural income are a State subject."
+      ]
+    },
+    {
+      "id": "gst",
+      "section": "tax",
+      "name": "Goods and Services Tax",
+      "ref": "101st Constitutional Amendment Act 2016; Articles 246A, 269A, 279A",
+      "desc": "The structure of GST, the GST Council and what lies outside GST.",
+      "facts": [
+        "GST Council: Union 1/3 vote, States 2/3, decisions by 3/4 weighted majority.",
+        "IGST on inter-State supply is levied by the Centre under Art 269A.",
+        "Alcohol for human consumption is outside GST; five petroleum products await a Council decision."
+      ]
+    },
+    {
+      "id": "bop",
+      "section": "ext",
+      "name": "Balance of payments",
+      "ref": "RBI, India's Balance of Payments; NCERT Class XII, Ch. 6",
+      "desc": "Current and capital accounts, trade and invisibles, and what a current account deficit means.",
+      "facts": [
+        "Current account: goods, services, primary income and transfers.",
+        "Capital account: FDI, FPI, external loans and banking capital.",
+        "India usually runs a trade deficit, partly offset by services exports and remittances."
+      ]
+    },
+    {
+      "id": "fx",
+      "section": "ext",
+      "name": "Exchange rate and convertibility",
+      "ref": "RBI, Chronology of events; FEMA 1999",
+      "desc": "Fixed and floating rates, depreciation and devaluation, and the rupee's convertibility.",
+      "facts": [
+        "India moved to a market-determined exchange rate in 1993 after LERMS (1992).",
+        "Current account convertibility since August 1994; capital account partial.",
+        "FEMA 1999 replaced FERA 1973."
+      ]
+    },
+    {
+      "id": "cap",
+      "section": "ext",
+      "name": "Foreign capital",
+      "ref": "RBI master directions on FDI, ECB and FPI",
+      "desc": "FDI, FPI, external commercial borrowings, masala bonds and the risks of volatile capital flows.",
+      "facts": [
+        "FDI is long-term and brings control; FPI is portfolio and more volatile.",
+        "Masala bonds are rupee bonds issued abroad; the investor bears currency risk.",
+        "REER adjusts NEER for relative inflation."
+      ]
+    },
+    {
+      "id": "trade",
+      "section": "ext",
+      "name": "Foreign trade and trade policy",
+      "ref": "Ministry of Commerce, Foreign Trade Policy",
+      "desc": "Terms of trade, export promotion, SEZs, anti-dumping measures and trade agreements.",
+      "facts": [
+        "Terms of trade = export prices / import prices.",
+        "Anti-dumping duty counters imports sold below normal value.",
+        "SEZs are governed by the SEZ Act 2005."
+      ]
+    },
+    {
+      "id": "imf",
+      "section": "iei",
+      "name": "IMF and SDR",
+      "ref": "IMF, Articles of Agreement; SDR valuation reviews",
+      "desc": "The IMF's role in balance of payments support and surveillance, quotas, and the Special Drawing Right.",
+      "facts": [
+        "The IMF and World Bank came out of the Bretton Woods conference of 1944.",
+        "SDR basket: US dollar, euro, renminbi, yen, pound sterling.",
+        "Quotas decide a member's voting power and access to IMF finance."
+      ]
+    },
+    {
+      "id": "wb",
+      "section": "iei",
+      "name": "World Bank Group and development banks",
+      "ref": "World Bank Group; AIIB; New Development Bank",
+      "desc": "The five World Bank Group institutions and newer multilateral banks such as AIIB and NDB.",
+      "facts": [
+        "World Bank Group: IBRD, IDA, IFC, MIGA, ICSID; India is not in ICSID.",
+        "IDA lends on concessional terms to the poorest countries.",
+        "NDB (BRICS) and AIIB are both headquartered in China, at Shanghai and Beijing."
+      ]
+    },
+    {
+      "id": "wto",
+      "section": "iei",
+      "name": "WTO and trade agreements",
+      "ref": "WTO Agreement on Agriculture; Marrakesh Agreement 1994",
+      "desc": "WTO rules on trade, especially the farm subsidy boxes and their relevance to India's food security.",
+      "facts": [
+        "The WTO began on 1 January 1995, replacing GATT.",
+        "Green Box: minimal distortion, no cap. Amber Box: capped.",
+        "De minimis limit for developing countries: 10% of value of production."
+      ]
+    },
+    {
+      "id": "msp",
+      "section": "agr",
+      "name": "MSP and procurement",
+      "ref": "PIB releases on MSP; CACP",
+      "desc": "How minimum support prices are fixed and how procurement works.",
+      "facts": [
+        "CACP is a non-statutory attached office of the agriculture ministry.",
+        "MSPs are announced for 22 mandated crops; sugarcane has an FRP.",
+        "Since 2018-19, MSP is set at least 1.5 times the cost of production."
+      ]
+    },
+    {
+      "id": "acredit",
+      "section": "agr",
+      "name": "Agricultural credit and institutions",
+      "ref": "NABARD Act 1981; Kisan Credit Card scheme",
+      "desc": "Rural credit institutions and farm credit and insurance schemes.",
+      "facts": [
+        "NABARD was set up in 1982 as the apex rural development bank.",
+        "Kisan Credit Card (1998) gives short-term crop credit.",
+        "Crop insurance is provided under PMFBY."
+      ]
+    },
+    {
+      "id": "amkt",
+      "section": "agr",
+      "name": "Agricultural marketing and land",
+      "ref": "State APMC Acts; e-NAM; Agriculture Census",
+      "desc": "Regulated markets, the e-NAM platform and the structure of land holdings.",
+      "facts": [
+        "Agriculture and markets are State List subjects.",
+        "e-NAM (2016) links regulated mandis online.",
+        "Marginal holdings (below 1 hectare) are the largest group of holdings."
+      ]
+    },
+    {
+      "id": "fsec",
+      "section": "agr",
+      "name": "Food security and PDS",
+      "ref": "National Food Security Act 2013; Food Corporations Act 1964",
+      "desc": "The public distribution system, buffer stocks and legal food entitlements.",
+      "facts": [
+        "NFSA covers up to 75% of the rural and 50% of the urban population.",
+        "FCI procures, stores and moves foodgrains for the central pool.",
+        "Buffer stocks support food security and price stability."
+      ]
+    },
+    {
+      "id": "indp",
+      "section": "ind",
+      "name": "Industrial policy and MSMEs",
+      "ref": "Industrial Policy Resolutions 1956 and 1991; MSMED Act 2006",
+      "desc": "Evolution of industrial policy from licensing to liberalisation, and the MSME sector.",
+      "facts": [
+        "The 1991 policy abolished licensing for most industries.",
+        "MSMEs are classified by investment and turnover.",
+        "The IIP is compiled by the NSO."
+      ]
+    },
+    {
+      "id": "infra",
+      "section": "ind",
+      "name": "Infrastructure and its financing",
+      "ref": "SEBI InvIT and REIT Regulations 2014; NaBFID Act 2021",
+      "desc": "Models and institutions for funding roads, power, ports and other infrastructure.",
+      "facts": [
+        "InvITs and REITs are regulated by SEBI.",
+        "PPP models include BOT, EPC and hybrid annuity.",
+        "NaBFID was set up in 2021 as a development finance institution for infrastructure."
+      ]
+    },
+    {
+      "id": "pov",
+      "section": "ig",
+      "name": "Poverty measurement",
+      "ref": "NITI Aayog, National MPI; reports of the Tendulkar and Rangarajan expert groups",
+      "desc": "Income-based poverty lines and the multidimensional approach to poverty.",
+      "facts": [
+        "The Tendulkar (2009) and Rangarajan (2014) groups defined poverty lines.",
+        "National MPI: 3 dimensions, 12 indicators, based on NFHS data.",
+        "The MPI adds maternal health and bank accounts to the 10 global indicators."
+      ]
+    },
+    {
+      "id": "ineq",
+      "section": "ig",
+      "name": "Inequality and human development",
+      "ref": "UNDP, Human Development Report",
+      "desc": "Measures of inequality and of human development.",
+      "facts": [
+        "Gini coefficient: 0 is perfect equality, 1 is perfect inequality.",
+        "The Lorenz curve plots cumulative income share against population share.",
+        "HDI covers health, education and standard of living (GNI per capita)."
+      ]
+    },
+    {
+      "id": "emp",
+      "section": "ig",
+      "name": "Employment and unemployment",
+      "ref": "MoSPI, Periodic Labour Force Survey",
+      "desc": "Types of unemployment and how labour force data are measured in India.",
+      "facts": [
+        "Disguised unemployment: more workers than needed, common in agriculture.",
+        "PLFS reports labour force participation, worker population ratio and unemployment rate.",
+        "Frictional unemployment arises while people move between jobs."
+      ]
+    }
+  ],
+  "links": [
+    [
+      "ni",
+      "gva"
+    ],
+    [
+      "ni",
+      "stats"
+    ],
+    [
+      "gva",
+      "sec"
+    ],
+    [
+      "stats",
+      "infm"
+    ],
+    [
+      "money",
+      "tools"
+    ],
+    [
+      "money",
+      "bank"
+    ],
+    [
+      "bank",
+      "npa"
+    ],
+    [
+      "bank",
+      "dep"
+    ],
+    [
+      "npa",
+      "tools"
+    ],
+    [
+      "fin",
+      "infra"
+    ],
+    [
+      "fin",
+      "cap"
+    ],
+    [
+      "rbi",
+      "money"
+    ],
+    [
+      "mpc",
+      "infm"
+    ],
+    [
+      "mpc",
+      "tools"
+    ],
+    [
+      "tools",
+      "trans"
+    ],
+    [
+      "tools",
+      "infe"
+    ],
+    [
+      "infc",
+      "infe"
+    ],
+    [
+      "infc",
+      "infm"
+    ],
+    [
+      "infe",
+      "def"
+    ],
+    [
+      "budget",
+      "rec"
+    ],
+    [
+      "rec",
+      "def"
+    ],
+    [
+      "def",
+      "debt"
+    ],
+    [
+      "fc",
+      "gst"
+    ],
+    [
+      "fc",
+      "budget"
+    ],
+    [
+      "debt",
+      "rbi"
+    ],
+    [
+      "taxc",
+      "dtax"
+    ],
+    [
+      "taxc",
+      "gst"
+    ],
+    [
+      "rec",
+      "taxc"
+    ],
+    [
+      "bop",
+      "fx"
+    ],
+    [
+      "bop",
+      "cap"
+    ],
+    [
+      "bop",
+      "trade"
+    ],
+    [
+      "fx",
+      "imf"
+    ],
+    [
+      "trade",
+      "wto"
+    ],
+    [
+      "imf",
+      "wb"
+    ],
+    [
+      "wto",
+      "msp"
+    ],
+    [
+      "msp",
+      "fsec"
+    ],
+    [
+      "acredit",
+      "bank"
+    ],
+    [
+      "amkt",
+      "msp"
+    ],
+    [
+      "fsec",
+      "pov"
+    ],
+    [
+      "indp",
+      "infra"
+    ],
+    [
+      "indp",
+      "sec"
+    ],
+    [
+      "pov",
+      "ineq"
+    ],
+    [
+      "emp",
+      "pov"
+    ],
+    [
+      "emp",
+      "sec"
+    ]
+  ]
+}

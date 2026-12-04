@@ -199,7 +199,7 @@
         { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct. The Tamil Nadu coast is relatively dry from June to September." }
       ],
       "answer": 0,
-      "card": "Tamil Nadu coast is dry in the south-west monsoon (parallel winds, rain shadow) and gets most rain from the retreating and north-east monsoon, October to December.",
+      "card": "Tamil Nadu coast is dry in the south-west monsoon (parallel winds, rain shadow); most rain comes from October to December.",
       "source": "NCERT Class XI, India: Physical Environment, Ch. 4 (Climate)",
       "mapTopic": "monsoon"
     },
@@ -290,7 +290,7 @@
         { "text": "Statement-I is incorrect, but Statement-II is correct", "why": "Statement-I is correct, and Statement-II is the opposite of the conditions corals need." }
       ],
       "answer": 2,
-      "card": "Lakshadweep: coral islands in the Arabian Sea. Corals need warm (about 20 C or more), shallow, clear, salt water. Andaman and Nicobar: mostly raised parts of submerged mountains.",
+      "card": "Lakshadweep: coral islands in the Arabian Sea. Reef corals need warm, shallow, clear, sunlit salt water.",
       "source": "NCERT Class XI, India: Physical Environment, Ch. 2 (Structure and Physiography)",
       "mapTopic": "coast"
     },

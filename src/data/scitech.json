@@ -1,0 +1,983 @@
+{
+  "subject": "scitech",
+  "subjectName": "Science and Technology",
+  "sections": [
+    {
+      "id": "bio",
+      "name": "Basic biology and nutrition",
+      "weight": 0.18
+    },
+    {
+      "id": "dis",
+      "name": "Diseases, vaccines and public health",
+      "weight": 0.12
+    },
+    {
+      "id": "bt",
+      "name": "Biotechnology and genetics",
+      "weight": 0.15
+    },
+    {
+      "id": "sp",
+      "name": "Space technology",
+      "weight": 0.15
+    },
+    {
+      "id": "def",
+      "name": "Defence technology",
+      "weight": 0.07
+    },
+    {
+      "id": "nuc",
+      "name": "Nuclear and energy technology",
+      "weight": 0.08
+    },
+    {
+      "id": "ict",
+      "name": "IT, computing and AI",
+      "weight": 0.15
+    },
+    {
+      "id": "phy",
+      "name": "Everyday physics, chemistry and new materials",
+      "weight": 0.1
+    }
+  ],
+  "patterns": [
+    {
+      "id": "single",
+      "name": "Single fact"
+    },
+    {
+      "id": "statements",
+      "name": "Which statements are correct"
+    },
+    {
+      "id": "how_many",
+      "name": "How many of the above"
+    },
+    {
+      "id": "pairs",
+      "name": "Matched pairs"
+    },
+    {
+      "id": "statement_pair",
+      "name": "Statement I and Statement II"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sci-001",
+      "section": "bio",
+      "topic": "Cell organelles",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements about cell organelles:\n1. Ribosomes are found in both prokaryotic and eukaryotic cells.\n2. Mitochondria and chloroplasts contain their own DNA.\n3. Lysosomes are the main site of protein synthesis in the cell.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. Statement 3 is wrong: proteins are made on ribosomes. Lysosomes hold digestive enzymes that break down waste."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct: bacteria also have ribosomes, though smaller (70S) ones."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong: lysosomes digest material; they do not make proteins."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: protein synthesis takes place on ribosomes."
+        }
+      ],
+      "answer": 0,
+      "card": "Ribosomes: in all cells, make proteins. Mitochondria and chloroplasts: own DNA. Lysosomes: digestive enzymes.",
+      "source": "NCERT Class XI Biology, 'Cell: The Unit of Life'",
+      "mapTopic": "cell"
+    },
+    {
+      "id": "sci-002",
+      "section": "bio",
+      "topic": "Vitamin deficiency diseases",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nVitamin : Disease or condition caused by its deficiency\n1. Vitamin A : Night blindness\n2. Vitamin B12 : Pernicious anaemia\n3. Vitamin B3 (niacin) : Beriberi\n4. Vitamin K : Impaired blood clotting\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Three pairs are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Three pairs are correct; only pair 3 is wrong."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Pair 3 is wrong: beriberi comes from a lack of vitamin B1 (thiamine). Niacin deficiency causes pellagra."
+        },
+        {
+          "text": "All four",
+          "why": "Pair 3 is wrong: beriberi is caused by a lack of vitamin B1, not B3."
+        }
+      ],
+      "answer": 2,
+      "card": "B1 (thiamine) lack: beriberi. B3 (niacin) lack: pellagra. B12 lack: pernicious anaemia. K lack: poor clotting.",
+      "source": "NIH Office of Dietary Supplements, vitamin fact sheets; NCERT Class XI Biology, 'Biomolecules'",
+      "mapTopic": "nutr",
+      "trap": "similar_names"
+    },
+    {
+      "id": "sci-003",
+      "section": "bio",
+      "topic": "Blood",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements about human blood:\n1. Mature red blood cells do not have a nucleus.\n2. White blood cells are the most numerous cells in blood.\n3. A person with blood group AB can receive red blood cells of any ABO blood group.\n4. Platelets are produced mainly in the spleen.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1 and 3 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Statement 2 is wrong: red blood cells are by far the most numerous. Statement 4 is wrong: platelets come from megakaryocytes in the bone marrow."
+        },
+        {
+          "text": "Only three",
+          "why": "Only statements 1 and 3 are correct. Platelets are made in the bone marrow, not the spleen."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 2 and 4 are wrong."
+        }
+      ],
+      "answer": 1,
+      "card": "RBCs: most numerous, no nucleus when mature. Platelets: from bone marrow megakaryocytes. AB: universal recipient.",
+      "source": "NCERT Class XI Biology, 'Body Fluids and Circulation'",
+      "mapTopic": "body"
+    },
+    {
+      "id": "sci-004",
+      "section": "bio",
+      "topic": "Photosynthesis",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The oxygen released by green plants during photosynthesis comes from which one of the following?",
+      "options": [
+        {
+          "text": "Carbon dioxide",
+          "why": "Carbon dioxide supplies the carbon and oxygen built into sugars, not the oxygen gas released."
+        },
+        {
+          "text": "Chlorophyll",
+          "why": "Chlorophyll absorbs light energy; it is not broken down to release oxygen."
+        },
+        {
+          "text": "Water",
+          "why": "Correct. Light-driven splitting of water (photolysis) releases oxygen gas, protons and electrons."
+        },
+        {
+          "text": "Glucose",
+          "why": "Glucose is a product of photosynthesis, not a source of the oxygen released."
+        }
+      ],
+      "answer": 2,
+      "card": "Oxygen from photosynthesis comes from the splitting of water, not from carbon dioxide.",
+      "source": "NCERT Class XI Biology, 'Photosynthesis in Higher Plants'",
+      "mapTopic": "plant"
+    },
+    {
+      "id": "sci-005",
+      "section": "bio",
+      "topic": "Microbes and antibiotics",
+      "pattern": "statement_pair",
+      "difficulty": 1,
+      "stem": "Statement-I: Antibiotics do not cure the common cold.\nStatement-II: The common cold is caused by viruses, which lack the cell walls and ribosomes of the kind most antibiotics act on.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Correct. Antibiotics attack bacterial structures such as the cell wall and bacterial ribosomes. Viruses have neither, so antibiotics cannot act on them."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II gives exactly the reason why antibiotics fail against the cold."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: colds are viral, and viruses lack cell walls and ribosomes."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: antibiotics do not cure viral infections such as the cold."
+        }
+      ],
+      "answer": 0,
+      "card": "Antibiotics target bacteria (cell wall, bacterial ribosomes). Viruses lack these, so antibiotics do not cure colds or flu.",
+      "source": "NCERT Class XII Biology, 'Microbes in Human Welfare'; WHO fact sheet on antimicrobial resistance",
+      "mapTopic": "micro"
+    },
+    {
+      "id": "sci-006",
+      "section": "dis",
+      "topic": "Pathogens",
+      "pattern": "how_many",
+      "difficulty": 1,
+      "stem": "Consider the following diseases:\n1. Tuberculosis\n2. Malaria\n3. Typhoid\n4. Measles\n5. Leprosy\nHow many of the diseases given above are caused by bacteria?",
+      "options": [
+        {
+          "text": "Only two",
+          "why": "Three of them are bacterial."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Tuberculosis, typhoid and leprosy are bacterial. Malaria is caused by a protozoan (Plasmodium) and measles by a virus."
+        },
+        {
+          "text": "Only four",
+          "why": "Malaria (protozoan) and measles (virus) are not bacterial."
+        },
+        {
+          "text": "All five",
+          "why": "Malaria is caused by Plasmodium, a protozoan, and measles by a virus."
+        }
+      ],
+      "answer": 1,
+      "card": "Bacterial: TB, typhoid, leprosy, cholera. Protozoan: malaria. Viral: measles, polio, dengue.",
+      "source": "NCERT Class XII Biology, 'Human Health and Disease'; WHO fact sheets",
+      "mapTopic": "infd"
+    },
+    {
+      "id": "sci-007",
+      "section": "dis",
+      "topic": "Vaccine platforms",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about vaccines:\n1. Live attenuated vaccines contain a weakened form of the pathogen that can still multiply in the body.\n2. mRNA vaccines work by permanently changing the DNA of the recipient's cells.\n3. Toxoid vaccines, such as the tetanus vaccine, train the immune system against a toxin rather than against the microbe itself.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: vaccine mRNA stays in the cytoplasm, never enters the nucleus and is broken down after use."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. mRNA vaccines only give cells temporary instructions to make a protein; they do not alter DNA."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: mRNA vaccines do not change the recipient's DNA."
+        }
+      ],
+      "answer": 2,
+      "card": "Live attenuated: weakened pathogen, multiplies. Toxoid: inactivated toxin (tetanus, diphtheria). mRNA: never enters nucleus, no DNA change.",
+      "source": "WHO, 'How do vaccines work?'; US CDC explainer on mRNA vaccines",
+      "mapTopic": "vacc"
+    },
+    {
+      "id": "sci-008",
+      "section": "dis",
+      "topic": "Zoonotic diseases",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following diseases:\n1. Nipah virus disease\n2. Rabies\n3. Kyasanur Forest Disease\n4. Leptospirosis\n5. Typhoid\nHow many of the diseases given above are zoonotic, that is, normally passed to humans from animals?",
+      "options": [
+        {
+          "text": "Only two",
+          "why": "Four of them are zoonotic."
+        },
+        {
+          "text": "Only three",
+          "why": "Four of them are zoonotic."
+        },
+        {
+          "text": "Only four",
+          "why": "Correct. Nipah (fruit bats), rabies (dogs and other mammals), Kyasanur Forest Disease (ticks from monkeys and rodents) and leptospirosis (rodent urine) are zoonoses. Typhoid bacteria live only in humans."
+        },
+        {
+          "text": "All five",
+          "why": "Typhoid is not zoonotic: Salmonella Typhi has no animal reservoir and spreads through food and water contaminated by human faeces."
+        }
+      ],
+      "answer": 3,
+      "card": "Zoonoses: Nipah, rabies, KFD (monkey fever), leptospirosis. Typhoid spreads only among humans.",
+      "source": "WHO fact sheet on zoonoses; US CDC, About Kyasanur Forest Disease",
+      "mapTopic": "infd"
+    },
+    {
+      "id": "sci-009",
+      "section": "dis",
+      "topic": "Antimicrobial resistance",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: Routine use of antibiotics as growth promoters in poultry and livestock can make some human infections harder to treat.\nStatement-II: Resistant bacteria and resistance genes selected in animals can reach humans through food, direct contact and the environment.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Correct. Antibiotic use in animals selects resistant bacteria, and these or their genes travel to people. This is the basis of the One Health approach to resistance."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is the mechanism by which Statement-I happens."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: transfer through food, contact and the environment is well documented."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: WHO and FAO both warn against antibiotics as growth promoters."
+        }
+      ],
+      "answer": 0,
+      "card": "Antibiotics in farm animals select resistant bacteria that reach humans via food, contact and the environment: a One Health issue.",
+      "source": "WHO fact sheet on antimicrobial resistance",
+      "mapTopic": "amr"
+    },
+    {
+      "id": "sci-010",
+      "section": "sp",
+      "topic": "Geostationary orbit",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: A geostationary satellite appears fixed above one point on the Equator to an observer on Earth.\nStatement-II: Geostationary satellites are widely used for communication, television broadcasting and weather monitoring.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Statement-II describes uses, not the cause. The satellite appears fixed because it orbits above the Equator, in the direction of Earth's spin, with a period equal to one rotation of the Earth."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Correct. Both are true, but the reason for Statement-I is the matched orbital period at about 35,786 km above the Equator, not the uses listed in Statement-II."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-II is correct: INSAT and GSAT satellites serve exactly these uses."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: that is what 'geostationary' means."
+        }
+      ],
+      "answer": 1,
+      "card": "Geostationary: about 35,786 km above the Equator, period of one Earth rotation, appears fixed. Used for communication and weather.",
+      "source": "NCERT Class XI Physics, 'Gravitation'; ISRO",
+      "mapTopic": "orbit"
+    },
+    {
+      "id": "sci-011",
+      "section": "sp",
+      "topic": "ISRO launch vehicles",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about Indian launch vehicles:\n1. The four stages of the PSLV alternate between solid and liquid propulsion.\n2. A cryogenic stage burns liquid hydrogen as fuel with liquid oxygen as oxidiser.\n3. LVM3, ISRO's heavy-lift launch vehicle, launched the Chandrayaan-3 mission.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Statements 2 and 3 are also correct."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 3 is also correct: Chandrayaan-3 flew on LVM3-M4 on 14 July 2023."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 1 is also correct: PSLV stages are solid, liquid, solid, liquid."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Correct. PSLV runs solid, liquid, solid, liquid. The C25 cryogenic stage of LVM3 burns liquid hydrogen with liquid oxygen. LVM3-M4 launched Chandrayaan-3."
+        }
+      ],
+      "answer": 3,
+      "card": "PSLV stages: solid, liquid, solid, liquid. Cryogenic stage: LH2 + LOX. LVM3-M4 launched Chandrayaan-3 (July 2023).",
+      "source": "ISRO, PSLV and LVM3 launcher pages; ISRO, Chandrayaan-3 mission page",
+      "mapTopic": "lv"
+    },
+    {
+      "id": "sci-012",
+      "section": "sp",
+      "topic": "ISRO science and Earth-observation missions",
+      "pattern": "pairs",
+      "difficulty": 3,
+      "stem": "Consider the following pairs:\nMission : Feature\n1. Aditya-L1 : Observes the Sun from a halo orbit around the first Sun–Earth Lagrange point\n2. XPoSat : Measures the polarisation of X-rays from bright cosmic sources\n3. NISAR : Radar imaging satellite built jointly by ISRO and the European Space Agency\n4. Mars Orbiter Mission : Sent to Mars on a GSLV rocket\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Pairs 1 and 2 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. NISAR was built by ISRO with NASA, not ESA. The Mars Orbiter Mission was launched by PSLV-C25 in 2013, not by a GSLV."
+        },
+        {
+          "text": "Only three",
+          "why": "Pairs 3 and 4 are wrong: NISAR is an ISRO–NASA mission, and the Mars Orbiter Mission flew on a PSLV."
+        },
+        {
+          "text": "All four",
+          "why": "NISAR is a NASA–ISRO mission, and the Mars Orbiter Mission was launched by PSLV."
+        }
+      ],
+      "answer": 1,
+      "card": "Aditya-L1: Sun, halo orbit at L1. XPoSat: X-ray polarisation. NISAR: ISRO + NASA (2025). Mangalyaan: PSLV-C25 (2013).",
+      "source": "ISRO mission pages: Aditya-L1 halo orbit insertion, PSLV-C58/XPoSat, GSLV-F16/NISAR, PSLV-C25",
+      "mapTopic": "sci",
+      "trap": "partially_true"
+    },
+    {
+      "id": "sci-013",
+      "section": "sp",
+      "topic": "Chandrayaan-3",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about Chandrayaan-3:\n1. Its lander made a soft landing near the lunar south polar region on 23 August 2023.\n2. It was launched by the Polar Satellite Launch Vehicle (PSLV).\n3. India observes 23 August as National Space Day to mark the landing.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Statement 3 is also correct: 23 August was declared National Space Day and was first observed in 2024."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Correct. Statement 2 is wrong: Chandrayaan-3 was launched by LVM3-M4 on 14 July 2023."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 2 is wrong (the launcher was LVM3), and statement 1 is correct."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 2 is wrong: the PSLV launched Chandrayaan-1, not Chandrayaan-3."
+        }
+      ],
+      "answer": 1,
+      "card": "Chandrayaan-3: launched by LVM3-M4 (14 July 2023); landed near the lunar south pole on 23 August 2023, now National Space Day.",
+      "source": "ISRO, Chandrayaan-3 mission page; ISRO, National Space Day",
+      "mapTopic": "sci"
+    },
+    {
+      "id": "sci-014",
+      "section": "sp",
+      "topic": "NavIC",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about NavIC, India's satellite navigation system:\n1. Its primary service area covers India and a region up to about 1,500 km beyond India's boundary.\n2. Its constellation uses satellites in geostationary orbit as well as in inclined geosynchronous orbit.\n3. It offers a Standard Positioning Service for civilian users and a Restricted Service for strategic users.\n4. NVS-01, launched in 2023, carried an indigenously developed atomic clock.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "All four statements are correct."
+        },
+        {
+          "text": "All four",
+          "why": "Correct. NavIC is a regional system covering India plus about 1,500 km. Three satellites are geostationary and four are in inclined geosynchronous orbit. It has SPS and RS services, and NVS-01 (GSLV-F12, May 2023) flew an indigenous atomic clock."
+        }
+      ],
+      "answer": 3,
+      "card": "NavIC: regional, India + ~1,500 km; 7-satellite design (3 GEO + 4 inclined GSO); SPS for civilians, RS for strategic users.",
+      "source": "ISRO, Satellite Navigation Services; ISRO, NVS-02: Advancing India's Regional Navigation Capabilities",
+      "mapTopic": "appsat"
+    },
+    {
+      "id": "sci-015",
+      "section": "bt",
+      "topic": "DNA and RNA",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements:\n1. In human cells, DNA is found only in the nucleus.\n2. In RNA, the base uracil takes the place of thymine.\n3. A gene is a segment of DNA that codes for a functional product such as a protein.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "2 only",
+          "why": "Statement 3 is also correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 1 is wrong: mitochondria also contain DNA."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Correct. Statement 1 is wrong because mitochondria carry their own small circular DNA, inherited from the mother."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 1 is wrong: the word 'only' fails because of mitochondrial DNA."
+        }
+      ],
+      "answer": 2,
+      "card": "DNA sits in the nucleus and the mitochondria (maternally inherited). RNA has uracil instead of thymine.",
+      "source": "NCERT Class XII Biology, 'Molecular Basis of Inheritance'",
+      "mapTopic": "gen",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "sci-016",
+      "section": "bt",
+      "topic": "CRISPR genome editing",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about CRISPR-Cas9 genome editing:\n1. It is adapted from a natural defence system that bacteria use against viruses.\n2. Cas9 is an enzyme that cuts DNA at a site chosen by a short guide RNA.\n3. Editing a genome with CRISPR always requires inserting foreign DNA into the organism.\n4. In India, genome-edited plants that carry inserted foreign DNA (the SDN-3 category) are exempt from the biosafety rules for GM organisms.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1 and 2 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Statement 3 is wrong: CRISPR can make small changes without adding foreign DNA. Statement 4 is wrong: India's 2022 exemption covers only SDN-1 and SDN-2 plants free of foreign DNA; SDN-3 plants stay under GM rules."
+        },
+        {
+          "text": "Only three",
+          "why": "Statement 4 is wrong: the 2022 exemption applies to SDN-1 and SDN-2, not SDN-3."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 3 and 4 are wrong."
+        }
+      ],
+      "answer": 3,
+      "card": "CRISPR-Cas9: bacterial defence system; guide RNA directs Cas9. India (2022) exempts only SDN-1 and SDN-2 plants without foreign DNA.",
+      "source": "Department of Biotechnology, SOPs for Regulatory Review of Genome Edited Plants under SDN-1 and SDN-2 Categories (2022)",
+      "mapTopic": "gedit",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "sci-017",
+      "section": "bt",
+      "topic": "Bt cotton",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about Bt crops:\n1. The insecticidal gene in Bt cotton comes from the soil bacterium Bacillus thuringiensis.\n2. The Bt protein is made as an inactive protoxin that becomes active in the alkaline gut of the insect.\n3. Bt cotton protects the crop against all major insect pests, including sucking pests such as whiteflies.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "why": "Correct. Statement 3 is wrong: the Cry proteins in Bt cotton target bollworms. Sucking pests such as whiteflies and jassids are not controlled."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 3 is wrong, and statement 1 is correct."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong: Bt cotton is aimed at bollworms, not sucking pests."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statement 3 is wrong: 'all major pests' overstates what Bt cotton does."
+        }
+      ],
+      "answer": 0,
+      "card": "Bt toxin: from Bacillus thuringiensis, inactive protoxin activated by alkaline insect gut. Bt cotton targets bollworms only.",
+      "source": "NCERT Class XII Biology, 'Biotechnology and its Applications'",
+      "mapTopic": "gm",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "sci-018",
+      "section": "bt",
+      "topic": "Induced pluripotent stem cells",
+      "pattern": "single",
+      "difficulty": 2,
+      "stem": "Induced pluripotent stem cells (iPSCs) are produced by which one of the following methods?",
+      "options": [
+        {
+          "text": "Taking cells from the inner cell mass of an early embryo",
+          "why": "This describes embryonic stem cells. Avoiding embryos is the main advantage of iPSCs."
+        },
+        {
+          "text": "Collecting stem cells from umbilical cord blood",
+          "why": "Cord blood gives adult-type blood-forming stem cells, which are not pluripotent."
+        },
+        {
+          "text": "Fusing an egg cell with a sperm cell in a laboratory",
+          "why": "This is in vitro fertilisation, which produces an embryo, not iPSCs."
+        },
+        {
+          "text": "Reprogramming specialised adult body cells by introducing a few specific genes",
+          "why": "Correct. Shinya Yamanaka showed that a few factors can turn adult cells back into pluripotent cells; this won the 2012 Nobel Prize."
+        }
+      ],
+      "answer": 3,
+      "card": "iPSCs: adult body cells reprogrammed to a pluripotent state (Yamanaka, Nobel 2012). No embryos needed.",
+      "source": "Nobel Prize in Physiology or Medicine 2012, press release",
+      "mapTopic": "stem"
+    },
+    {
+      "id": "sci-019",
+      "section": "def",
+      "topic": "Types of missiles",
+      "pattern": "how_many",
+      "difficulty": 2,
+      "stem": "Consider the following statements:\n1. A cruise missile is powered for most of its flight and stays within the atmosphere.\n2. A ballistic missile is powered only in the early part of its flight and then follows a largely unpowered, arc-shaped path.\n3. BrahMos is a supersonic cruise missile developed jointly by India and Russia.\n4. A ballistic missile cannot carry a conventional (non-nuclear) warhead.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1, 2 and 3 are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Statements 1, 2 and 3 are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Statement 4 is wrong: many ballistic missiles, such as Prithvi and Pralay, carry conventional warheads."
+        },
+        {
+          "text": "All four",
+          "why": "Statement 4 is wrong: ballistic missiles can carry conventional as well as nuclear warheads."
+        }
+      ],
+      "answer": 2,
+      "card": "Ballistic: powered only at launch, then a free arc. Cruise: powered throughout, low flight. BrahMos: supersonic cruise, India–Russia.",
+      "source": "DRDO, missile systems; BrahMos Aerospace",
+      "mapTopic": "msl",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "sci-020",
+      "section": "def",
+      "topic": "DRDO missile systems",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nMissile : Type\n1. Agni : Surface-to-surface ballistic missile\n2. Akash : Surface-to-air missile\n3. Nag : Anti-tank guided missile\n4. Astra : Beyond-visual-range air-to-air missile\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "All four pairs are correct."
+        },
+        {
+          "text": "All four",
+          "why": "Correct. Agni is a series of surface-to-surface ballistic missiles, Akash a surface-to-air missile, Nag an anti-tank guided missile, and Astra a beyond-visual-range air-to-air missile for fighter aircraft."
+        }
+      ],
+      "answer": 2,
+      "card": "Agni: surface-to-surface ballistic. Akash: surface-to-air. Nag: anti-tank. Astra: air-to-air beyond visual range.",
+      "source": "DRDO, Astra and other missile system pages",
+      "mapTopic": "msl"
+    },
+    {
+      "id": "sci-021",
+      "section": "nuc",
+      "topic": "Heavy water reactors",
+      "pattern": "statement_pair",
+      "difficulty": 3,
+      "stem": "Statement-I: Pressurised Heavy Water Reactors can run on natural uranium without enrichment.\nStatement-II: Heavy water absorbs neutrons strongly, which raises the rate of fission in the reactor.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Statement-II is wrong, so it cannot explain Statement-I."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-II is wrong."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Correct. Heavy water slows neutrons well while absorbing very few of them. That neutron economy is what lets PHWRs sustain a chain reaction with natural uranium. Strong absorption would do the opposite."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Statement-I is correct: India's PHWRs use natural uranium."
+        }
+      ],
+      "answer": 2,
+      "card": "Heavy water: good moderator, low neutron absorption, so PHWRs can run on natural uranium. India's reactor fleet is mostly PHWRs.",
+      "source": "Nuclear Power Corporation of India (NPCIL), reactor technology; Department of Atomic Energy",
+      "mapTopic": "fis",
+      "trap": "partially_true"
+    },
+    {
+      "id": "sci-022",
+      "section": "nuc",
+      "topic": "Three-stage nuclear programme",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements about India's three-stage nuclear power programme:\n1. The first stage uses Pressurised Heavy Water Reactors fuelled by natural uranium.\n2. Thorium-232 is a fissile material that can directly sustain a chain reaction.\n3. Fast breeder reactors produce more fissile material than they consume.\n4. The Prototype Fast Breeder Reactor at Kalpakkam uses heavy water as its coolant.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1 and 3 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Statement 2 is wrong: thorium-232 is fertile, not fissile; it must first be converted into uranium-233. Statement 4 is wrong: the PFBR is cooled by liquid sodium."
+        },
+        {
+          "text": "Only three",
+          "why": "Statement 2 and statement 4 are both wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Thorium-232 is fertile, and the PFBR uses liquid sodium coolant."
+        }
+      ],
+      "answer": 3,
+      "card": "Stage 1: PHWR, natural U. Stage 2: fast breeders, Pu (PFBR, sodium-cooled). Stage 3: thorium (fertile Th-232 to fissile U-233).",
+      "source": "Department of Atomic Energy, press release on PFBR first criticality (April 2026)",
+      "mapTopic": "nprog",
+      "trap": "similar_names"
+    },
+    {
+      "id": "sci-023",
+      "section": "ict",
+      "topic": "Artificial intelligence",
+      "pattern": "statements",
+      "difficulty": 1,
+      "stem": "Consider the following statements:\n1. Machine learning systems learn patterns from data instead of relying only on rules written by programmers.\n2. Deep learning uses artificial neural networks with many layers.\n3. Large language models can produce fluent text that is factually wrong, a problem often called 'hallucination'.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Statements 2 and 3 are also correct."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 3 is also correct: generating confident but false output is a known risk of these models."
+        },
+        {
+          "text": "2 and 3 only",
+          "why": "Statement 1 is also correct: learning from data is what defines machine learning."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Correct. All three describe standard features and risks of modern AI."
+        }
+      ],
+      "answer": 3,
+      "card": "ML learns from data; deep learning uses many-layered neural networks; LLMs can 'hallucinate' fluent but false content.",
+      "source": "NIST AI 600-1, Generative AI Profile (2024); NITI Aayog, National Strategy for Artificial Intelligence (2018)",
+      "mapTopic": "ai"
+    },
+    {
+      "id": "sci-024",
+      "section": "ict",
+      "topic": "Quantum technology",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. A qubit can exist in a superposition of the states 0 and 1.\n2. When two qubits are entangled, measurement results on one are correlated with those on the other.\n3. Quantum computers are expected to replace classical computers for all everyday computing tasks.\n4. Quantum key distribution can reveal an eavesdropper, because measuring a quantum state disturbs it.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Statements 1, 2 and 4 are correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Statements 1, 2 and 4 are correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Correct. Statement 3 is wrong: quantum computers promise big gains only for certain problems, such as simulating molecules or factoring, and are not expected to replace ordinary computers."
+        },
+        {
+          "text": "All four",
+          "why": "Statement 3 is wrong: quantum computers are suited to specific problems, not all tasks."
+        }
+      ],
+      "answer": 3,
+      "card": "Qubits use superposition and entanglement. QKD detects eavesdropping. Quantum computers help specific problems, not all tasks.",
+      "source": "Department of Science and Technology, National Quantum Mission",
+      "mapTopic": "qt",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "sci-025",
+      "section": "ict",
+      "topic": "Communication technologies",
+      "pattern": "pairs",
+      "difficulty": 2,
+      "stem": "Consider the following pairs:\nTechnology : Feature\n1. Li-Fi : Transmits data using visible light\n2. Optical fibre : Carries light signals by total internal reflection\n3. Bluetooth : Links devices hundreds of kilometres apart\n4. 5G millimetre-wave bands : Cover a larger area from each tower than low-band spectrum\nHow many of the pairs given above are correctly matched?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Pairs 1 and 2 are both correct."
+        },
+        {
+          "text": "Only two",
+          "why": "Correct. Bluetooth is a short-range technology, working over metres. Millimetre-wave bands carry more data but cover much shorter distances than low-band spectrum."
+        },
+        {
+          "text": "Only three",
+          "why": "Pairs 3 and 4 are both wrong."
+        },
+        {
+          "text": "All four",
+          "why": "Bluetooth is short-range, and higher-frequency bands cover less area per tower."
+        }
+      ],
+      "answer": 2,
+      "card": "Higher frequency: more capacity, shorter range. Optical fibre: total internal reflection. Li-Fi: visible light. Bluetooth: short range.",
+      "source": "NCERT Class XII Physics, 'Ray Optics and Optical Instruments'; TRAI consultation papers on 5G spectrum",
+      "mapTopic": "tel"
+    },
+    {
+      "id": "sci-026",
+      "section": "ict",
+      "topic": "Blockchain",
+      "pattern": "statements",
+      "difficulty": 2,
+      "stem": "Consider the following statements about blockchain technology:\n1. A blockchain is a distributed ledger in which blocks of records are linked using cryptographic hashes.\n2. Data recorded on a public blockchain can easily be altered by any single participant.\n3. Every blockchain must use 'proof of work' to add new blocks.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "text": "1 only",
+          "why": "Correct. Statement 2 is wrong: changing a past block breaks the hash links, and the rest of the network rejects it. Statement 3 is wrong: proof of stake and other consensus methods are also used."
+        },
+        {
+          "text": "1 and 2 only",
+          "why": "Statement 2 is wrong: resistance to tampering is the main feature of a blockchain."
+        },
+        {
+          "text": "1 and 3 only",
+          "why": "Statement 3 is wrong: many blockchains use proof of stake or other methods."
+        },
+        {
+          "text": "1, 2 and 3",
+          "why": "Statements 2 and 3 are wrong."
+        }
+      ],
+      "answer": 0,
+      "card": "Blockchain: distributed ledger, hash-linked blocks, hard to tamper with. Consensus: proof of work, proof of stake and others.",
+      "source": "NITI Aayog, Blockchain: The India Strategy (2020)",
+      "mapTopic": "cyb",
+      "trap": "extreme_word"
+    },
+    {
+      "id": "sci-027",
+      "section": "phy",
+      "topic": "Weightlessness in orbit",
+      "pattern": "statement_pair",
+      "difficulty": 2,
+      "stem": "Statement-I: Astronauts aboard the International Space Station float because gravity at the station's altitude is close to zero.\nStatement-II: The International Space Station and everything inside it are in continuous free fall around the Earth.\nWhich one of the following is correct?",
+      "options": [
+        {
+          "text": "Both statements are correct, and Statement-II explains Statement-I",
+          "why": "Statement-I is wrong, so it cannot be explained."
+        },
+        {
+          "text": "Both statements are correct, but Statement-II does not explain Statement-I",
+          "why": "Statement-I is wrong."
+        },
+        {
+          "text": "Statement-I is correct, but Statement-II is incorrect",
+          "why": "Statement-I is wrong, and Statement-II is correct."
+        },
+        {
+          "text": "Statement-I is incorrect, but Statement-II is correct",
+          "why": "Correct. At about 400 km, gravity is still roughly 90% of its surface value. Astronauts float because they and the station fall together around the Earth."
+        }
+      ],
+      "answer": 3,
+      "card": "Gravity at the space station is about 90% of surface gravity. Weightlessness comes from continuous free fall.",
+      "source": "NCERT Class XI Physics, 'Gravitation'; NASA",
+      "mapTopic": "mech",
+      "trap": "partially_true"
+    },
+    {
+      "id": "sci-028",
+      "section": "phy",
+      "topic": "Scattering of light",
+      "pattern": "single",
+      "difficulty": 1,
+      "stem": "The clear sky looks blue mainly because of which one of the following?",
+      "options": [
+        {
+          "text": "Reflection of sunlight by oceans",
+          "why": "The sky is blue even far from any sea; reflection from water is not the cause."
+        },
+        {
+          "text": "Refraction of sunlight by water droplets",
+          "why": "Refraction and dispersion in droplets produce rainbows, not the blue sky."
+        },
+        {
+          "text": "Absorption of red light by the ozone layer",
+          "why": "Ozone mainly absorbs ultraviolet radiation, not red light."
+        },
+        {
+          "text": "Scattering of shorter wavelengths of sunlight by air molecules",
+          "why": "Correct. Air molecules scatter blue light far more than red, so blue light reaches our eyes from all over the sky."
+        }
+      ],
+      "answer": 3,
+      "card": "Blue sky: tiny air molecules scatter short (blue) wavelengths most. Red scatters least, so danger signals are red.",
+      "source": "NCERT Class X Science, 'The Human Eye and the Colourful World'",
+      "mapTopic": "opt"
+    },
+    {
+      "id": "sci-029",
+      "section": "phy",
+      "topic": "Common chemicals",
+      "pattern": "how_many",
+      "difficulty": 3,
+      "stem": "Consider the following statements:\n1. Rainwater with a pH below 5.6 is generally called acid rain.\n2. Toothpastes are generally acidic, which helps them neutralise acids in the mouth.\n3. Bleaching powder is chemically sodium hypochlorite.\n4. Plaster of Paris is calcium sulphate dihydrate.\nHow many of the statements given above are correct?",
+      "options": [
+        {
+          "text": "Only one",
+          "why": "Correct. Only statement 1 is right. Toothpastes are basic. Bleaching powder is calcium oxychloride. Plaster of Paris is the hemihydrate; the dihydrate is gypsum."
+        },
+        {
+          "text": "Only two",
+          "why": "Only statement 1 is correct."
+        },
+        {
+          "text": "Only three",
+          "why": "Only statement 1 is correct."
+        },
+        {
+          "text": "All four",
+          "why": "Statements 2, 3 and 4 are wrong."
+        }
+      ],
+      "answer": 3,
+      "card": "Acid rain: pH below 5.6. Toothpaste: basic. Bleaching powder: CaOCl2. Plaster of Paris: hemihydrate; gypsum: dihydrate.",
+      "source": "NCERT Class X Science, 'Acids, Bases and Salts'",
+      "mapTopic": "chem",
+      "trap": "similar_names"
+    },
+    {
+      "id": "sci-030",
+      "section": "phy",
+      "topic": "Carbon nanomaterials",
+      "pattern": "single",
+      "difficulty": 2,
+      "stem": "Which one of the following best describes graphene?",
+      "options": [
+        {
+          "text": "A single layer of carbon atoms arranged in a hexagonal lattice",
+          "why": "Correct. Graphene is one atom thick, very strong and an excellent conductor; its isolation won the 2010 Nobel Prize in Physics."
+        },
+        {
+          "text": "A hollow, cage-shaped molecule of 60 carbon atoms",
+          "why": "This is a fullerene (buckminsterfullerene, C60)."
+        },
+        {
+          "text": "A sheet of carbon atoms rolled into a seamless cylinder",
+          "why": "This is a carbon nanotube."
+        },
+        {
+          "text": "A three-dimensional crystal in which each carbon atom bonds to four others",
+          "why": "This is diamond."
+        }
+      ],
+      "answer": 0,
+      "card": "Graphene: one-atom-thick hexagonal carbon sheet. Nanotube: rolled sheet. Fullerene: C60 cage. Diamond: 3D, four bonds each.",
+      "source": "Nobel Prize in Physics 2010, press release",
+      "mapTopic": "nano",
+      "trap": "similar_names"
+    }
+  ]
+}
